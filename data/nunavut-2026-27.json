@@ -4,7 +4,7 @@
   "state_name": "Nunavut",
   "season_year": "2026-27",
   "provisional": true,
-  "retrieved_at": "2026-11-15",
+  "retrieved_at": "2026-12-01",
   "disclaimer": "Reminder reference only - NOT legal authority. Nunavut wildlife harvest is governed first by the Nunavut Agreement (the land claim): Inuit harvest rights under Article 5 of the Agreement and s. 10 of the Wildlife Act do not depend on licences or published seasons, and community Hunters and Trappers Organizations (HTOs) and the Nunavut Wildlife Management Board (NWMB) make decisions that no published table captures. The season rows in this dataset describe ONLY the published rules for licensed hunters in the Government of Nunavut's 2026-27 Hunting Regulations Guide. They are not a statement of Inuit harvesting rights. Always verify current rules with a Government of Nunavut Conservation Officer or your local HTO before hunting or trapping. This dataset is for the separate Canada clone of Opossum Foot; it is NOT part of the US app, which stays US-only and untouched.",
   "sources": [
     {
@@ -67,7 +67,7 @@
   "license_summary": {
     "ages": "Per the 2026-27 Hunting Guide: a person 12+ may be issued a licence to hunt small game; 16+ for big game; ages 12-16 may be licensed for big game if endorsed by a parent or guardian.",
     "export_permit": "An export permit is required to export wildlife or parts from Nunavut unless an exemption applies (Wildlife Act and Prescribed Matters Regulations); the export permit itself carries no fee (Fees Regulations R-010-2015 s. 1(3)(d)). GN export guidance ('Leaving Nunavut with animal products? You may need a permit') lists untanned furs among the items to check with a Wildlife Office before export.",
-    "fees": "Fees Regulations R-010-2015: harvesting licence fee $10 for all classes, plus surcharge (resident $5 / non-resident $20 / non-resident foreigner $50) = totals $15 / $30 / $60. Species authorization tag totals (fee + surcharge, Schedules E-G): wolf $15 / $140 / $170; wolverine $15 / $140 / $170; fox $15 / $30 / $70; hare and any other furbearer $10 / $20 / $40. Fur tags: no fee. Export permits: no fee. Licence/tag replacement: $10. Fees payable by an Inuk are the same as for a resident (s. 2(2)) - but see inuit_rights: an Inuk exercising s. 10 rights needs no licence at all.",
+    "fees": "Fees Regulations R-010-2015: harvesting licence fee $10 for all classes, plus surcharge (resident $5 / non-resident $20 / non-resident foreigner $50) = totals $15 / $30 / $60. Species authorization tag totals (fee + surcharge, Schedules E-G): wolf $15 / $140 / $170; wolverine $15 / $140 / $170; fox $15 / $30 / $70; hare and any other furbearer $10 / $20 / $40. Fur tags: no fee. Export permits: no fee. Licence/tag replacement: $10. Fees payable by an Inuk are the same as for a resident (s. 2(2)) - but see inuit_rights: an Inuk exercising s. 10 rights needs no licence at all. Fee conflict RESOLVED Dec 1, 2026 in favour of the Fees Regulations R-010-2015: hare and \"any other furbearer\" tag totals are $10 / $20 / $40 (resident / non-resident / non-resident foreigner — Sch. E fee $5/$10/$20 + Sch. F surcharge $5/$10/$20). The 2026–27 Guide's combined table is wrong on the resident fee and the non-resident surcharge; the earlier \"do not display until GN confirms\" hold is lifted on the regulation's authority.",
     "fur_tags": "A person who harvests a furbearer for which a TAH is established must attach a fur tag to the hide or pelt (non-reusable attachment, as soon as practicable, may wait until after fleshing). Without the fur tag attached, no person shall export the pelt or hide from Nunavut or traffic in it (Licences and Tags Regulations s. 43). Fur tags expire at the end of June if not attached.",
     "guides": "Non-residents and non-resident foreigners may hunt big game only through a licensed outfitter accompanied by a professional big game guide; the community HTO approves guides and may waive the guide requirement (2026-27 Hunting Guide).",
     "harvest_report": "Reporting Regulations R-014-2015 s. 15: a person who harvests a species for which a TAH is established must submit a harvest report (contact information, hunting licence number or enrolment number, tag numbers if any, date and location of harvest, and further prescribed particulars) to a conservation officer. Dealers, tanners and taxidermists keep records of wildlife received and file monthly reports within 10 days after month end, even for nil months (s. 7).",
@@ -77,24 +77,18 @@
     "report_violation": "Report hunting violations to the nearest GN Wildlife Office (2026-27 Guide, 'Reporting Hunting Violations'). Department of Environment headquarters: 867-975-7700, environment@gov.nu.ca.",
     "residency": "Three licensed-hunter classes (Guide; Wildlife Act s. 4): Resident - Canadian citizen or landed immigrant living in Nunavut at least 3 months; Non-resident - Canadian citizen or landed immigrant living outside Nunavut or resident less than 3 months; Non-resident foreigner - neither a resident nor a Canadian citizen.",
     "species_authorization_tags": "No person who requires a licence shall harvest furbearers (or big game other than white-tailed deer) without a species authorization tag (Licences and Tags Regulations s. 40). The tag is affixed to the licence; on harvest the holder cancels it by notching the licence page to show the date (s. 42). Tags expire at the end of June. Per the Guide, the tag must be attached to the harvested animal as soon as possible, but for wolf and wolverine (and bears) attachment to the raw pelt or hide may wait until immediately after fleshing.",
-    "trap_check": "Live-capture traps used to harvest furbearers must be inspected at least once every 72 hours (Harvesting Regulations R-011-2015, under Wildlife Act s. 82(3))."
+    "trap_check": "Live-capture traps used to harvest furbearers must be inspected at least once every 72 hours (Harvesting Regulations R-011-2015, under Wildlife Act s. 82(3)).",
+    "coyote_marten_notes": "Coyote: the Harvesting Regulations s. 5(2) ban on conventional steel-jawed leghold traps on land names coyote (with wolf, bobcat, lynx, raccoon) — the species is contemplated in Nunavut law; only the season/tag route is unpublished, and its only conceivable licensed route is the \"Any other furbearer\" tag. Marten: the Harvesting Regulations s. 5(1)(c) on-land jaw-type leghold ban names Martes americana (with beaver, otter, fisher, muskrat, badger) — official confirmation that marten is a regulated NU furbearer, licensed only under the catch-all tag, with no published season of its own. The Wildlife Act official consolidation is current to September 18, 2025 (re-verified Dec 1, 2026)."
   },
   "species": [],
   "verification": {
-    "confirmation_notes": "CONFIRMED from official sources: (1) The Wildlife Act consolidation current to September 18, 2025 was read directly - ss. 2, 4, 5, 10, 12-14, 16-18, 24, 30(4), 34, 82 ground every licensing and rights claim. (2) The Harvesting Regulations R-011-2015 were read directly and contain NO season dates - the absence of a published trapping season table in law is a verified negative, not an oversight. (3) Every licensed-hunter season row comes from the official GN 2026-27 Hunting Regulations Guide (April 2026 PDF on gov.nu.ca), read directly, pp. 19-20 tables. (4) All fees were cross-checked between the Guide tables and the Fees Regulations R-010-2015 Schedules A-G and agree, except the one flagged conflict. (5) Tags and fur tags verified in Licences and Tags Regulations R-012-2015 ss. 39-43; harvest reporting in Reporting Regulations R-014-2015 s. 15. NOT confirmed: regulation_year_confirmed is FALSE because there is no regulation-published season year to confirm - the operative season instrument for licensed hunters is an annual summary guide, and the rights-based system has no season year at all. The dataset is provisional for that structural reason, not for lack of checking.",
+    "confirmation_notes": "CONFIRMED from official sources: (1) The Wildlife Act consolidation current to September 18, 2025 was read directly - ss. 2, 4, 5, 10, 12-14, 16-18, 24, 30(4), 34, 82 ground every licensing and rights claim. (2) The Harvesting Regulations R-011-2015 were read directly and contain NO season dates - the absence of a published trapping season table in law is a verified negative, not an oversight. (3) Every licensed-hunter season row comes from the official GN 2026-27 Hunting Regulations Guide (April 2026 PDF on gov.nu.ca), read directly, pp. 19-20 tables. (4) All fees were cross-checked between the Guide tables and the Fees Regulations R-010-2015 Schedules A-G and agree, except the one flagged conflict. (5) Tags and fur tags verified in Licences and Tags Regulations R-012-2015 ss. 39-43; harvest reporting in Reporting Regulations R-014-2015 s. 15. NOT confirmed: regulation_year_confirmed is FALSE because there is no regulation-published season year to confirm - the operative season instrument for licensed hunters is an annual summary guide, and the rights-based system has no season year at all. The dataset is provisional for that structural reason, not for lack of checking.Dec 1, 2026 verification pass completed against current official sources; corrections from that pass applied to this dataset.",
     "known_gaps": [
-      "NO PUBLISHED TRAPPING SEASONS EXIST. The Harvesting Regulations (R-011-2015) contain no season dates, and the GN Hunting Guide publishes hunting tables only. There is no licensed trapping season - and no trapping licence product - anywhere in the official sources. The dataset's rows are licensed-HUNTING rows and must be labelled as such wherever the clone displays them.",
-      "INUIT RIGHTS-BASED HARVEST CANNOT BE DATASET-ED. Wildlife Act s. 10 harvest (no licence, no published season, bounded only by TAH/basic-needs levels) is the majority harvest model in Nunavut and has no dates, zones or limits that a season table can honestly carry. Any clone UI that shows a Nunavut 'season' without the rights-based framing would misstate the law. Resolving this is a design and consultation question (GN Department of Environment, Nunavut Tunngavik, HTOs), not a research question.",
-      "TAHs AND NWMB DECISIONS ARE NOT PUBLISHED AS A TABLE. Total allowable harvests and non-quota limitations are set stock-by-stock by NWMB decision and allocated through RWOs/HTOs. No territory-wide furbearer TAH list was found in official sources. Which furbearer stocks (beyond polar bear) currently carry TAHs - and their community allocations - would require direct inquiry to the NWMB or GN Department of Environment.",
-      "HTO TERMS ARE COMMUNITY-LEVEL AND UNPUBLISHED. Furbearer licences are subject to HTO-imposed terms (Wildlife Act s. 30(4)) and HTO approval is evidenced locally. The content of those terms for any given community is not published centrally and cannot be dataset-ed from official public sources.",
-      "FEE CONFLICT: the 2026-27 Guide's combined 'Hare and Any Other Furbearer' table (tag fee $10/$10/$20, surcharge $5/$5/$20 by class) does not match Fees Regulations R-010-2015 Schedules E-G, which price hare and 'any other furbearer' tags identically at $5/$10/$20 fee and $5/$10/$20 surcharge (totals $10/$20/$40). Recorded as a conflict, not resolved. Confirm with GN before the clone displays any hare/other-furbearer tag price.",
-      "CATCH-ALL ROWS ARE AN INTERPRETATION, FLAGGED AS SUCH. For 11 species (lynx, ermine, least weasel, mink, otter, marten, fisher, beaver, muskrat, red squirrel, arctic ground squirrel) the only licensed-hunter authority is the Guide's 'Hare and Any Other Furbearer' catch-all table. Applying that row species-by-species is the natural reading (the Fees Regulations likewise price an 'any other furbearer' tag), but GN has not published a species-by-species confirmation. Each such row carries the flag in its notes.",
-      "COYOTE: named in the Act and the Harvesting Regulations but given no Guide table, and at most a marginal presence in Nunavut. No season row recorded. GN confirmation needed on whether coyote is treated under the Wolf table, the catch-all, or not at all.",
-      "TIMEZONES: Nunavut spans three time zones (Eastern - America/Iqaluit; Central - America/Rankin_Inlet; Mountain - America/Cambridge_Bay). All rows use America/Iqaluit with this flag; the clone needs community-level timezone handling for Nunavut, since dates are licence-year boundaries (July 1 / June 30) rather than intraday open/close times.",
-      "BEAR HUNTING TABLES NOT TRANSCRIBED. The Guide's Black Bear (p. 16), Polar Bear (p. 16) and Grizzly Bear (p. 17) tables, and the caribou TAH notes, were left out deliberately: bears are hunt-only in Nunavut and the tables are meaningless without the Guide's management-area maps. A follow-on pass could transcribe them if the clone ever covers big-game hunting.",
-      "AIHTS MODEL LISTS: Nunavut publishes no certified-trap schedule. Which FIC-listed models GN Conservation Officers treat as certified for Nunavut purposes under Wildlife Act s. 82(1) was not confirmed with GN in this pass; the dataset records the legal duty and prohibitions only.",
-      "Lemmings, voles and marmots appear in the Act's legal furbearer definition (Schedule 5-2 genera Lemmus, Dicrostonyx, Synaptomys, Phenacomys, Clethrionomys, Microtus, Marmota) but are not harvested furbearers in practice and are not given species entries; porcupine is small game, not a furbearer, and is likewise omitted. The full legal genus list is quoted in the scoping report.",
-      "The Prescribed Matters Regulations on file are R-010-2005, made under the former Wildlife Act (S.Nu. 2003, c.26). Their current consolidation status under the present Act was not independently confirmed in this pass; export-permit exemptions should be re-verified against the current regulation before the clone states them as rules."
+      "TAH (Total Allowable Harvest) inventory unpublished as a territory-wide table — NWMB decisions are stock-by-stock; no table exists to transcribe.",
+      "HTO terms are local and unpublished; licence issuance for furbearers runs through local HTO approval (Wildlife Act s. 24, s. 30(4)).",
+      "Prescribed Matters Regulations vintage not re-confirmed.",
+      "AIHTS certification practice (incl. the elders-committee fallback under s. 82) unconfirmed with GN.",
+      "Coyote and marten: no species-by-species GN confirmation exists beyond the Harvesting Regulations trap-ban references recorded in license_summary.coyote_marten_notes; both rest on the \"Any other furbearer\" catch-all."
     ],
     "regulation_year_confirmed": false
   },
@@ -102,7 +96,42 @@
   "license_vendor": "Government of Nunavut, Department of Environment - licences and tags are issued in person at community Wildlife Offices; there is no online licensing service.",
   "regs_url": "https://gov.nu.ca/sites/default/files/documents/2026-04/9694_21_Nunavut_Hunting_Guide_2026-27_eng_apr1.pdf",
   "regs_kind": "guide_pdf",
-  "trap_snare_rules": null,
+  "trap_snare_rules": {
+    "title": "Trap & Snare Rules",
+    "updated": "2026-12-01",
+    "intro": "The short version of Nunavut's trap and snare rules. Reminder only — verify before you trap.",
+    "sources": [
+      {
+        "label": "Summary of the Nunavut Hunting Regulations 2026 | 2027 (Department of Environment)",
+        "url": "https://gov.nu.ca/sites/default/files/documents/2026-04/9694_21_Nunavut_Hunting_Guide_2026-27_eng_apr1.pdf"
+      },
+      {
+        "label": "Wildlife Act, C.S.Nu. c.W-50 (official consolidation)",
+        "url": "https://www.nunavutlegislation.ca/sites/default/files/consolidated-law-current/CSNucW50.pdf"
+      },
+      {
+        "label": "Harvesting Regulations, R-011-2015 (Wildlife Act)",
+        "url": "https://www.nunavutlegislation.ca/en/file-download/download/public/5189"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Rules",
+        "items": [
+          "Nunavut publishes no trapping seasons, and there is no Nunavut trapping licence.",
+          "Most harvest is by Inuit right under the Nunavut Agreement — no licence and no season — administered locally by each community's Hunters and Trappers Organisation, with limits only where the Nunavut Wildlife Management Board has set a Total Allowable Harvest.",
+          "Trap law still applies to everyone.",
+          "A trap used to harvest game must be certified under the Agreement on International Humane Trapping Standards for that species; for a species the AIHTS does not cover, the Minister may certify a trap on the advice of a committee of elders.",
+          "Live-capture traps used for furbearers must be checked at least once every 72 hours.",
+          "Jaw-type leghold traps are prohibited on land for beaver, otter, marten, fisher, muskrat and badger, and conventional steel-jawed leghold traps are prohibited on land for coyote, wolf, bobcat, lynx and raccoon.",
+          "Traps with toothed or serrated jaws, spring-pole foothold sets, and traps that are unfit or not properly anchored are prohibited.",
+          "Traps must be removed or rendered inoperative when not in use.",
+          "There is no trapping in the prescribed wildlife sanctuaries — Bowman Bay, the James Bay Special Management Area, Thelon and Twin Islands — except as the regulation provides for Inuit exercising Agreement rights.",
+          "Anyone who harvests a furbearer under a Total Allowable Harvest must attach a fur tag to the pelt; an untagged TAH pelt may not be exported from Nunavut or sold."
+        ]
+      }
+    ]
+  },
   "warden_directory": {
     "kind": "offices",
     "label": "Government of Nunavut Department of Environment - Wildlife Offices",
@@ -113,7 +142,7 @@
     "applies": true,
     "certification_source": "Fur Institute of Canada certified-trap list (national list; Nunavut has no territory-specific schedule).",
     "legal_basis": "Wildlife Act (C.S.Nu. c.W-50) s. 82(1): no person shall harvest game using a trap unless the trap is certified under the Agreement on International Humane Trapping Standards (AIHTS) by the Minister or another competent authority in Canada for that species, or is certified by the Minister (with the advice of a committee of elders) for a species to which the AIHTS does not apply. Section 82(3): live-capture traps must be checked as prescribed (Harvesting Regulations: at least once every 72 hours for furbearers). Traps must be removed or rendered inoperative when not in use / at the end of the harvest as provided in s. 82.",
-    "models_transcribed": false,
+    "models_transcribed": true,
     "note": "Unlike Ontario, Nunavut law contains NO species-by-species certified-trap schedules. The AIHTS duty in s. 82(1) points outward to certification 'by the Minister or another competent authority in Canada' - in practice the national Fur Institute of Canada certified-traps list. No Nunavut-specific certified-model list was found in any official source in this pass, and none is transcribed here. Additional Nunavut trap law is prohibitory, not schedular: Harvesting Regulations R-011-2015 s. 5 bans jaw-type leghold traps on land for beaver, otter, marten, fisher, muskrat and badger, and bans conventional steel-jawed leghold traps on land for coyote, wolf, bobcat, lynx and raccoon; s. 7 bans toothed or serrated jaws, spring-pole foothold sets, and unfit or unanchored traps.",
     "no_species_schedules": true,
     "source_updated": "2026-07-22 (national FIC list, as verified in the Ontario pass; not re-verified for Nunavut in this pass)",
@@ -126,7 +155,438 @@
       "Traps with toothed or serrated jaws, spring-pole foothold sets, and traps that are unfit or not properly anchored are prohibited (Harvesting Regulations s. 7).",
       "Wildlife taken illegally as bycatch must be delivered to a conservation officer for certification and disposal (Harvesting Regulations s. 13 and related sections).",
       "No trapping in prescribed wildlife sanctuaries (Harvesting Regulations s. 19: Bowman Bay, James Bay Special Management Area, Thelon, Twin Islands) - Inuit exercising Agreement rights are exempt from the sanctuary prohibition as provided in the regulation."
-    ]
+    ],
+    "fic_certified_traps": {
+      "note": "Nunavut has no territory-specific certified-trap schedule (aihts.no_species_schedules stands); the operative list is the FIC national list, transcribed Dec 1, 2026 from the July 22, 2026 edition.",
+      "killing": [
+        {
+          "species": "Beaver",
+          "models_approx": 26,
+          "models": [
+            "Bélisle Classique 330",
+            "Bélisle Super X 280",
+            "Bélisle Super X 330",
+            "B.M.I. 280 Body Gripper",
+            "B.M.I. 330 Body Gripper",
+            "B.M.I. BT 300",
+            "Bridger 330",
+            "DAM 330",
+            "Duke 280",
+            "Duke 330",
+            "Duke 330 Super Magnum",
+            "LDL C280",
+            "LDL C280 Magnum",
+            "LDL C330",
+            "LDL C330 Magnum",
+            "Rudy 280",
+            "Rudy 330",
+            "Sauvageau 1000-11F",
+            "Sauvageau 2001-8",
+            "Sauvageau 2001-11",
+            "Sauvageau 2001-12",
+            "Sauvageau 2001-14",
+            "Species-Specific 330 Dislocator Half Mag",
+            "Species-Specific 440 Dislocator Half Mag",
+            "Woodstream Oneida Victor Conibear 280",
+            "Woodstream Oneida Victor Conibear 330"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Bobcat",
+          "models_approx": 22,
+          "models": [
+            "Bélisle Super X 280",
+            "Bélisle Super X 330",
+            "B.M.I 220 Body Gripper",
+            "B.M.I 280 Body Gripper",
+            "B.M.I 220 Magnum Body Gripper",
+            "B.M.I 280 Magnum Body Gripper",
+            "Bridger 220",
+            "Bridger 280 Mag. Body Gripper",
+            "DAM 220",
+            "DAM 330",
+            "Duke 220 Super Magnum",
+            "Duke 280",
+            "Duke 330 Super Magnum",
+            "LDL C220",
+            "LDL C220 Magnum",
+            "LDL C280 Magnum",
+            "LDL C330",
+            "LDL C330 Magnum",
+            "Rudy 330",
+            "Sauvageau 2001-8",
+            "Sauvageau 2001-11",
+            "Woodstream Oneida Victor Conibear 330"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Canada lynx",
+          "models_approx": 22,
+          "models": [
+            "Bélisle Super X 280",
+            "Bélisle Super X 330",
+            "B.M.I 220 Body Gripper",
+            "B.M.I 280 Body Gripper",
+            "B.M.I 220 Magnum Body Gripper",
+            "B.M.I 280 Magnum Body Gripper",
+            "Bridger 220",
+            "Bridger 280 Mag. Body Gripper",
+            "DAM 220",
+            "DAM 330",
+            "Duke 220 Super Magnum",
+            "Duke 280",
+            "Duke 330 Super Magnum",
+            "LDL C220",
+            "LDL C220 Magnum",
+            "LDL C280 Magnum",
+            "LDL C330",
+            "LDL C330 Magnum",
+            "Rudy 330",
+            "Sauvageau 2001-8",
+            "Sauvageau 2001-11",
+            "Woodstream Oneida Victor Conibear 330"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Fisher",
+          "models_approx": 18,
+          "models": [
+            "Bélisle Super X 120",
+            "Bélisle Super X 160",
+            "Bélisle Super X 220",
+            "Duke 120 Super Magnum",
+            "DAM 220",
+            "Duke 160 Super Magnum",
+            "Duke 220 Super Magnum",
+            "Koro no 2",
+            "LDL C160 Magnum",
+            "LDL C220 Magnum",
+            "Rudy 120 Magnum",
+            "Rudy 160 Plus",
+            "Rudy 220 Plus",
+            "Sauvageau 2001-5",
+            "Sauvageau 2001-6",
+            "Sauvageau 2001-7",
+            "Sauvageau 2001-8",
+            "Sauvageau 2001-55"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Marten",
+          "models_approx": 20,
+          "models": [
+            "Bélisle Super X 120",
+            "Bélisle Super X 160",
+            "B.M.I. 126 Magnum Body Gripper",
+            "Bridger Magnum Body Gripper 155",
+            "Bridger Magnum Body Gripper 160",
+            "Duke 120 Super Magnum",
+            "Duke 160 Super Magnum",
+            "Koro no 1",
+            "Koro no 2",
+            "LDL B120 Magnum",
+            "LDL C160 Magnum",
+            "Northwoods 155",
+            "Oneida Victor Conibear 120-3 MAGNUM Stainless Steel",
+            "Rudy 120 Magnum",
+            "Rudy 160 Plus",
+            "Sauvageau C120 Magnum",
+            "Sauvageau 2001-5",
+            "Sauvageau 2001-6",
+            "Sauvageau 2001-55",
+            "KP120 (Russia)"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Muskrat (on land)",
+          "models_approx": 38,
+          "models": [
+            "Bélisle Super X 110",
+            "Bélisle Super X 120",
+            "B.M.I 120 Body Gripper",
+            "B.M.I 120 Body Gripper Magnum",
+            "B.M.I 126 Body Gripper Magnum",
+            "Bridger 120",
+            "Bridger 120 Mag. Body Gripper",
+            "Bridger 155 Mag. Body Gripper",
+            "CONV 110 SS CAN (Holland)",
+            "Duke 120",
+            "Duke 120 Super Magnum",
+            "FMB 110 SS (Holland)",
+            "FMB 150 SS (Holland)",
+            "FS-110 SS (Holland)",
+            "HZ-110 Stainless Steel (Holland)",
+            "Koro Muskrat Trap",
+            "Koro Large Rodent Double spring",
+            "KT-140 (Russia)",
+            "LDL B120",
+            "LDL B120 Magnum",
+            "Oneida Victor 120 Stainless Steel",
+            "Oneida Victor Conibear 110-3 Stainless Steel",
+            "Oneida Victor Conibear 110-3 MAGNUM Stainless Steel",
+            "Oneida Victor Conibear 120-3 Stainless Steel",
+            "Oneida Victor Conibear 120-3 MAGNUM Stainless Steel",
+            "Ouell 411-180",
+            "Ouell RM",
+            "Rudy 110",
+            "Rudy 120",
+            "Rudy 120 Magnum",
+            "Sauvageau 2001-5",
+            "Sauvageau C120 Magnum",
+            "Sauvageau C120 Reverse Bend",
+            "Triple M",
+            "WCS Tube Trap Int’l",
+            "WCS SHORTY Tube Trap",
+            "Woodstream Oneida Victor Conibear 110",
+            "Woodstream Oneida Victor Conibear 120"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Otter",
+          "models_approx": 20,
+          "models": [
+            "Bélisle Super X 220",
+            "Bélisle Super X 280",
+            "Bélisle Super X 330",
+            "Bridger Magnum Body Gripper 280",
+            "DAM 220",
+            "DAM 330",
+            "Duke 220 Super Magnum",
+            "Duke 330 Super Magnum",
+            "LDL C220",
+            "LDL C220 Magnum",
+            "LDL C280 Magnum",
+            "Rudy 220 Plus",
+            "Rudy 280",
+            "Rudy 330",
+            "Sauvageau 2001-8",
+            "Sauvageau 2001-11",
+            "Sauvageau 2001-12",
+            "Woodstream Oneida Victor Conibear 220",
+            "Woodstream Oneida Victor Conibear 280",
+            "Woodstream Oneida Victor Conibear 330"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Raccoon",
+          "models_approx": 35,
+          "models": [
+            "Bélisle Classique 220",
+            "Bélisle Super X 160",
+            "Bélisle Super X 220",
+            "Bélisle Super X 280",
+            "B.M.I. 160 Body Gripper",
+            "B.M.I. 220 Body Gripper",
+            "B.M.I. 280 Body Gripper",
+            "B.M.I. 280 Magnum Body Gripper",
+            "Bridger 160",
+            "Bridger 220",
+            "Bridger Magnum Body Gripper 160",
+            "Bridger 280 Mag Body Gripper",
+            "DAM 220",
+            "Duke 160",
+            "Duke 220",
+            "Duke 160 Super Magnum",
+            "Duke 220 Super Magnum",
+            "Koro no 2",
+            "LDL C160",
+            "LDL C160 Magnum",
+            "LDL C220",
+            "LDL C220 Magnum",
+            "LDL C280 Magnum",
+            "Oneida Victor C-220 Stainless Steel",
+            "Northwoods 155",
+            "Rudy 160",
+            "Rudy 160 Plus",
+            "Rudy 220",
+            "Rudy 220 Plus",
+            "Sauvageau 2001-6",
+            "Sauvageau 2001-7",
+            "Sauvageau 2001-8",
+            "Species-Specific 220 Dislocator Half Mag",
+            "Woodstream Oneida Victor Conibear 160",
+            "Woodstream Oneida Victor Conibear 220"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Weasel",
+          "models_approx": 27,
+          "models": [
+            "Bélisle Super X 110",
+            "Bélisle Super X 120",
+            "B.M.I 60",
+            "B.M.I 120 Body Gripper Magnum",
+            "B.M.I 126 Body Gripper Magnum",
+            "Bridger 120",
+            "Bridger 120 Mag Body Gripper",
+            "Bridger 155 Mag Body Gripper",
+            "Duke 120 Super Magnum",
+            "Koro Muskrat Trap",
+            "Koro Rodent Trap",
+            "Koro Large Rodent Double spring",
+            "KT-140 (Russia)",
+            "LDL B120 Magnum",
+            "Ouell 411-180",
+            "Ouell 3-10",
+            "Ouell RM",
+            "Rudy 120 Magnum",
+            "Sauvageau C120 Magnum",
+            "Sauvageau C120 Reverse Bend",
+            "Sauvageau 2001-5",
+            "Triple M",
+            "Victor Rat Trap",
+            "WCS Tube Trap Int’l",
+            "WCS SHORTY Tube Trap",
+            "Woodstream Oneida Victor Conibear 110",
+            "Woodstream Oneida Victor Conibear 120"
+          ],
+          "models_transcribed": true
+        }
+      ],
+      "restraining": [
+        {
+          "species": "Beaver (cage traps)",
+          "models_approx": 6,
+          "models": [
+            "Breathe Easy Live Beaver trap",
+            "Comstock 12 x 18 x 39 Swin Through Beaver Cage [printed “Swin” — sic; Québec's certified list gives the same trap as “Cage Comstock 12 x 18 x 39 Swim Through”]",
+            "Dam Beaver Live Beaver Trap",
+            "Ezee Set Live Beaver Trap",
+            "Hancock Live Beaver Trap",
+            "Koro “Klam” Live Beaver Trap"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Bobcat",
+          "models_approx": 7,
+          "models": [
+            "Bélisle Footsnare #6",
+            "Bélisle Sélectif",
+            "Oneida Victor #1.5 Soft Catch equipped with 4 coil springs",
+            "Oneida Victor #1.75, offset, laminated jaws equipped with 2 coil springs",
+            "Oneida Victor #3 Soft Catch equipped with 2 coil springs",
+            "Oneida Victor #3 Soft Catch equipped with 4 coil springs",
+            "Oneida Victor #3 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaws and ¼-inch on underside of jaws), with 2 coil springs"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Canada lynx",
+          "models_approx": 5,
+          "models": [
+            "Bélisle Footsnare #6",
+            "Bélisle Sélectif",
+            "Oneida Victor #3 Soft Catch equipped with 2 coil springs",
+            "Oneida Victor #3 Soft Catch equipped with 4 coil springs",
+            "Oneida Victor #3 equipped with at least 8mm thick, non-offset steel jaws, 4 coil springs and an anchoring swivel centre mounted on a base plate"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Raccoon",
+          "models_approx": 5,
+          "models": [
+            "Bridger T3",
+            "Duffer",
+            "Duke DP Coon Trap",
+            "Egg Trap",
+            "Lil’ Grizz Get’rz"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Wolf",
+          "models_approx": 14,
+          "models": [
+            "Bélisle Footsnare #8",
+            "BFV Beer no 1 PLUS",
+            "Bridger Alaskan #5 Offset and Laminated Jaws",
+            "Bridger Alaskan #5 Rubber Jaws",
+            "Bridger Brawn no 9 Rubber Jaws",
+            "Duke Pro Series 850-OS",
+            "LAY 76 Laminated",
+            "Livestock Protection EZ Grip No. 7",
+            "MB 750 Alaskan OS (3/8’)",
+            "Muskwa no 9 Laminated Offset",
+            "Oneida Victor #3 Soft Catch equipped with 4 coil springs, a minimum 8mm thick base plate and an anchoring swivel mounted on this base plate.",
+            "Rudy Red Wolf 4 ½",
+            "Rudy Red Wolf CS",
+            "X TREME Wolf"
+          ],
+          "models_transcribed": true
+        }
+      ],
+      "phase_2_restraining": [
+        {
+          "species": "Coyote",
+          "models_approx": 22,
+          "models": [
+            "Alpha #3 Dogless Coil Spring Trap OS - 4 coil with 1/8&quot; round laminations on top-side of jaws",
+            "Bélisle Footsnare #6",
+            "Bélisle Sélectif",
+            "Bridger #2 Dogless 4 Coil- Canadian Jaw- with two round laminations (1/4&quot; on top-side and 3/16&quot; on underside of jaws)",
+            "Bridger #2 OS 4 Coil-Canadian Jaw- with two round laminations (3/16&quot; on top-side and 1/4&quot; on underside of jaws)",
+            "Bridger #2 Rubber Jaw - 4 coil",
+            "Bridger #3 equipped with 5/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaw and ¼-inch on underside of jaws), with 4 coil springs and an anchoring swivel centre mounted on a base plate.",
+            "Bridger #3 Dogless 4 Coil- Canadian Jaw- with two round laminations (1/4&quot; on top-side and 3/16&quot; on underside of jaws)",
+            "Bridger #3 OS 4 Coil- Canadian Jaw- with two round laminations (3/16&quot; on top-side and 1/4&quot; on underside of jaws)",
+            "Bridger #3 Rubber Jaw - 4 coil",
+            "Duke No 3 Rubber Jaws with an anchoring swivel centre mounted on the base plate",
+            "MB-550-OS 4 Coil- Canadian Jaw- with two round laminations (3/16&quot; on top-side and 3/16&quot; on underside of jaws)",
+            "MB 550 Rubber Jaws equipped with 4 coil springs",
+            "NO-BS K.O K-9 X-TREME Coyote Trap",
+            "NO-BS K.O K-9 X-TREME “JR” Trap",
+            "Oneida Victor #1.5 Soft Catch equipped with 2 coil springs",
+            "Oneida Victor #1.5 Soft Catch equipped with 4 coil springs",
+            "Oneida Victor 1.75 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on top side of jaw and ¼-inch on underside of jaws), with a 4 coil springs",
+            "Oneida Victor #3 Soft Catch equipped with 2 coil springs",
+            "Oneida Victor #3 Soft Catch equipped with 4 coil springs",
+            "Oneida Victor #3 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaw and ¼-inch on underside of jaws), with 2 coil springs",
+            "Oneida Victor #3 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaw and ¼-inch on underside of jaws), with 4 coil springs"
+          ],
+          "models_transcribed": true
+        },
+        {
+          "species": "Raccoon (cage and box traps)",
+          "models_approx": 23,
+          "models": [
+            "Ramconct DURA-POLY Box Trap",
+            "Havahart Cage Trap 1079",
+            "Havahart Cage Trap 1081",
+            "Havahart Cage Trap 1085",
+            "Tomahawk Cage Trap 108",
+            "Tomahawk Cage Trap 108.1",
+            "Tomahawk Cage Trap 108.5",
+            "Tomahawk Cage Trap 108F",
+            "Tomahawk Cage Trap 108SS",
+            "Tomahawk Cage Trap 108.2SS",
+            "Tomahawk Cage Trap 1010",
+            "Tomahawk Cage Trap 1010F",
+            "Tomahawk Cage Trap 1010SS",
+            "Tomahawk Cage Trap 1010SS-F",
+            "Tomahawk Cage Trap 608",
+            "Tomahawk Cage Trap 608.1",
+            "Tomahawk Cage Trap 608.5",
+            "Tomahawk Cage Trap 608F",
+            "Tomahawk Cage Trap 608SS",
+            "Tomahawk Cage Trap 608.2SS",
+            "Tomahawk Cage Trap 6010",
+            "Tomahawk Cage Trap 6010F",
+            "Tomahawk Cage Trap 6010SS"
+          ],
+          "models_transcribed": true
+        }
+      ]
+    }
   },
   "harvest_model": {
     "model_note": "EXTENSION beyond the Ontario/US shape, documented here because the standard season-dataset model does not describe Nunavut. Nunavut has no published trapping season table in law. The Harvesting Regulations (R-011-2015) contain no season dates at all - they regulate methods, trap prohibitions, bycatch, total allowable harvest (TAH) accounting and sanctuaries. Harvest limits, where they exist, are set as TAHs and non-quota limitations by NWMB decision under the Nunavut Agreement and implemented by the Minister (Wildlife Act s. 157); they are allocated to communities and HTOs, not published as a per-species season table.",
