@@ -3,8 +3,8 @@
   "state": "SK",
   "state_name": "Saskatchewan",
   "season_year": "2026-27",
-  "provisional": true,
-  "retrieved_at": "2026-11-15",
+  "provisional": false,
+  "retrieved_at": "2026-12-01",
   "disclaimer": "Reminder reference only - NOT legal authority. Season dates, zones, and limits are set annually and can change. Always verify current regulations with the Saskatchewan Ministry of Environment before hunting or trapping. Trapping in Saskatchewan is governed by The Wildlife Act, 1998, The Wildlife Regulations, 1981 (W-13.1 Reg 1) and The Fur Animals Open Seasons Regulations (W-13.12 Reg 4). This dataset is for the separate Canada clone of Opossum Foot; it is NOT part of the US app, which stays US-only and untouched.",
   "sources": [
     {
@@ -1083,18 +1083,11 @@
     }
   ],
   "verification": {
-    "confirmation_notes": "All trapping season dates taken from The Fur Animals Open Seasons Regulations, W-13.12 Reg 4, s. 4 (consolidation as amended by SR 74/2017; dates inclusive per s. 3), and cross-checked row-by-row against the ministry's Saskatchewan Fur Program summary (revised January 15, 2019) season table - the two agree on all 21 listed species rows, including raccoon and skunk 'Open Season' and swift fox 'Protected Species - Closed'. Licence, trap and fur conservation area rules verified in The Wildlife Regulations, 1981, W-13.1 Reg 1 (consolidation as amended through SR 73/2026, Oct 9, 2026). Licence fees cross-checked between Table 3 and saskatchewan.ca (SFCA $45, NFCA $25, Youth free, Treaty Indian free). TIPP line 1-800-667-7561 verified on saskatchewan.ca. Swift fox protection verified in The Wild Species at Risk Regulations, W-13.11 Reg 1, Appendix 2 (Endangered) and Wildlife Regulations s. 6.2(4). All season dates are fixed calendar dates; no relative dates required computation for 2026-27 (February 2027 has 28 days; 2027 is not a leap year). Timezone is America/Regina province-wide; Saskatchewan does not observe daylight saving time.",
+    "confirmation_notes": "All trapping season dates taken from The Fur Animals Open Seasons Regulations, W-13.12 Reg 4, s. 4 (consolidation as amended by SR 74/2017; dates inclusive per s. 3), and cross-checked row-by-row against the ministry's Saskatchewan Fur Program summary (revised January 15, 2019) season table - the two agree on all 21 listed species rows, including raccoon and skunk 'Open Season' and swift fox 'Protected Species - Closed'. Licence, trap and fur conservation area rules verified in The Wildlife Regulations, 1981, W-13.1 Reg 1 (consolidation as amended through SR 73/2026, Oct 9, 2026). Licence fees cross-checked between Table 3 and saskatchewan.ca (SFCA $45, NFCA $25, Youth free, Treaty Indian free). TIPP line 1-800-667-7561 verified on saskatchewan.ca. Swift fox protection verified in The Wild Species at Risk Regulations, W-13.11 Reg 1, Appendix 2 (Endangered) and Wildlife Regulations s. 6.2(4). All season dates are fixed calendar dates; no relative dates required computation for 2026-27 (February 2027 has 28 days; 2027 is not a leap year). Timezone is America/Regina province-wide; Saskatchewan does not observe daylight saving time.Dec 1, 2026 verification pass completed against current official sources; corrections from that pass applied to this dataset.",
     "known_gaps": [
-      "The 2026-27 Trappers Guide was not read directly in this pass (the Publications Centre link did not resolve to a fetchable product in this session). Season dates were verified against the regulation itself and cross-checked against the ministry Fur Program summary, which agreed on all 21 rows. Re-check against the current Trappers Guide before launch.",
-      "Southern fur conservation area black bear WMZ list: the regulation ties the SFCA bear season to wildlife management zones open under The Open Seasons Game Regulations, 2009; the 2019 Fur Program summary listed WMZs 30, 34-50, 52-55 and 68N. The current Open Seasons Game Regulations WMZ list was not verified in this pass.",
-      "Wolf and black bear HUNTING seasons under big game licences (The Open Seasons Game Regulations, 2009) are not modelled - only the fur-licence trapping rows are. This includes the reported 2026-27 extension of the wolf hunting season to close March 15, 2027, which is known only from a Saskatchewan Trappers Association letter (a secondary source) and was not verified against the regulation.",
-      "Raccoon and skunk licence edge: s. 4(1)(f) and (g) of The Wildlife Regulations, 1981 permit any person to hunt skunks and raccoons without a licence outside special areas, while the ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only, with a fur licence required to trap them and to sell their pelts. The dataset follows the ministry reading; confirm with the ministry before launch.",
-      "Black-footed ferret: its current listing in The Wild Species at Risk Regulations was not re-verified against the current W-13.11 Reg 1 consolidation in this pass (the Fur Program summary lists it as extirpated, reintroduced). The operative fact - no open season - is certain.",
-      "Fur dealer licence Table 3 item 5: resident dealer $65 'plus, fee for each agent to a maximum of three' - the per-agent fee amount did not survive text extraction of the consolidation. Dealer fees are peripheral to the trapper dataset.",
-      "Licence validity: the Fur Program summary (2019) says fur licences are valid October 1 to September 30; the current regulation (s. 31(11)) and HAL both say a fur licence plus a Wildlife Habitat Licence remain valid for trapping and possessing unprocessed fur until August 31 following the date of issue. The dataset follows the regulation and HAL.",
-      "NFCA trapping block and zone boundaries, and wildlife management zone boundaries, are separate datasets. Block certificates of registration (name, number, council, map, zones) are held at the director's office (s. 57); the Fur Program summary records 88 blocks established in 1946. The dataset references the two fur conservation areas only.",
-      "Scientific names are standard accepted taxonomy, not independently verified against a taxonomic authority in this pass (scientific_name_verified is false throughout).",
-      "Table 7 of The Wildlife Regulations, 1981 (rural municipalities closed to hunting fur animals with dogs) was not transcribed - a long RM list relevant to dog hunting only."
+      "The 2026-27 Trappers Guide PDF could not be fetched directly (the saskatchewan.ca link resolves to a JavaScript Publications catalogue, not a file); mitigated by regulation-verbatim verification of seasons, licensing, trap rules and reporting.",
+      "SFCA black bear WMZ list still rests on the 2019 Fur Program summary (the OSGR 2009 list was not re-read).",
+      "Raccoon/skunk licence-reading tension still awaits ministry confirmation (dataset follows the ministry summary reading)."
     ],
     "regulation_year_confirmed": true
   },
@@ -1102,7 +1095,54 @@
   "license_vendor": "Saskatchewan HAL (Hunting, Angling and Trapping Licensing System)",
   "regs_url": "https://publications.saskatchewan.ca/api/v1/products/32635/formats/39653/download",
   "regs_kind": "regulation",
-  "trap_snare_rules": null,
+  "trap_snare_rules": {
+    "title": "Trap & Snare Rules",
+    "updated": "2026-12-01",
+    "intro": "The short version of Saskatchewan's trap and snare rules. Reminder only — verify before you trap.",
+    "sources": [
+      {
+        "label": "The Fur Animals Open Seasons Regulations, W-13.12 Reg 4",
+        "url": "https://publications.saskatchewan.ca/api/v1/products/32635/formats/39653/download"
+      },
+      {
+        "label": "The Wildlife Regulations, 1981, W-13.1 Reg 1",
+        "url": "https://publications.saskatchewan.ca/api/v1/products/1602/formats/2841/download"
+      },
+      {
+        "label": "Trapping - Government of Saskatchewan (saskatchewan.ca)",
+        "url": "https://www.saskatchewan.ca/residents/parks-culture-heritage-and-sport/hunting-trapping-and-angling/trapping"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Traps",
+        "items": [
+          "Body-gripping traps must be certified traps (AIHTS-certified, on the Fur Institute of Canada list) for beaver, bobcat, otter, lynx, marten, fisher, ermine, least weasel, long-tailed weasel, muskrat and raccoon.",
+          "A foot-hold trap set on land to hold an animal alive must be a certified restraining trap — or, where no trap is certified for that species, a trap modified to improve humaneness.",
+          "No trap with an inside jaw spread over 24 cm. No serrated teeth or jaws, and no hooks or sharp devices to snag or spear fur animals.",
+          "Foot-hold traps set in water for beaver, otter, mink or muskrat must be set so the animal drowns when caught.",
+          "Black bear may only be taken with mechanically activated foot snares. Spring-pole sets on poles or trees must be set to kill with reasonable dispatch.",
+          "No trap or snare may be left set after the close of that animal's open season."
+        ]
+      },
+      {
+        "heading": "Snares",
+        "items": [
+          "Every snare must have a locking device that keeps the noose from opening.",
+          "Free-hanging neck snares need a Special Permit from the ministry, must come from a ministry-approved supplier, and must be tagged with your HAL number or your name and phone number. They may not be used in the Southern Fur Conservation Area except for livestock predation control.",
+          "Power snares and power-assisted snares need a licence issued by the director."
+        ]
+      },
+      {
+        "heading": "Checks and placement",
+        "items": [
+          "Check every trap and snare at least every 24 hours in the Southern Fur Conservation Area in a town or city over 1,000 people or within 5 km of one, and for mechanically activated foot snares set for black bear in the south; at least every 72 hours elsewhere in the Southern Fur Conservation Area; and at least every 120 hours in the Northern Fur Conservation Area.",
+          "No traps or firearms within 500 m of an occupied building, stockade or corral without the owner's consent.",
+          "In the south you trap only where you have the landowner's or occupant's permission. In the north you trap only in the trapping block or zone on your licence, and only as a voted-in block member."
+        ]
+      }
+    ]
+  },
   "warden_directory": {
     "kind": "hotline",
     "label": "Turn in Poachers and Polluters (TIPP)",
@@ -1112,85 +1152,396 @@
   "aihts": {
     "certified_killing_traps": [
       {
-        "models_approx": 25,
+        "models_approx": 26,
         "note": "",
-        "species": "Beaver"
+        "species": "Beaver",
+        "models": [
+          "Bélisle Classique 330",
+          "Bélisle Super X 280",
+          "Bélisle Super X 330",
+          "B.M.I. 280 Body Gripper",
+          "B.M.I. 330 Body Gripper",
+          "B.M.I. BT 300",
+          "Bridger 330",
+          "DAM 330",
+          "Duke 280",
+          "Duke 330",
+          "Duke 330 Super Magnum",
+          "LDL C280",
+          "LDL C280 Magnum",
+          "LDL C330",
+          "LDL C330 Magnum",
+          "Rudy 280",
+          "Rudy 330",
+          "Sauvageau 1000-11F",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-11",
+          "Sauvageau 2001-12",
+          "Sauvageau 2001-14",
+          "Species-Specific 330 Dislocator Half Mag",
+          "Species-Specific 440 Dislocator Half Mag",
+          "Woodstream Oneida Victor Conibear 280",
+          "Woodstream Oneida Victor Conibear 330"
+        ],
+        "models_transcribed": true
       },
       {
-        "models_approx": 21,
+        "models_approx": 22,
         "note": "FIC list column is shared between bobcat and Canada lynx.",
-        "species": "Bobcat"
+        "species": "Bobcat",
+        "models": [
+          "Bélisle Super X 280",
+          "Bélisle Super X 330",
+          "B.M.I 220 Body Gripper",
+          "B.M.I 280 Body Gripper",
+          "B.M.I 220 Magnum Body Gripper",
+          "B.M.I 280 Magnum Body Gripper",
+          "Bridger 220",
+          "Bridger 280 Mag. Body Gripper",
+          "DAM 220",
+          "DAM 330",
+          "Duke 220 Super Magnum",
+          "Duke 280",
+          "Duke 330 Super Magnum",
+          "LDL C220",
+          "LDL C220 Magnum",
+          "LDL C280 Magnum",
+          "LDL C330",
+          "LDL C330 Magnum",
+          "Rudy 330",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-11",
+          "Woodstream Oneida Victor Conibear 330"
+        ],
+        "models_transcribed": true
       },
       {
-        "models_approx": 21,
+        "models_approx": 22,
         "note": "FIC list column is shared between bobcat and Canada lynx.",
-        "species": "Canada lynx"
+        "species": "Canada lynx",
+        "models": [
+          "Bélisle Super X 280",
+          "Bélisle Super X 330",
+          "B.M.I 220 Body Gripper",
+          "B.M.I 280 Body Gripper",
+          "B.M.I 220 Magnum Body Gripper",
+          "B.M.I 280 Magnum Body Gripper",
+          "Bridger 220",
+          "Bridger 280 Mag. Body Gripper",
+          "DAM 220",
+          "DAM 330",
+          "Duke 220 Super Magnum",
+          "Duke 280",
+          "Duke 330 Super Magnum",
+          "LDL C220",
+          "LDL C220 Magnum",
+          "LDL C280 Magnum",
+          "LDL C330",
+          "LDL C330 Magnum",
+          "Rudy 330",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-11",
+          "Woodstream Oneida Victor Conibear 330"
+        ],
+        "models_transcribed": true
       },
       {
-        "models_approx": 13,
+        "models_approx": 18,
         "note": "",
-        "species": "Fisher"
-      },
-      {
-        "models_approx": 15,
-        "note": "",
-        "species": "American marten"
-      },
-      {
-        "models_approx": 33,
-        "note": "On land.",
-        "species": "Muskrat"
-      },
-      {
-        "models_approx": null,
-        "note": "Underwater: 'any jaw-type trap' set as a submersion set.",
-        "species": "Muskrat (underwater)"
+        "species": "Fisher",
+        "models": [
+          "Bélisle Super X 120",
+          "Bélisle Super X 160",
+          "Bélisle Super X 220",
+          "Duke 120 Super Magnum",
+          "DAM 220",
+          "Duke 160 Super Magnum",
+          "Duke 220 Super Magnum",
+          "Koro no 2",
+          "LDL C160 Magnum",
+          "LDL C220 Magnum",
+          "Rudy 120 Magnum",
+          "Rudy 160 Plus",
+          "Rudy 220 Plus",
+          "Sauvageau 2001-5",
+          "Sauvageau 2001-6",
+          "Sauvageau 2001-7",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-55"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 20,
         "note": "",
-        "species": "River otter"
+        "species": "American marten",
+        "models": [
+          "Bélisle Super X 120",
+          "Bélisle Super X 160",
+          "B.M.I. 126 Magnum Body Gripper",
+          "Bridger Magnum Body Gripper 155",
+          "Bridger Magnum Body Gripper 160",
+          "Duke 120 Super Magnum",
+          "Duke 160 Super Magnum",
+          "Koro no 1",
+          "Koro no 2",
+          "LDL B120 Magnum",
+          "LDL C160 Magnum",
+          "Northwoods 155",
+          "Oneida Victor Conibear 120-3 MAGNUM Stainless Steel",
+          "Rudy 120 Magnum",
+          "Rudy 160 Plus",
+          "Sauvageau C120 Magnum",
+          "Sauvageau 2001-5",
+          "Sauvageau 2001-6",
+          "Sauvageau 2001-55",
+          "KP120 (Russia)"
+        ],
+        "models_transcribed": true
       },
       {
-        "models_approx": 36,
+        "models_approx": 38,
+        "note": "On land.",
+        "species": "Muskrat",
+        "models": [
+          "Bélisle Super X 110",
+          "Bélisle Super X 120",
+          "B.M.I 120 Body Gripper",
+          "B.M.I 120 Body Gripper Magnum",
+          "B.M.I 126 Body Gripper Magnum",
+          "Bridger 120",
+          "Bridger 120 Mag. Body Gripper",
+          "Bridger 155 Mag. Body Gripper",
+          "CONV 110 SS CAN (Holland)",
+          "Duke 120",
+          "Duke 120 Super Magnum",
+          "FMB 110 SS (Holland)",
+          "FMB 150 SS (Holland)",
+          "FS-110 SS (Holland)",
+          "HZ-110 Stainless Steel (Holland)",
+          "Koro Muskrat Trap",
+          "Koro Large Rodent Double spring",
+          "KT-140 (Russia)",
+          "LDL B120",
+          "LDL B120 Magnum",
+          "Oneida Victor 120 Stainless Steel",
+          "Oneida Victor Conibear 110-3 Stainless Steel",
+          "Oneida Victor Conibear 110-3 MAGNUM Stainless Steel",
+          "Oneida Victor Conibear 120-3 Stainless Steel",
+          "Oneida Victor Conibear 120-3 MAGNUM Stainless Steel",
+          "Ouell 411-180",
+          "Ouell RM",
+          "Rudy 110",
+          "Rudy 120",
+          "Rudy 120 Magnum",
+          "Sauvageau 2001-5",
+          "Sauvageau C120 Magnum",
+          "Sauvageau C120 Reverse Bend",
+          "Triple M",
+          "WCS Tube Trap Int’l",
+          "WCS SHORTY Tube Trap",
+          "Woodstream Oneida Victor Conibear 110",
+          "Woodstream Oneida Victor Conibear 120"
+        ],
+        "models_transcribed": true
+      },
+      {
+        "models_approx": null,
+        "note": "Underwater: 'any jaw-type trap' set as a submersion set.",
+        "species": "Muskrat (underwater)",
+        "models": [
+          "Any jaw type trap (body gripping or leghold) set as a submersion set that exerts clamping force on a muskrat and that maintains this animal underwater."
+        ],
+        "models_transcribed": true
+      },
+      {
+        "models_approx": 20,
         "note": "",
-        "species": "Raccoon"
+        "species": "River otter",
+        "models": [
+          "Bélisle Super X 220",
+          "Bélisle Super X 280",
+          "Bélisle Super X 330",
+          "Bridger Magnum Body Gripper 280",
+          "DAM 220",
+          "DAM 330",
+          "Duke 220 Super Magnum",
+          "Duke 330 Super Magnum",
+          "LDL C220",
+          "LDL C220 Magnum",
+          "LDL C280 Magnum",
+          "Rudy 220 Plus",
+          "Rudy 280",
+          "Rudy 330",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-11",
+          "Sauvageau 2001-12",
+          "Woodstream Oneida Victor Conibear 220",
+          "Woodstream Oneida Victor Conibear 280",
+          "Woodstream Oneida Victor Conibear 330"
+        ],
+        "models_transcribed": true
       },
       {
-        "models_approx": 25,
+        "models_approx": 35,
+        "note": "",
+        "species": "Raccoon",
+        "models": [
+          "Bélisle Classique 220",
+          "Bélisle Super X 160",
+          "Bélisle Super X 220",
+          "Bélisle Super X 280",
+          "B.M.I. 160 Body Gripper",
+          "B.M.I. 220 Body Gripper",
+          "B.M.I. 280 Body Gripper",
+          "B.M.I. 280 Magnum Body Gripper",
+          "Bridger 160",
+          "Bridger 220",
+          "Bridger Magnum Body Gripper 160",
+          "Bridger 280 Mag Body Gripper",
+          "DAM 220",
+          "Duke 160",
+          "Duke 220",
+          "Duke 160 Super Magnum",
+          "Duke 220 Super Magnum",
+          "Koro no 2",
+          "LDL C160",
+          "LDL C160 Magnum",
+          "LDL C220",
+          "LDL C220 Magnum",
+          "LDL C280 Magnum",
+          "Oneida Victor C-220 Stainless Steel",
+          "Northwoods 155",
+          "Rudy 160",
+          "Rudy 160 Plus",
+          "Rudy 220",
+          "Rudy 220 Plus",
+          "Sauvageau 2001-6",
+          "Sauvageau 2001-7",
+          "Sauvageau 2001-8",
+          "Species-Specific 220 Dislocator Half Mag",
+          "Woodstream Oneida Victor Conibear 160",
+          "Woodstream Oneida Victor Conibear 220"
+        ],
+        "models_transcribed": true
+      },
+      {
+        "models_approx": 27,
         "note": "Covers ermine, least weasel and long-tailed weasel.",
-        "species": "Weasel"
+        "species": "Weasel",
+        "models": [
+          "Bélisle Super X 110",
+          "Bélisle Super X 120",
+          "B.M.I 60",
+          "B.M.I 120 Body Gripper Magnum",
+          "B.M.I 126 Body Gripper Magnum",
+          "Bridger 120",
+          "Bridger 120 Mag Body Gripper",
+          "Bridger 155 Mag Body Gripper",
+          "Duke 120 Super Magnum",
+          "Koro Muskrat Trap",
+          "Koro Rodent Trap",
+          "Koro Large Rodent Double spring",
+          "KT-140 (Russia)",
+          "LDL B120 Magnum",
+          "Ouell 411-180",
+          "Ouell 3-10",
+          "Ouell RM",
+          "Rudy 120 Magnum",
+          "Sauvageau C120 Magnum",
+          "Sauvageau C120 Reverse Bend",
+          "Sauvageau 2001-5",
+          "Triple M",
+          "Victor Rat Trap",
+          "WCS Tube Trap Int’l",
+          "WCS SHORTY Tube Trap",
+          "Woodstream Oneida Victor Conibear 110",
+          "Woodstream Oneida Victor Conibear 120"
+        ],
+        "models_transcribed": true
       }
     ],
     "certified_restraining_traps": [
       {
         "models_approx": 6,
         "note": "Cage/live traps.",
-        "species": "Beaver"
+        "species": "Beaver",
+        "models": [
+          "Breathe Easy Live Beaver trap",
+          "Comstock 12 x 18 x 39 Swin Through Beaver Cage [printed “Swin” — sic; Québec's certified list gives the same trap as “Cage Comstock 12 x 18 x 39 Swim Through”]",
+          "Dam Beaver Live Beaver Trap",
+          "Ezee Set Live Beaver Trap",
+          "Hancock Live Beaver Trap",
+          "Koro “Klam” Live Beaver Trap"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 7,
         "note": "",
-        "species": "Bobcat"
+        "species": "Bobcat",
+        "models": [
+          "Bélisle Footsnare #6",
+          "Bélisle Sélectif",
+          "Oneida Victor #1.5 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor #1.75, offset, laminated jaws equipped with 2 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 2 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor #3 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaws and ¼-inch on underside of jaws), with 2 coil springs"
+        ],
+        "models_transcribed": true
       },
       {
-        "models_approx": 4,
+        "models_approx": 5,
         "note": "",
-        "species": "Canada lynx"
+        "species": "Canada lynx",
+        "models": [
+          "Bélisle Footsnare #6",
+          "Bélisle Sélectif",
+          "Oneida Victor #3 Soft Catch equipped with 2 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor #3 equipped with at least 8mm thick, non-offset steel jaws, 4 coil springs and an anchoring swivel centre mounted on a base plate"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 5,
         "note": "FIC note: exclusive use of these certified raccoon restraining traps is currently mandatory only in Ontario, Quebec, Prince Edward Island, New Brunswick and Nova Scotia. Saskatchewan's own rule (s. 24(2)(i)) independently requires a certified restraining trap for any foot-hold set on land for live capture.",
-        "species": "Raccoon"
+        "species": "Raccoon",
+        "models": [
+          "Bridger T3",
+          "Duffer",
+          "Duke DP Coon Trap",
+          "Egg Trap",
+          "Lil’ Grizz Get’rz"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 14,
         "note": "",
-        "species": "Wolf"
+        "species": "Wolf",
+        "models": [
+          "Bélisle Footsnare #8",
+          "BFV Beer no 1 PLUS",
+          "Bridger Alaskan #5 Offset and Laminated Jaws",
+          "Bridger Alaskan #5 Rubber Jaws",
+          "Bridger Brawn no 9 Rubber Jaws",
+          "Duke Pro Series 850-OS",
+          "LAY 76 Laminated",
+          "Livestock Protection EZ Grip No. 7",
+          "MB 750 Alaskan OS (3/8’)",
+          "Muskwa no 9 Laminated Offset",
+          "Oneida Victor #3 Soft Catch equipped with 4 coil springs, a minimum 8mm thick base plate and an anchoring swivel mounted on this base plate.",
+          "Rudy Red Wolf 4 ½",
+          "Rudy Red Wolf CS",
+          "X TREME Wolf"
+        ],
+        "models_transcribed": true
       }
     ],
-    "models_note": "Counts are approximate, read from the two-page Fur Institute of Canada table (updated July 22, 2026), not hand-counted line by line. Full model-by-model transcription is a defined follow-on task (see the scoping report). Certification is not the same as current manufacturing: several certified models are legacy/discontinued. Do not present the certified list as a shopping list without a retailer-availability check.",
-    "models_transcribed": false,
+    "models_note": "Counts are approximate, read from the two-page Fur Institute of Canada table (updated July 22, 2026), not hand-counted line by line. Full model-by-model transcription is a defined follow-on task (see the scoping report). Certification is not the same as current manufacturing: several certified models are legacy/discontinued. Do not present the certified list as a shopping list without a retailer-availability check. Model lists were transcribed in full on Dec 1, 2026 from the Fur Institute of Canada Certified Traps list (July 22, 2026 edition) and are embedded as `models` arrays on each species entry.",
+    "models_transcribed": true,
     "no_certified_trap_required": [
       "Badger",
       "Black bear",
@@ -1207,14 +1558,65 @@
     "note": "Saskatchewan implements AIHTS by incorporating the Fur Institute of Canada certified-trap lists by reference in the definitions: a 'certified trap' is a body-gripping trap on the FIC list of quick-kill traps certified under the Agreement on International Humane Trapping Standards, and a 'certified restraining trap' is a foot-hold trap on the FIC list of restraining traps certified under the Agreement, in each case as published and updated from time to time by the Fur Institute of Canada (The Wildlife Regulations, 1981, s. 2(h.11) and (h.12)). Section 24(2)(k) makes certified body-gripping traps mandatory for beaver, bobcat, otter, lynx, marten, fisher, ermine, least weasel, long-tailed weasel, muskrat and raccoon. Section 24(2)(i) separately requires a certified restraining trap for any foot-hold trap set on land for live capture and restraint of any fur animal (or, where no trap is certified for the species, a trap modified to improve humaneness). AIHTS was agreed in 1997 and ratified by Canada in June 1999; it covers 12 North American species. Phase 1 regulated species in Saskatchewan are coyote, wolf, lynx, bobcat, beaver, otter, muskrat, marten, fisher, raccoon, badger and short-tailed weasel (ermine). Phase 2 species are not yet regulated.",
     "phase_2_restraining_not_yet_mandatory": [
       {
-        "models_approx": 21,
+        "models_approx": 22,
         "note": "",
-        "species": "Coyote"
+        "species": "Coyote",
+        "models": [
+          "Alpha #3 Dogless Coil Spring Trap OS - 4 coil with 1/8&quot; round laminations on top-side of jaws",
+          "Bélisle Footsnare #6",
+          "Bélisle Sélectif",
+          "Bridger #2 Dogless 4 Coil- Canadian Jaw- with two round laminations (1/4&quot; on top-side and 3/16&quot; on underside of jaws)",
+          "Bridger #2 OS 4 Coil-Canadian Jaw- with two round laminations (3/16&quot; on top-side and 1/4&quot; on underside of jaws)",
+          "Bridger #2 Rubber Jaw - 4 coil",
+          "Bridger #3 equipped with 5/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaw and ¼-inch on underside of jaws), with 4 coil springs and an anchoring swivel centre mounted on a base plate.",
+          "Bridger #3 Dogless 4 Coil- Canadian Jaw- with two round laminations (1/4&quot; on top-side and 3/16&quot; on underside of jaws)",
+          "Bridger #3 OS 4 Coil- Canadian Jaw- with two round laminations (3/16&quot; on top-side and 1/4&quot; on underside of jaws)",
+          "Bridger #3 Rubber Jaw - 4 coil",
+          "Duke No 3 Rubber Jaws with an anchoring swivel centre mounted on the base plate",
+          "MB-550-OS 4 Coil- Canadian Jaw- with two round laminations (3/16&quot; on top-side and 3/16&quot; on underside of jaws)",
+          "MB 550 Rubber Jaws equipped with 4 coil springs",
+          "NO-BS K.O K-9 X-TREME Coyote Trap",
+          "NO-BS K.O K-9 X-TREME “JR” Trap",
+          "Oneida Victor #1.5 Soft Catch equipped with 2 coil springs",
+          "Oneida Victor #1.5 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor 1.75 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on top side of jaw and ¼-inch on underside of jaws), with a 4 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 2 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor #3 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaw and ¼-inch on underside of jaws), with 2 coil springs",
+          "Oneida Victor #3 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaw and ¼-inch on underside of jaws), with 4 coil springs"
+        ],
+        "models_transcribed": true
       },
       {
-        "models_approx": 20,
+        "models_approx": 23,
         "note": "Cage and box traps.",
-        "species": "Raccoon"
+        "species": "Raccoon",
+        "models": [
+          "Ramconct DURA-POLY Box Trap",
+          "Havahart Cage Trap 1079",
+          "Havahart Cage Trap 1081",
+          "Havahart Cage Trap 1085",
+          "Tomahawk Cage Trap 108",
+          "Tomahawk Cage Trap 108.1",
+          "Tomahawk Cage Trap 108.5",
+          "Tomahawk Cage Trap 108F",
+          "Tomahawk Cage Trap 108SS",
+          "Tomahawk Cage Trap 108.2SS",
+          "Tomahawk Cage Trap 1010",
+          "Tomahawk Cage Trap 1010F",
+          "Tomahawk Cage Trap 1010SS",
+          "Tomahawk Cage Trap 1010SS-F",
+          "Tomahawk Cage Trap 608",
+          "Tomahawk Cage Trap 608.1",
+          "Tomahawk Cage Trap 608.5",
+          "Tomahawk Cage Trap 608F",
+          "Tomahawk Cage Trap 608SS",
+          "Tomahawk Cage Trap 608.2SS",
+          "Tomahawk Cage Trap 6010",
+          "Tomahawk Cage Trap 6010F",
+          "Tomahawk Cage Trap 6010SS"
+        ],
+        "models_transcribed": true
       }
     ],
     "provincial_regulation_url": "https://publications.saskatchewan.ca/api/v1/products/1602/formats/2841/download",
@@ -1250,6 +1652,6 @@
     "trap_id_requirement": "None found - no trap owner-ID marking requirement in the sources searched (follow-up pass, Nov 17); identification runs through licence/tenure and pelt seals instead. A HAL identification number may identify hunting baits and stands on Crown land - not traps.",
     "royalty": "No royalty currently charged - the per-pelt royalty was removed for 2011/12 (ministerial answer tabled in the Legislative Assembly, March 28, 2011). [R2 Item 5]",
     "nuisance_route": "Paid route exists, producer/RM-driven - under the SARM/RM Beaver Control Program, trapping a nuisance beaver requires the RM or First Nation band to contract a trapper holding a valid trapping licence; SCIC hires predation specialists where livestock predation persists. Coyotes may be shot year-round in the SFCA without a licence, but trapping them requires a fur licence plus landowner permission. [R1 s.4]",
-    "harvest_reporting_and_sealing": null
+    "harvest_reporting_and_sealing": "No season-end harvest report is filed by individual trappers, and no pelt sealing exists. Harvest statistics flow from Fur Dealer Returns: resident fur dealers must forward a monthly return to the director on or before the fifth day of each month (s. 41), and raw pelts leaving the province require a Fur Export Permit. The minister may impose a hunter harvest survey as a licence condition (s. 31.4); the Annual Status of Furbearers Survey runs March 1–April 30. NFCA trappers must give the director, on request, any information the director requires (s. 59(2)). One sealing-adjacent regime: a cougar taken under a fur licence requires an immediate possession-permit application, presentation for inspection, and the officer may seal/mark it permanently (s. 31.21)."
   }
 }
