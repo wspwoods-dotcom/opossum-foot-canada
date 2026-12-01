@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = 'Reminder only — always verify with your provincial or territorial agency and local ordinances.';
-var APP_VERSION = 'beta 0.1 · build 2026-11-21-ca3';
+var APP_VERSION = 'beta 0.1 · build 2026-12-01-ca6';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -58,6 +58,16 @@ var Store = {
     this.data.trips.forEach(function (t) {
       if (!t || typeof t !== 'object') return;
       if (!lineById(tripD, t.lineId)) t.lineId = tripLineId;
+      /* Canada conversion (2026-12-01): odometer trips taken before the
+         odoUnit field existed stored bare readings with no unit.
+         Assumption, recorded here: their unit is the unit in effect
+         NOW (the display preference, metric unless set imperial) —
+         the trip form always labelled the difference with the current
+         preference, so that is the unit the trapper read them in.
+         GPS-track trips (t.miles) carry miles directly and need none. */
+      if (typeof t.odoUnit !== 'string' && !isFinite(parseFloat(t.miles))) {
+        t.odoUnit = (tripD.units === 'imperial') ? 'mi' : 'km';
+      }
     });
     normalizeLandowners(this.data); /* Q52: landowner notebook records */
     normalizeHome(this.data); /* Q53: home ground */
@@ -157,6 +167,10 @@ function migrateLines(d) {
        owner turns them off for that line. Old backups lack the flag
        and land here, so they keep the old behavior. */
     if (typeof ln.catchAlerts !== 'boolean') ln.catchAlerts = true;
+    /* Canada conversion: per-line postal code, normalized like the US
+       build's ZIP slot — anything that isn't a stored FSA or full code
+       is cleared rather than carried. */
+    if (typeof ln.postal !== 'string' || !/^[A-Z]\d[A-Z]( \d[A-Z]\d)?$/.test(ln.postal)) ln.postal = '';
   });
   var firstId = d.lines[0].id;
   if (!lineById(d, d.activeLineId)) d.activeLineId = firstId;
@@ -207,16 +221,16 @@ function seedDemoStore() {
     return s;
   }
   var sets = [
-    S('s-demo-01', 'Creek bend', 41.8800, -95.1500, '1.5 coil-spring', 'Dirt hole', 'Sweet corn', ['Raccoon gland lure', 'Cherry lure'], 'active', '2026-11-14', 'Good coon sign along the bank.'),
-    S('s-demo-02', 'Fence corner', 41.8200, -95.3200, 'Dog-proof', 'Post set', 'Cat food', '', 'active', '2026-11-14', ''),
-    S('s-demo-03', 'Culvert east', 41.7500, -95.1200, '220 body-grip', 'Trail set', '', 'Beaver castor', 'active', '2026-11-20', 'Fresh chew on the north side.'),
-    S('s-demo-04', 'Timber edge', 41.6800, -95.4800, '1.75 coil-spring', 'Flat', '', 'Canine gland lure', 'active', '2026-11-15', 'Coyote scat on the field road.'),
-    S('s-demo-05', 'Pond dam', 41.9100, -95.4000, '330 body-grip', 'Dam crossover', '', 'Beaver castor', 'sprung', '2026-11-16', 'Sprung empty — reset with fresh castor.'),
-    S('s-demo-06', 'Brush pile', 41.6200, -95.2500, 'Live cage trap', 'Blind set', 'Sardines', '', 'active', '2026-11-21', ''),
-    S('s-demo-07', 'Old barn', 41.7300, -95.5200, 'Dog-proof', 'Post set', 'Fish oil', 'Raccoon lure', 'pulled', '2026-11-10', 'Pulled — landowner request.', { datePulled: '2026-11-18' }),
-    S('s-demo-08', 'Ditch crossing', 41.6600, -95.3300, '1.5 coil-spring', 'Trail set', '', '', 'active', '2026-11-15', '', { urine: ['Red fox urine'] }),
-    S('s-demo-09', 'Walnut grove', 41.8400, -95.4700, 'Snare', 'Trail set', '', '', 'active', '2026-11-22', ''),
-    S('s-demo-10', 'Pasture gate', 41.6000, -95.1800, 'Dog-proof', 'Bucket set', 'Honey bun', 'Cherry lure', 'sprung', '2026-11-12', '')
+    S('s-demo-01', 'Creek bend', 42.8800, -80.1500, '1.5 coil-spring', 'Dirt hole', 'Sweet corn', ['Raccoon gland lure', 'Cherry lure'], 'active', '2026-11-14', 'Good coon sign along the bank.'),
+    S('s-demo-02', 'Fence corner', 42.8200, -80.3200, 'Dog-proof', 'Post set', 'Cat food', '', 'active', '2026-11-14', ''),
+    S('s-demo-03', 'Culvert east', 42.7500, -80.1200, '220 body-grip', 'Trail set', '', 'Beaver castor', 'active', '2026-11-20', 'Fresh chew on the north side.'),
+    S('s-demo-04', 'Timber edge', 42.6800, -80.4800, '1.75 coil-spring', 'Flat', '', 'Canine gland lure', 'active', '2026-11-15', 'Coyote scat on the field road.'),
+    S('s-demo-05', 'Pond dam', 42.9100, -80.4000, '330 body-grip', 'Dam crossover', '', 'Beaver castor', 'sprung', '2026-11-16', 'Sprung empty — reset with fresh castor.'),
+    S('s-demo-06', 'Brush pile', 42.6200, -80.2500, 'Live cage trap', 'Blind set', 'Sardines', '', 'active', '2026-11-21', ''),
+    S('s-demo-07', 'Old barn', 42.7300, -80.5200, 'Dog-proof', 'Post set', 'Fish oil', 'Raccoon lure', 'pulled', '2026-11-10', 'Pulled — landowner request.', { datePulled: '2026-11-18' }),
+    S('s-demo-08', 'Ditch crossing', 42.6600, -80.3300, '1.5 coil-spring', 'Trail set', '', '', 'active', '2026-11-15', '', { urine: ['Red fox urine'] }),
+    S('s-demo-09', 'Walnut grove', 42.8400, -80.4700, 'Snare', 'Trail set', '', '', 'active', '2026-11-22', ''),
+    S('s-demo-10', 'Pasture gate', 42.6000, -80.1800, 'Dog-proof', 'Bucket set', 'Honey bun', 'Cherry lure', 'sprung', '2026-11-12', '')
   ];
   function L(id, setId, species, count, disposition, date, notes) {
     var s = null;
@@ -262,9 +276,9 @@ function seedDemoIDB() {
   g.fillStyle = '#1d2b1f'; g.fillRect(0, 0, 640, 400);
   g.strokeStyle = '#c9a227'; g.lineWidth = 10; g.strokeRect(14, 14, 612, 372);
   g.fillStyle = '#c9a227'; g.font = 'bold 34px sans-serif'; g.textAlign = 'center';
-  g.fillText('SAMPLE — NOT A REAL LICENSE', 320, 70);
+  g.fillText('SAMPLE — NOT A REAL LICENCE', 320, 70);
   g.fillStyle = '#f2f2f2'; g.font = '28px sans-serif';
-  g.fillText('Iowa Fur Harvester License', 320, 130);
+  g.fillText("Ontario Trapper's Licence", 320, 130);
   g.fillText('2026-2027 Season', 320, 170);
   g.font = '24px sans-serif'; g.textAlign = 'left';
   g.fillText('Name:  JOHN DOE', 60, 240);
@@ -382,7 +396,7 @@ function pad(n) { return (n < 10 ? '0' : '') + n; }
 function weekdayOf(iso) {
   var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
   if (!m) return '';
-  return new Date(+m[1], +m[2] - 1, +m[3]).toLocaleDateString('en-US', { weekday: 'long' });
+  return new Date(+m[1], +m[2] - 1, +m[3]).toLocaleDateString('en-CA', { weekday: 'long' });
 }
 function updateDateDOW(inputId, spanId) {
   /* Tanner 2026-10-01: the weekday sits on its own line below the date field,
@@ -501,7 +515,7 @@ function stateData() {
   var all = window.OPOSSUM_FOOT_SEASON_DATA || {};
   return all[code] || null;
 }
-/* "Domestic animal" (cats, dogs, etc.) is appended to every state's species
+/* "Domestic animal" (cats, dogs, etc.) is appended to every province's species
    list programmatically — never hand-edited into the 50 state records.
    It is NOT a regulated species: always loggable, exempt from season checks
    and bag limits. */
@@ -512,26 +526,17 @@ var DOMESTIC_ANIMAL = {
   domestic: true,
   season_status: 'exempt',
   seasons: [],
-  notes: 'Not a regulated game species — always loggable, no season or bag limit. Some states require trappers to report domestic-animal catches; check your state regulations.'
+  notes: 'Not a regulated game species — always loggable, no season or bag limit. Some provinces require trappers to report domestic-animal catches; check your provincial regulations.'
 };
-/* Per-state domestic-animal reminders, verified against official state docs.
-   Only these six states have domestic-specific rules worth surfacing;
-   every other state keeps the generic check-your-regulations line.
-   Reminders only — never legal authority. */
-var DOMESTIC_REMINDERS = {
-  'MT': 'Montana: report any domestic animal caught to FWP within 24 hours; release uninjured animals before leaving the trap site. Dog captures go to the FWP regional office.',
-  'GA': 'Georgia: carry a choke stick (or similar) while tending traps and use it to release domestic animals. Selling a trapped dog or cat\'s fur is illegal.',
-  'HI': 'Hawaii (residential zones): check any trapped dog or cat for ID and report to county animal control immediately.',
-  'NH': 'New Hampshire: an injury to a licensed dog at large must be reported to the town/city on its tag, and to the owner if known.',
-  'MS': 'Mississippi (wild-hog cage traps): release all nontarget wild or domestic animals immediately upon detection.',
-  'WV': 'West Virginia (wildlife damage-control agents in municipalities): release captured pets to the owner, at the capture site, or to county officials.'
-};
-/* Full domestic-animal notes line for the active state: base explainer plus
-   the state-specific reminder when one exists, else the generic line. */
+/* Canada conversion (2026-12-01): the per-jurisdiction DOMESTIC_REMINDERS
+   table was keyed to US state codes (MT/GA/HI/NH/MS/WV) and could never
+   fire on a province code — removed. The generic line is the whole story
+   until per-province domestic-animal reminders are researched. */
+/* Full domestic-animal notes line: base explainer plus the generic
+   check-your-regulations line. */
 function domesticNotes() {
   var base = 'Domestic animals (cats, dogs, etc.) are not regulated game species — no season or bag limit applies. ';
-  var r = DOMESTIC_REMINDERS[activeStateCode()];
-  return base + (r || 'Some states require trappers to report domestic-animal catches; check your state regulations.');
+  return base + 'Some provinces require trappers to report domestic-animal catches; check your provincial regulations.';
 }
 function stateSpecies() {
   var d = stateData();
@@ -639,7 +644,7 @@ function speciesSeasonInfo(sp, refDate) {
      flagged out-of-season, never triggers a season reminder. */
   if (sp.domestic || sp.season_status === 'exempt') {
     return { inSeason: true, badge: 'Not regulated', badgeClass: 'yearround', limits: null,
-      seasonNote: 'Domestic animals (cats, dogs, etc.) are not regulated game species — no season or bag limit applies. Some states require reporting a domestic-animal catch; check your state regulations.' };
+      seasonNote: 'Domestic animals (cats, dogs, etc.) are not regulated game species — no season or bag limit applies. Some provinces require reporting a domestic-animal catch; check your provincial regulations.' };
   }
   var today = refDate ? parseISODate(refDate) : new Date();
   today.setHours(0, 0, 0, 0);
@@ -734,12 +739,164 @@ function limitText(limits) {
   return t;
 }
 
-/* ================= 5. REVERSE GEOCODING (county + state) ================= */
+/* ================= 4b. DIVISION TERMS (Canada) =================
+   Tanner's ruling (2026-12-01): the geographic frame the US app calls
+   "County" takes EACH JURISDICTION'S OWN TERM in Canada. This table is
+   the single source of truth — every render site reads the term from
+   here, keyed by jurisdiction code. DISPLAY LABELLING ONLY: the stored
+   field stays `county` and stored values are never renamed or migrated. */
+var DIVISION_TERMS = {
+  ON: { one: 'County', plural: 'Counties' },
+  NB: { one: 'County', plural: 'Counties' },
+  NS: { one: 'County', plural: 'Counties' },
+  PE: { one: 'County', plural: 'Counties' },
+  AB: { one: 'County', plural: 'Counties' },
+  QC: { one: 'MRC', plural: 'MRCs' },
+  MB: { one: 'Municipality', plural: 'Municipalities' },
+  SK: { one: 'Rural Municipality', plural: 'Rural Municipalities' },
+  BC: { one: 'Regional District', plural: 'Regional Districts' },
+  NL: { one: 'Division', plural: 'Divisions' },
+  YT: { one: 'Region', plural: 'Regions' },
+  NT: { one: 'Region', plural: 'Regions' },
+  NU: { one: 'Region', plural: 'Regions' }
+};
+function divisionTermEntry(code) {
+  code = String(code || activeStateCode() || 'ON').toUpperCase();
+  return DIVISION_TERMS[code] || DIVISION_TERMS.ON;
+}
+function divisionTerm(code) { return divisionTermEntry(code).one; }
+function divisionTermPlural(code) { return divisionTermEntry(code).plural; }
+/* Lowercase form for running prose ("your county") — MRC stays uppercase. */
+function divisionTermLc(code) {
+  var t = divisionTerm(code);
+  return t === 'MRC' ? 'MRC' : t.toLowerCase();
+}
+/* "Huron" -> "Huron County"; "Drummond" (QC) -> "Drummond MRC".
+   A stored name that already carries its term up front ("Regional
+   District of Central Okanagan", "Division No. 6") is left whole, and a
+   trailing division word from another jurisdiction is stripped first,
+   so a name never wears two terms. */
+function divisionDisplayName(name, code) {
+  if (!name) return '';
+  var term = divisionTerm(code);
+  var n = String(name).replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+  var esc = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  if (new RegExp('^' + esc + '(\\s|\\s+of\\s)', 'i').test(n)) return n;
+  /* ca6: a name that itself begins with a division-type word is a
+     complete official unit name — StatCan's numbered census divisions
+     ("Division No. 11" in Alberta, whose term is County) and numbered
+     NT regions ("Region 6") must not grow a second term. */
+  if (/^(Rural Municipality|Regional District|Municipality|County|Division|Region|MRC)(\s|\s+of\s)/i.test(n)) return n;
+  n = n.replace(/\s+(Rural Municipality|Regional District|Municipality|County|Division|Region|MRC)$/i, '');
+  return n + ' ' + term;
+}
+/* Refresh every static division-term label (onboarding card, Settings
+   prose, the banner's unknown state) for the active jurisdiction. */
+function updateDivisionTermLabels() {
+  var lc = divisionTermLc(), one = divisionTerm(), i, els;
+  els = document.querySelectorAll('.div-term-lc');
+  for (i = 0; i < els.length; i++) els[i].textContent = lc;
+  els = document.querySelectorAll('.div-term-one');
+  for (i = 0; i < els.length; i++) els[i].textContent = one;
+  var banner = $('county-banner');
+  if (banner && banner.classList.contains('unknown')) {
+    var cc = $('cb-county'); if (cc) cc.textContent = one + ' unknown';
+  }
+}
+
+/* ================= 5. DIVISION NAME (bundled boundaries first) ================= */
+/* ca6 (2026-12-01): the division name now resolves ON DEVICE from
+   bundled boundary data (data/divisions-2021.json) — Statistics Canada
+   2021 Census Division cartographic boundaries (generalized by
+   Agriculture and Agri-Food Canada), plus provincial municipal
+   boundaries for Saskatchewan (ISC) and Manitoba, whose census
+   divisions are numbered districts that are NOT the RMs/municipalities
+   the ca5 terms name. The live geocoders (further below) remain only
+   as a fallback for points the polygons don't cover (open water,
+   micro-islets under the simplification floor). Stored values keep
+   the same shape; the stored field stays `county`. */
+var divisionData = null;        /* parsed divisions-2021.json */
+var divisionLoadPromise = null; /* single-flight loader */
+function loadDivisions() {
+  if (divisionData) return Promise.resolve(divisionData);
+  if (divisionLoadPromise) return divisionLoadPromise;
+  divisionLoadPromise = fetch('data/divisions-2021.json').then(function (r) {
+    return r.ok ? r.json() : null;
+  }).then(function (j) {
+    divisionData = j || null;
+    return divisionData;
+  }).catch(function () { return null; });
+  return divisionLoadPromise;
+}
+/* Decode one delta-encoded ring to [lng, lat] points (cached on the
+   ring array itself). */
+function decodeDivisionRing(flat) {
+  if (flat._pts) return flat._pts;
+  var scale = (divisionData && divisionData.scale) || 10000;
+  var pts = [], x = 0, y = 0, i;
+  for (i = 0; i + 1 < flat.length; i += 2) {
+    x += flat[i]; y += flat[i + 1];
+    pts.push([x / scale, y / scale]);
+  }
+  flat._pts = pts;
+  return pts;
+}
+function divisionRingContains(lng, lat, ring) {
+  var inside = false, i, j = ring.length - 1, xi, yi, xj, yj;
+  for (i = 0; i < ring.length; i++) {
+    xi = ring[i][0]; yi = ring[i][1];
+    xj = ring[j][0]; yj = ring[j][1];
+    if (((yi > lat) !== (yj > lat)) &&
+        (lng < (xj - xi) * (lat - yi) / (yj - yi) + xi)) inside = !inside;
+    j = i;
+  }
+  return inside;
+}
+var DIVISION_RANK = { u: 0, m: 1, c: 2 }; /* urban < municipal < census division */
+/* Point-in-polygon over the bundled boundaries. Returns
+   { name, code } for the most specific containing unit, or null. */
+function bundledDivision(lat, lng) {
+  if (!divisionData || !divisionData.f) return null;
+  var best = null, bestRank = 99, fi, pi, ri, f, poly, rank, holed;
+  for (fi = 0; fi < divisionData.f.length; fi++) {
+    f = divisionData.f[fi];
+    if (lng < f.b[0] || lng > f.b[2] || lat < f.b[1] || lat > f.b[3]) continue;
+    for (pi = 0; pi < f.g.length; pi++) {
+      poly = f.g[pi];
+      if (!divisionRingContains(lng, lat, decodeDivisionRing(poly[0]))) continue;
+      holed = false;
+      for (ri = 1; ri < poly.length; ri++) {
+        if (divisionRingContains(lng, lat, decodeDivisionRing(poly[ri]))) { holed = true; break; }
+      }
+      if (holed) continue;
+      rank = (DIVISION_RANK[f.k] != null) ? DIVISION_RANK[f.k] : 2;
+      if (rank < bestRank) { best = f; bestRank = rank; }
+      break; /* one containing polygon of this feature is enough */
+    }
+  }
+  return best ? { name: best.n, code: best.p } : null;
+}
+function provinceNameFor(code) {
+  for (var i = 0; i < STATES.length; i++) if (STATES[i].code === code) return STATES[i].name;
+  return null;
+}
+
 /* Free, keyless, CORS-enabled. BigDataCloud first, Nominatim fallback. */
 var geoCache = {};
 function reverseGeocode(lat, lng) {
   var key = lat.toFixed(3) + ',' + lng.toFixed(3);
   if (geoCache[key]) return Promise.resolve(geoCache[key]);
+  return loadDivisions().then(function () {
+    var hit = bundledDivision(lat, lng);
+    if (hit) {
+      var info = { county: hit.name, stateName: provinceNameFor(hit.code), stateCode: hit.code };
+      geoCache[key] = info;
+      return info;
+    }
+    return liveReverseGeocode(lat, lng, key);
+  });
+}
+function liveReverseGeocode(lat, lng, key) {
   var url = 'https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=' +
     encodeURIComponent(lat) + '&longitude=' + encodeURIComponent(lng) + '&localityLanguage=en';
   return fetch(url).then(function (r) { return r.json(); }).then(function (j) {
@@ -756,10 +913,12 @@ function reverseGeocode(lat, lng) {
   });
 }
 
-/* Retry county lookup for sets saved while offline, once we're back online. */
+/* Retry county lookup for sets saved without one. ca6: no onLine gate —
+   the bundled resolver answers offline; points it can't cover simply
+   stay missing for the next backfill pass. */
 var backfillRunning = false;
 function backfillCounties() {
-  if (backfillRunning || !navigator.onLine || !Store.data) return;
+  if (backfillRunning || !Store.data) return;
   var missing = activeSets().filter(function (s) { return !s.county && s.lat != null && s.lng != null; });
   if (!missing.length) return;
   backfillRunning = true;
@@ -807,11 +966,11 @@ function setCountyBanner(info) {
   var banner = $('county-banner');
   if (info && info.county) {
     banner.classList.remove('unknown');
-    $('cb-county').textContent = info.county + ' County';
+    $('cb-county').textContent = divisionDisplayName(info.county, info.stateCode);
     $('cb-state').textContent = info.stateName ? info.stateName.toUpperCase() : '';
   } else {
     banner.classList.add('unknown');
-    $('cb-county').textContent = 'County unknown';
+    $('cb-county').textContent = divisionTerm(info && info.stateCode) + ' unknown';
     $('cb-state').textContent = 'Tap the crosshair to locate';
   }
   fitCountyName();
@@ -937,15 +1096,27 @@ function windCompass(deg) {
 }
 function weatherText(w) {
   if (!w) return '—';
-  var t = Math.round(w.temp) + wxTempUnit() + ' · ' + windCompass(w.windDir) + ' ' + Math.round(w.windSpeed) + ' ' + wxWindUnit();
-  if (w.precip > 0) t += ' · ' + (unitsMetric() ? w.precip.toFixed(1) + ' mm precip' : w.precip.toFixed(2) + ' in precip');
+  /* Canada conversion (2026-12-01): snapshots carry their unit — 'C' is
+     the canonical metric fetch (see fetchWeather), 'F' marks legacy
+     imperial fetches — and convert to the reader's Units preference
+     here, at display. Legacy snapshots with no unit were fetched in
+     whatever unit was active that day, unknowable now; they display as
+     stored under the current label, as they always have. */
+  var temp = w.temp, wind = w.windSpeed, precip = w.precip;
+  if (w.unit === 'C' && !unitsMetric()) { temp = temp * 9 / 5 + 32; wind = wind / 1.60934; precip = precip / 25.4; }
+  else if (w.unit === 'F' && unitsMetric()) { temp = (temp - 32) * 5 / 9; wind = wind * 1.60934; precip = precip * 25.4; }
+  var t = Math.round(temp) + wxTempUnit() + ' · ' + windCompass(w.windDir) + ' ' + Math.round(wind) + ' ' + wxWindUnit();
+  if (precip > 0) t += ' · ' + (unitsMetric() ? precip.toFixed(1) + ' mm precip' : precip.toFixed(2) + ' in precip');
   return weatherCodeText(w.code) + ' · ' + t;
 }
 function fetchWeather(lat, lng, cb) {
   if (!Store.data.weatherOn || lat == null || lng == null) { cb(null); return; }
   var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + lat.toFixed(4) + '&longitude=' + lng.toFixed(4) +
     '&current=temperature_2m,precipitation,weather_code,wind_speed_10m,wind_direction_10m' +
-    '&' + wxUnitsParam() + '&timezone=auto';
+    /* Canada conversion: snapshots fetch canonically in metric and are
+       tagged unit:'C' below, so a saved catch keeps meaning what it
+       meant on the day it was made (weatherText converts at display). */
+    '&temperature_unit=celsius&wind_speed_unit=kmh&precipitation_unit=mm&timezone=auto';
   var done = false;
   function finish(w) { if (!done) { done = true; cb(w); } }
   try {
@@ -953,7 +1124,7 @@ function fetchWeather(lat, lng, cb) {
       var c = j && j.current;
       if (!c) { finish(null); return; }
       finish({ temp: c.temperature_2m, precip: c.precipitation, code: c.weather_code,
-        windSpeed: c.wind_speed_10m, windDir: c.wind_direction_10m, at: c.time });
+        windSpeed: c.wind_speed_10m, windDir: c.wind_direction_10m, at: c.time, unit: 'C' });
     }).catch(function () { finish(null); });
   } catch (e) { finish(null); }
   setTimeout(function () { finish(null); }, 8000); /* never hang a save on weather */
@@ -1551,56 +1722,11 @@ function setFieldOn(key) { return !Store.data.setFields || Store.data.setFields[
    one set can run two lures, a urine plus a visual cue, etc. Older stores kept
    plain strings; normalizeAttractants() migrates them on every load. */
 var ATTRACTANT_KEYS = ['bait', 'lure', 'urine', 'visual', 'audio', 'other'];
-/* Q30 (Tanner 2026-09-26): state bait-use restrictions, warned at set creation.
-   VERIFIED entries only — states without a researched rule get no warning
-   rather than a wrong one. Lure-side rules: none verified yet (research
-   pending), so no lure warnings ship. Sources in the findings file. */
-var BAIT_RULES = {
-  IA: 'No leghold, bodygrip, or snare within 20 ft of exposed bait — meat, viscera, or any animal parts visible to soaring birds. Keep bait covered or concealed.',
-  PA: 'Baiting a trap with meat, animal products, or facsimiles visible from the air is unlawful.',
-  MN: 'No foothold within 20 ft of bait visible to soaring birds (any animal or animal parts, including fish). Rabbit or hare flesh may not be used as bait at all.',
-  WI: 'No sight-exposed bait (feathers, flesh, fur, hide, entrails) within 25 ft of a trap, snare, or cable restraint — except enclosed trigger traps and cage traps.'
-};
-/* Q30: show/hide the bait-rule reminder under the New/Edit Set bait rows.
-   Q97 (2026-10-01): Tanner — a slim collapsed row ("Bait rule — Iowa ›") instead
-   of the full warnbox shoving the form; tap expands the rule in place. */
-function updateBaitWarn() {
-  var box = $('sf-bait-warn');
-  var head = $('sf-bait-warn-head');
-  if (!box) return;
-  var code = (typeof activeStateCode === 'function') ? activeStateCode() : null;
-  var rule = code && BAIT_RULES[code];
-  var hasBait = collectAttrRows('bait').length > 0;
-  if (!rule || !hasBait) {
-    box.setAttribute('hidden', ''); box.innerHTML = '';
-    if (head) { head.setAttribute('hidden', ''); head.classList.remove('open'); }
-    return;
-  }
-  var stName = code;
-  for (var i = 0; i < STATES.length; i++) if (STATES[i].code === code) { stName = STATES[i].name; break; }
-  if (head) {
-    head.innerHTML = '<span>Bait rule \u2014 ' + esc(stName) + '</span><span class="setsec-chev">\u203a</span>';
-    head.removeAttribute('hidden');
-    head.classList.remove('open');
-    head.onclick = function () {
-      var b = $('sf-bait-warn');
-      var open = !b.hasAttribute('hidden');
-      if (open) { b.setAttribute('hidden', ''); head.classList.remove('open'); }
-      else {
-        /* Q160 (2026-10-06): Tanner — refill from the live rule on every
-           expand, so the box can never be shown with stale/empty content. */
-        var c2 = (typeof activeStateCode === 'function') ? activeStateCode() : null;
-        var r2 = c2 && BAIT_RULES[c2];
-        if (r2) b.innerHTML = esc(r2) +
-          '<div class="reminder-tag">Reminder only, not legal advice \u2014 check your state\u2019s current regulations.</div>';
-        b.removeAttribute('hidden'); head.classList.add('open');
-      }
-    };
-  }
-  box.innerHTML = esc(rule) +
-    '<div class="reminder-tag">Reminder only, not legal advice \u2014 check your state\u2019s current regulations.</div>';
-  box.setAttribute('hidden', ''); /* starts collapsed; the head expands it */
-}
+/* Canada conversion (2026-12-01): Q30's BAIT_RULES table and its
+   updateBaitWarn reminder were keyed to US state codes (IA/PA/MN/WI) and
+   could never fire on a province code — removed, reminder row and all,
+   until per-province bait rules are researched. The hidden warn row in
+   the set form (index.html #sf-bait-warn) is gone with them. */
 function toAttrArray(v) {
   if (Array.isArray(v)) return v.map(function (x) { return String(x || '').trim(); }).filter(Boolean);
   var s = String(v || '').trim();
@@ -2323,7 +2449,6 @@ function renderAttrRows(field, values, minRows) {
     attachSuggest('sf-' + field + '-row-' + j, 'sf-' + field + '-row-' + j + '-suggest', field, true, true); /* in (Q309): noneFace */
   }
   /* Q30: refresh the bait-rule warning whenever bait rows re-render. */
-  if (field === 'bait' && typeof updateBaitWarn === 'function') updateBaitWarn();
   var xs = host.querySelectorAll('.attr-row-x');
   for (var k = 0; k < xs.length; k++) {
     xs[k].onclick = function () {
@@ -2751,7 +2876,7 @@ function initMap() {
     $('map').innerHTML = '<div class="empty"><div class="big">🗺</div>The map library could not load.<br>Check your connection and reopen.</div>';
     return;
   }
-  map = L.map('map', { zoomControl: false, attributionControl: true, maxZoom: 22 }).setView([39.5, -98.35], 4);
+  map = L.map('map', { zoomControl: false, attributionControl: true, maxZoom: 22 }).setView([58.5, -101.5], 4) /* Canada conversion: first paint is the centre of Canada, not Kansas */;
   /* hn (2026-11-21, Tanner): drop the Leaflet name-and-flag prefix from the
      attribution bar. The imagery credits themselves (Mapbox / OpenStreetMap
      / Maxar / USGS) are contractual and stay, legible — see styles.css. */
@@ -2876,14 +3001,14 @@ function initMap() {
   /* Q188 (2026-10-18): reopen where you left off — the last map view wins
      on launch. Fresh installs (no saved view) keep the Q53 behavior:
      home ground, else the trapping state. No auto-GPS-locate on open. */
-  if (!restoreLastView()) fitMapHome();
+  if (!consumePendingMapJump() && !restoreLastView()) fitMapHome();
   map.on('moveend', function () {
     if (saveViewTimer) clearTimeout(saveViewTimer);
     saveViewTimer = setTimeout(saveLastView, 700);
   });
   if (DEMO_ACTIVE) {
     /* frame the fictional trapline and blur the tiles for screenshots */
-    map.fitBounds([[41.700, -95.400], [41.740, -95.360]], { padding: [30, 30] });
+    map.fitBounds([[42.700, -80.400], [42.740, -80.360]], { padding: [30, 30] });
     var tp = document.querySelector('.leaflet-tile-pane');
     if (tp) tp.style.filter = 'blur(7px)';
   }
@@ -3067,11 +3192,11 @@ function clearMeasure() {
 }
 function fmtMeasure(meters) {
   if (unitsMetric()) {
-    if (meters < 1000) return Math.round(meters).toLocaleString('en-US') + ' m';
+    if (meters < 1000) return Math.round(meters).toLocaleString('en-CA') + ' m';
     return (meters / 1000).toFixed(2) + ' km';
   }
   var ft = meters * 3.28084;
-  if (ft < 5280) return Math.round(ft).toLocaleString('en-US') + ' ft · ' + Math.round(ft / 3).toLocaleString('en-US') + ' yd';
+  if (ft < 5280) return Math.round(ft).toLocaleString('en-CA') + ' ft · ' + Math.round(ft / 3).toLocaleString('en-CA') + ' yd';
   return (ft / 5280).toFixed(2) + ' mi';
 }
 function measureTap(ll) {
@@ -3241,44 +3366,54 @@ function cancelHomePick() {
   var bar = $('home-bar'); if (bar) bar.classList.remove('show');
   setPlacingLock(false);
 }
-/* Tanner 2026-10-07: type a ZIP in the home picker and the map jumps there —
-   then drag the house to the exact spot as usual. The ZIP table is bundled
-   (js/zipdb.js), so this works offline with zero tracking. Shows up everywhere
-   the picker does: first-run onboarding, Settings, and the mileage Set home. */
-function homeZipJump() {
+/* Canada conversion (2026-12-01): type a postal code in the home
+   picker and the map jumps there — then drag the house to the exact
+   spot as usual. Mirrors the US build's ZIP jump; the FSA table is
+   bundled (js/postaldb.js), so this works offline with zero tracking.
+   Shows up everywhere the picker does: first-run onboarding, Settings,
+   and the mileage Set home. */
+function homePostalJump() {
   var inp = $('home-zip');
-  var z = inp ? inp.value.replace(/\D/g, '').slice(0, 5) : '';
-  if (z.length < 5) { toast('Type a 5-digit ZIP.'); return; }
-  var ll = (typeof zipLookup === 'function') ? zipLookup(z) : null;
-  if (!ll) { toast('That ZIP is not on the list — drag the map instead.'); return; }
+  var c = inp ? postalParse(inp.value) : '';
+  if (c.length < 3) { toast('Type a postal code.'); return; }
+  var fsa = c.slice(0, 3);
+  if (!/^[A-Z]\d[A-Z]$/.test(fsa)) { toast('That doesn\u2019t look like a postal code — letters and numbers, like N0M 1L0.'); return; }
+  var ll = (typeof postalLookup === 'function') ? postalLookup(c) : null;
+  if (!ll) { toast('That postal code is not on the list — drag the map instead.'); return; }
   if (map) map.setView([ll.lat, ll.lng], Math.min(map.getZoom(), 11));
-  $('home-bar-prompt').textContent = 'Jumped to ' + z + ' — tap the map to drop your home pin, then drag it onto the exact spot.';
-  toast('Jumped to ZIP ' + z + '.');
+  var shown = fsa + (c.length > 3 ? ' ' + c.slice(3) : '');
+  $('home-bar-prompt').textContent = 'Jumped to ' + shown + ' — tap the map to drop your home pin, then drag it onto the exact spot.';
+  toast('Jumped to postal code ' + shown + '.');
 }
-/* Q186 (2026-10-18): the home picker's third way in — type a US city.
+/* Q186 (2026-10-18): the home picker's third way in — type a city.
    Matches come from the bundled on-device city list (js/citydb.js,
-   GeoNames), largest first, shown with their state. Fully offline. */
+   GeoNames Canada), largest first, shown with their province.
+   Fully offline. */
+function foldCityName(s) {
+  /* Accent-folded compare, so "montreal" finds Montréal and vice versa. */
+  return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
 function cityMatches(q) {
-  q = (q || '').trim().toLowerCase();
+  q = foldCityName((q || '').trim());
   if (q.length < 2 || typeof CITYDB === 'undefined') return [];
   /* Rank: exact name first, then starts-with, then contains. Within a
      tier, the user's own state comes first, then largest population
      (CITYDB is pre-sorted by population) — a trapper typing "jefferson"
      in Iowa means Jefferson, Iowa, not Jefferson City. */
-  var home = ((Store.data && Store.data.state) || '').toUpperCase();
+  var home = ((typeof activeStateCode === 'function' && activeStateCode()) || (Store.data && Store.data.state) || '').toUpperCase();
   var exact = [], starts = [], contains = [];
   for (var i = 0; i < CITYDB.length; i++) {
-    var c = CITYDB[i], n = c[0].toLowerCase();
+    var c = CITYDB[i], n = foldCityName(c[0]);
     if (n === q) exact.push(c);
     else if (n.indexOf(q) === 0) starts.push(c);
     else if (n.indexOf(q) > 0) contains.push(c);
   }
-  function stateFirst(arr) {
+  function provFirst(arr) {
     var a = [], b = [];
     arr.forEach(function (c) { (c[1] === home ? a : b).push(c); });
     return a.concat(b);
   }
-  return stateFirst(exact).concat(stateFirst(starts), stateFirst(contains)).slice(0, 6);
+  return provFirst(exact).concat(provFirst(starts), provFirst(contains)).slice(0, 6);
 }
 function renderCityMatches() {
   var inp = $('home-city'), host = $('home-city-matches');
@@ -3342,6 +3477,161 @@ function renderSettingsHome() {
   if (!el) return;
   el.textContent = homeLatLng() ? 'Set — the map opens here on launch.' : 'Not set — the map opens on your trapping province or territory.';
 }
+/* ---- Canada conversion (2026-12-01): the per-line postal code -------
+   Mirrors the US store build's per-line ZIP box, with Canadian
+   substance: the Settings box stores the ACTIVE LINE's postal code; the
+   province follows the code's FSA; the map jump is armed, not fired —
+   it lands once on the next map opening (consumePendingMapJump below).
+   FSA first letters resolve to one province/territory each in the
+   bundled table, EXCEPT X, which Canada Post shares between NT and NU:
+   an X code resolves to the territory already selected on the line,
+   and leaves the province unchanged when neither is selected. */
+var POSTAL_HINT = 'Optional. The map jumps to this ground the next time you open it — and the province above follows the postal code.';
+function setPostalNote(msg) {
+  var el = $('settings-postal-note');
+  if (el) el.textContent = msg || POSTAL_HINT;
+}
+function postalProvinceCode(code, current) {
+  var c = postalParse(code);
+  if (c.length < 3) return null;
+  var fsa = c.slice(0, 3);
+  if (!/^[A-Z]\d[A-Z]$/.test(fsa)) return null;
+  if (fsa.charAt(0) === 'X') {
+    /* X is shared NT/NU: keep the territory already selected, if any. */
+    return (current === 'NT' || current === 'NU') ? current : null;
+  }
+  var ll = (typeof postalLookup === 'function') ? postalLookup(fsa) : null;
+  return ll ? ll.prov : null;
+}
+/* The value the postal box last committed AS (mirrors the US ZIP box):
+   the box auto-commits the moment a valid FSA lands, and the 'change'
+   that fires when the field then blurs carries that same value — it
+   must not commit a second time. renderSettingsPostal is the one door
+   that writes the box from data (line switches, province changes,
+   Settings renders), so it re-syncs the tracker. */
+var settingsPostalCommitted = null;
+function renderSettingsPostal() {
+  var inp = $('settings-postal');
+  if (!inp) return;
+  var al = activeLine();
+  inp.value = al && al.postal ? al.postal : '';
+  settingsPostalCommitted = inp.value;
+  setPostalNote('');
+}
+/* ONE door for changing the active line's trapping province/territory:
+   the Settings picker and the postal box both come through here, so
+   every effect of a province change fires identically either way —
+   Seasons re-rule, the mismatch alert re-evaluates, and the map jump
+   arms. The map itself does NOT move here: the jump is stored on the
+   line, survives a relaunch, and fires once on the next map opening.
+   Province and postal code never disagree after an edit — a code
+   belonging to another province is cleared by a province change. */
+function applyLineStateChange(code) {
+  var al = activeLine();
+  if (!code || !al || !stateEntry(code)) return false;
+  var changed = code !== al.state;
+  al.state = code;
+  if (al.postal && postalProvinceCode(al.postal, code) !== code) al.postal = '';
+  al.jumpPending = true;
+  Store.save();
+  var sel = $('settings-state');
+  if (sel && sel.value !== code) sel.value = code;
+  renderSettingsPostal();
+  renderSeasons('');
+  renderCanadaSettings();
+  updateDivisionTermLabels();
+  /* The province-mismatch alert must re-evaluate now — otherwise it
+     sits on screen after the province was just fixed in Settings. */
+  checkStateMismatch(lastStateInfo);
+  if (changed) {
+    var e = stateEntry(code);
+    toast('Trapping province/territory is now ' + (e ? e.name : code) + '.');
+  }
+  return changed;
+}
+function settingsPostalChanged() {
+  var inp = $('settings-postal');
+  if (!inp) return;
+  var al = activeLine();
+  if (!al) return;
+  var raw = inp.value.trim();
+  var c = postalParse(raw);
+  if (!raw) {
+    /* Clearing the box by hand re-arms the jump to the province target. */
+    if (al.postal) { al.postal = ''; al.jumpPending = true; Store.save(); }
+    inp.value = '';
+    setPostalNote('');
+    return;
+  }
+  var fsa = c.slice(0, 3);
+  var fsaOk = c.length >= 3 && /^[A-Z]\d[A-Z]$/.test(fsa) && (c.length === 3 || c.length === 6);
+  var fullOk = c.length === 6 && /^[A-Z]\d[A-Z]\d[A-Z]\d$/.test(c);
+  var ll = fsaOk ? ((typeof postalLookup === 'function') ? postalLookup(c) : null) : null;
+  var code = ll ? postalProvinceCode(c, al.state) : null;
+  if (!ll || (c.length === 6 && !fullOk)) {
+    /* Unknown code: a gentle note, and nothing else moves. */
+    inp.value = al.postal || '';
+    setPostalNote('That postal code is not on the list — province and map stay as they are.');
+    return;
+  }
+  var shown = fsa + (c.length === 6 ? ' ' + c.slice(3) : '');
+  var stateChanged = code !== null && code !== al.state;
+  al.postal = shown;
+  if (code) {
+    applyLineStateChange(code); /* the province follows the code, through the one door */
+    inp.value = shown;
+    if (!stateChanged) setPostalNote('The map jumps to ' + shown + ' the next time you open it.');
+  } else {
+    /* X code with no territory selected: the ground is stored and the
+       jump arms, but the province stays where it was. */
+    al.jumpPending = true;
+    Store.save();
+    renderSettingsPostal();
+    inp.value = shown;
+    setPostalNote('The map jumps to ' + shown + ' the next time you open it. X codes cover both NT and NU — pick the territory above if it isn\u2019t set.');
+  }
+}
+
+var POSTAL_JUMP_ZOOM = 12; /* a postal area's ground at a working, town-scale zoom */
+/* Consume the pending jump, exactly once, on a map opening. Target, in
+   order: (a) the line's own sets that lie in the line's (new) province —
+   fit them; sets outside the province never pull the jump back;
+   (b) the line's postal point; (c) the province itself, fit to its
+   bounds (the first-run framing). Returns false — leaving the flag
+   armed — when there is no jump or no map yet. */
+function consumePendingMapJump() {
+  var l = activeLine();
+  if (!l || !l.jumpPending) return false;
+  if (!map || typeof L === 'undefined') return false;
+  l.jumpPending = false;
+  Store.save();
+  map.invalidateSize();
+  var b = STATE_BOUNDS[l.state];
+  if (b) {
+    var pts = [];
+    (Store.data.sets || []).forEach(function (s) {
+      if (s.lineId !== l.id || !isFinite(+s.lat) || !isFinite(+s.lng)) return;
+      if (+s.lat >= b[0] && +s.lat <= b[2] && +s.lng >= b[1] && +s.lng <= b[3]) pts.push([+s.lat, +s.lng]);
+    });
+    if (pts.length) {
+      map.fitBounds(pts, { padding: [40, 40], maxZoom: 15 });
+      saveLastView();
+      return true;
+    }
+  }
+  if (l.postal) {
+    var ll = (typeof postalLookup === 'function') ? postalLookup(l.postal) : null;
+    if (ll) {
+      map.setView([ll.lat, ll.lng], POSTAL_JUMP_ZOOM);
+      saveLastView();
+      return true;
+    }
+  }
+  fitMapToState();
+  saveLastView();
+  return true;
+}
+
 /* Q53: per-line homes, keyed by line id, for the JSON backup. */
 function homeByLineMap() {
   var out = {};
@@ -3572,12 +3862,12 @@ function drawFix(fix, final) {
   if (final) {
     /* Q70: the routine "Located" confirmation stays silent — follow-mode GPS
        shouldn't chatter. Only a coarse fix earns a word. */
-    if (fix.acc > 50) toast('Coarse fix (±' + fix.acc + ' m) — step into the open, or check Precise Location for Safari.');
+    if (fix.acc > 50) toast('Coarse fix (±' + (unitsMetric() ? Math.round(fix.acc) + ' m' : Math.round(fix.acc * 3.28084) + ' ft') + ') — step into the open, or check Precise Location for Safari.');
     reverseGeocode(fix.lat, fix.lng).then(function (info) {
       setCountyBanner(info);
       checkStateMismatch(info);
       if (info && info.county) noteCountyBannerAt(fix.lat, fix.lng); /* Q225 */
-      if (!info.county) toast('Located — county lookup failed. You are responsible for knowing your county.');
+      if (!info.county) toast('Located — ' + divisionTermLc(info.stateCode) + ' lookup failed. You are responsible for knowing your ' + divisionTermLc(info.stateCode) + '.');
     });
   }
 }
@@ -4568,7 +4858,7 @@ function openSetDetail(id) {
   if (setFieldOn('other')) sdRow('Other Attractants', joinAttr(s.other));
   sdRow('Date set', fmtDate(s.dateSet));
   if (showCoords()) {
-    sdRow('Location', (s.county ? s.county + ' Co. · ' : '') + s.lat.toFixed(5) + ', ' + s.lng.toFixed(5));
+    sdRow('Location', (s.county ? divisionDisplayName(s.county) + ' · ' : '') + s.lat.toFixed(5) + ', ' + s.lng.toFixed(5));
   }
   sdRow('Weather', s.weather ? weatherText(s.weather) : '');
   $('sd-fields').innerHTML = sdHtml;
@@ -5172,7 +5462,7 @@ function countyRuleText(sp) {
     });
   });
   if (!names.length) return '';
-  return 'County-based zones apply: ' + names.join('; ') + '.';
+  return divisionTerm() + '-based zones apply: ' + names.join('; ') + '.';
 }
 
 /* Warnings inform — they never block saving. */
@@ -5201,7 +5491,7 @@ function renderLogWarnings() {
   }
   var countyDetail = countyRuleText(sp);
   if (countyDetail) {
-    html += '<div class="warnbox"><div class="wb-title"><img class="bi" src="assets/icons/mappin.png" alt=""> County/city rules apply to ' + esc(sp.common_name) +
+    html += '<div class="warnbox"><div class="wb-title"><img class="bi" src="assets/icons/mappin.png" alt=""> ' + divisionTerm() + '/city rules apply to ' + esc(sp.common_name) +
       ' in ' + esc(d.state_name) + '.</div>' +
       esc(countyDetail) + ' Check your local ordinances.' +
       '<div class="reminder-tag">' + esc(REMINDER_LINE) + '</div></div>';
@@ -8081,8 +8371,11 @@ function renderSeasonsCompliance(d) {
   if (wd && wd.url) {
     wl.hidden = false;
     wl.href = wd.url;
-    /* Tanner 2026-09-30: plain label only — no emoji, no "(DNR — PDF)" suffix. */
-    wl.innerHTML = esc(wd.label);
+    /* Tanner 2026-09-30: plain label only — no emoji, no "(DNR — PDF)" suffix.
+       Canada conversion (2026-12-01): the directory note rides under the
+       label — it carries the report line's phone number, which is the
+       point of the button. The button stays a plain external link. */
+    wl.innerHTML = esc(wd.label) + (wd.note ? '<span class="warden-note">' + esc(wd.note) + '</span>' : '');
   } else {
     wl.hidden = true;
     wl.removeAttribute('href');
@@ -8597,7 +8890,7 @@ function tripRowHTML(tr) {
       '</div>';
   }
   return '<div class="trip-block">' +
-    head + '<span class="dim">Odometer \u00b7 ' + esc(String(tr.startOdo) + ' \u2192 ' + String(tr.endOdo)) + '</span>' + chev +
+    head + '<span class="dim">Odometer \u00b7 ' + esc(String(tr.startOdo) + ' \u2192 ' + String(tr.endOdo) + ' ' + (tr.odoUnit === 'mi' ? 'mi' : 'km')) + '</span>' + chev +
     '<div class="trip-body">' +
     (tr.notes ? '<div class="dim" style="margin-bottom:8px">' + esc(tr.notes) + '</div>' : '') +
     '<div class="lic-grid trip-photogrid" data-trip-thumbs="' + esc(tr.id) + '"></div>' +
@@ -8859,7 +9152,7 @@ function renderMyTags() {
     return !l.otherType && l.species && isTagSpecies(l.species);
   });
   if (!logs.length) {
-    box.innerHTML = '<p class="dim">No catches on this line need a tag yet. When you log a species your state tags — bobcat, otter, and the like — its tag record will live here.</p>';
+    box.innerHTML = '<p class="dim">No catches on this line need a tag yet. When you log a species your province or territory tags — bobcat, otter, and the like — its tag record will live here.</p>';
     return;
   }
   IDB.all('photos').then(function (all) {
@@ -8914,7 +9207,7 @@ function renderLicenses() {
     all.sort(function (a, b) { return b.createdAt - a.createdAt; });
     grid.innerHTML = '';
     if (!all.length) {
-      grid.innerHTML = '<p class="dim" style="grid-column:1/-1">No license photos yet. They stay on this phone only.</p>';
+      grid.innerHTML = '<p class="dim" style="grid-column:1/-1">No licence photos yet. They stay on this phone only.</p>';
       return;
     }
     all.forEach(function (p) {
@@ -8923,7 +9216,7 @@ function renderLicenses() {
       var img = document.createElement('img');
       if (!licURLs[p.id]) licURLs[p.id] = URL.createObjectURL(p.blob);
       img.src = licURLs[p.id];
-      img.alt = 'License photo';
+      img.alt = 'Licence photo';
       img.onclick = function () { openLicenseDetail(p); };
       var del = document.createElement('button');
       del.type = 'button'; del.textContent = '×'; del.setAttribute('aria-label', 'Delete photo');
@@ -8954,11 +9247,11 @@ function openLicenseDetail(p) {
   var d = stateData();
   /* Official state license vendor is automatic — no typing needed. */
   var officialUrl = (d && d.license_url) ? d.license_url : '';
-  var html = '<img src="' + licURLs[p.id] + '" style="width:100%;border-radius:8px" alt="License photo">';
+  var html = '<img src="' + licURLs[p.id] + '" style="width:100%;border-radius:8px" alt="Licence photo">';
   if (officialUrl) {
     /* Tanner 2026-10-01: title case on buttons and labels. */
     html += '<a class="btn-primary" style="display:block;text-align:center;margin-top:10px;text-decoration:none;border-radius:var(--radius)" href="' +
-      esc(officialUrl) + '" target="_blank" rel="noopener">' + 'Official ' + esc(d.state_name) + ' License Site ↗' + '</a>';
+      esc(officialUrl) + '" target="_blank" rel="noopener">' + 'Official ' + esc(d.state_name) + ' Licence Site ↗' + '</a>';
     if (d.license_note) {
       html += '<p class="dim" style="margin-top:8px">' + esc(d.license_note) + '</p>';
     }
@@ -9349,7 +9642,7 @@ function exportCatches() {
   var list = exportFilteredLogs();
   if (!list.length) { toast('No catches match the current filters.'); return; }
   var ec = exportCoords();
-  var rows = [['Date', 'Time', 'Season', 'Set', 'Species', 'Count', 'Disposition', 'Set type', 'Trap type', 'Trap detail', 'Weather', 'Bait', 'Lure', 'Urine', 'Visual', 'Audio', 'Other Attractants', 'County'].concat(ec ? ['Latitude', 'Longitude'] : []).concat(['Notes'])];
+  var rows = [['Date', 'Time', 'Season', 'Set', 'Species', 'Count', 'Disposition', 'Set type', 'Trap type', 'Trap detail', 'Weather', 'Bait', 'Lure', 'Urine', 'Visual', 'Audio', 'Other Attractants', divisionTerm()].concat(ec ? ['Latitude', 'Longitude'] : []).concat(['Notes'])];
   list.forEach(function (l) {
     /* Other events with no species entered show the subtype label in the
        Species column — no format change needed. */
@@ -9368,7 +9661,7 @@ function exportSets() {
   /* Q47: one set = one trap — the Trap count column is gone. Q26: Other
      Attractants column after Urine; lists join with ' | '. */
   var ec2 = exportCoords();
-  var rows = [['Name'].concat(ec2 ? ['Latitude', 'Longitude'] : []).concat(['County', 'Set type', 'Trap type', 'Trap spring', 'Trap size', 'Snare diameter', 'Snare lock', 'Snare length', 'Snare purpose', 'Trap model', 'Weather', 'Bait', 'Lure', 'Urine', 'Visual', 'Audio', 'Other Attractants', 'Status', 'Date set', 'Notes', 'Trap maker', 'Pan size', 'Jaw shape', 'Jaw closure', 'Trap mods', 'Missing reason', 'Missing detail'])];
+  var rows = [['Name'].concat(ec2 ? ['Latitude', 'Longitude'] : []).concat([divisionTerm(), 'Set type', 'Trap type', 'Trap spring', 'Trap size', 'Snare diameter', 'Snare lock', 'Snare length', 'Snare purpose', 'Trap model', 'Weather', 'Bait', 'Lure', 'Urine', 'Visual', 'Audio', 'Other Attractants', 'Status', 'Date set', 'Notes', 'Trap maker', 'Pan size', 'Jaw shape', 'Jaw closure', 'Trap mods', 'Missing reason', 'Missing detail'])];
   activeSets().forEach(function (s) {
     rows.push([s.name].concat(ec2 ? [s.lat, s.lng] : []).concat([s.county, s.setType, s.trapType, (s.trapSpring || ''), (s.trapSize || ''), (s.snareDia || ''), (s.snareLock || ''), (s.snareLen || ''), (s.snarePurpose || ''), (s.trapModel || ''), weatherText(s.weather), joinAttr(s.bait), joinAttr(s.lure), joinAttr(s.urine), joinAttr(s.visual), joinAttr(s.audio), joinAttr(s.other), s.status, s.dateSet, s.notes, (s.trapMaker || ''), (s.panSize || ''), (s.jawShape || ''), (s.jawClose || ''), (s.trapMods || []).join(' | '), missingReasonLabel(s.missingReason || ''), (s.missingDetail || '')]));
   });
@@ -9574,7 +9867,7 @@ function buildMediaEntries(photos, memos) {
       /* No set/log/trip/landowner/marker link: a license-wallet photo.
          hl (Q245): the old 'Linked site: …' index note is gone too — a
          stored custom link is ignored everywhere now. */
-      add('Licenses', p.name ? p.name.replace(/\.[A-Za-z0-9]+$/, '') : 'License',
+      add('Licences', p.name ? p.name.replace(/\.[A-Za-z0-9]+$/, '') : 'Licence',
         p.lineId || firstLineId, p, p.blob, '');
     }
   });
@@ -9723,7 +10016,7 @@ function restoreMediaLegacy(files) {
           havePhotos.push(rec);
           return IDB.put('photos', rec).then(function () { placed++; });
         });
-      } else if (cat === 'Licenses') {
+      } else if (cat === 'Licences') {
         chain = chain.then(function () {
           var dup = havePhotos.some(function (px) {
             return !px.setId && !px.logId && !px.tripId && !px.landownerId && !px.markerId && px.name &&
@@ -9737,7 +10030,7 @@ function restoreMediaLegacy(files) {
       } else { unplaced++; }
     });
     chain.then(function () {
-      toast('Older media file: ' + placed + ' set photos & licenses restored' +
+      toast('Older media file: ' + placed + ' set photos & licences restored' +
         (already ? ', ' + already + ' already on this phone' : '') +
         (unplaced ? '. ' + unplaced + ' files (catch photos, memos, and the rest) can\'t be placed from an older export — new exports restore everything.' : '.'));
     });
@@ -10083,7 +10376,7 @@ function galleryPhotoLabel(p) {
     (Store.data.markers || []).forEach(function (x) { if (x.id === p.markerId) mk = x; });
     return { title: mk ? (mk.name || mk.label || mk.ref || 'Marker') : 'Marker', sub: 'Forage & Finds', lineId: mk ? mk.lineId : p.lineId };
   }
-  return { title: p.name ? String(p.name).replace(/\.[A-Za-z0-9]+$/, '') : 'License', sub: 'Paperwork', lineId: p.lineId };
+  return { title: p.name ? String(p.name).replace(/\.[A-Za-z0-9]+$/, '') : 'Licence', sub: 'Paperwork', lineId: p.lineId };
 }
 
 function openGallery() {
@@ -10798,7 +11091,7 @@ function eraseAll() {
 }
 function eraseAllTyped() {
   confirmModal('Erase everything?',
-    'All sets, catches, license photos, and voice memos on <strong>this phone</strong> will be permanently deleted. Back up all data (JSON) first if you want to restore it later.',
+    'All sets, catches, licence photos, and voice memos on <strong>this phone</strong> will be permanently deleted. Back up all data (JSON) first if you want to restore it later.',
     'Erase everything', function () {
       /* Q65: typed confirmation — DELETE EVERYTHING, not just DELETE.
          A kid tapping through the warnings can't get past this. The button
@@ -10945,7 +11238,7 @@ function switchTab(name) {
   /* Q100 (2026-10-01): Tanner — every tab opens at the top too. */
   var psc = $('pane-' + name).querySelector('.scroll');
   if (psc) psc.scrollTop = 0;
-  if (name === 'map') { initMap(); updateWeatherChip(); refreshMarkers(); } /* Q17: marker wind refresh on open */
+  if (name === 'map') { initMap(); consumePendingMapJump(); updateWeatherChip(); refreshMarkers(); } /* Q17: marker wind refresh on open; Canada conversion: a pending province/postal jump fires on this opening */
   if (name === 'history') renderHistory();
   if (name === 'settings') { renderExportDimChips(); renderExportFilterBar(); renderSettingsHome(); refreshPurge(); } /* Q53: home status */
   if (name === 'reports') { renderExportDimChips(); renderExportFilterBar(); } /* Q231: the filters live on the Reports tab now — draw them when it opens, not only after a Settings visit */
@@ -10980,6 +11273,7 @@ function refreshForLine() {
   renderMyTags(); /* gw: tag records follow the active line too */
   renderMapStatusFilters();
   buildStateSelect($('settings-state'), activeStateCode());
+  renderSettingsPostal();
   renderSettingsLineName();
   renderTabToggles();
   renderCatchAlertsToggle(); /* Q182 */
@@ -11041,7 +11335,7 @@ function showAddLineModal() {
     '<label class="field" for="m-line-name">Line name</label>' +
     '<input type="text" id="m-line-name" maxlength="40" placeholder="e.g. River bottoms">' +
     '<div class="suggest" id="m-line-name-suggest"></div>' +
-    '<label class="field" for="m-line-state" style="margin-top:10px">Trapping state</label>' +
+    '<label class="field" for="m-line-state" style="margin-top:10px">Trapping province / territory</label>' +
     '<select id="m-line-state"></select>' +
     '<div class="btn-row" style="margin-top:14px"><button class="btn-secondary" id="m-cancel" type="button">Cancel</button>' +
     '<button class="btn-secondary" id="m-clone" type="button">Clone line</button>' +
@@ -11056,7 +11350,7 @@ function showAddLineModal() {
     var name = $('m-line-name').value.trim();
     if (!name) { toast('Give the line a name.'); return; }
     var code = $('m-line-state').value;
-    if (!code) { toast('Pick the trapping state for this line.'); return; }
+    if (!code) { toast('Pick the trapping province or territory for this line.'); return; }
     var ln = { id: newLineId(), name: name, state: code,
       tabs: { history: true, scorecard: true, seasons: true, licenses: true } };
     Store.data.lines.push(ln);
@@ -11101,7 +11395,7 @@ function showLineEditModal(id) {
     '<label class="field" for="m-line-name">Line name</label>' +
     '<input type="text" id="m-line-name" maxlength="40" value="' + esc(ln.name) + '">' +
     '<div class="suggest" id="m-line-name-suggest"></div>' +
-    '<label class="field" for="m-line-state" style="margin-top:10px">Trapping state</label>' +
+    '<label class="field" for="m-line-state" style="margin-top:10px">Trapping province / territory</label>' +
     '<select id="m-line-state"></select>' +
     '<div class="btn-row" style="margin-top:14px"><button class="btn-secondary" id="m-cancel" type="button">Cancel</button>' +
     '<button class="btn-secondary" id="m-del" type="button">Delete</button>' +
@@ -11115,16 +11409,24 @@ function showLineEditModal(id) {
     var name = $('m-line-name').value.trim();
     if (!name) { toast('Give the line a name.'); return; }
     var code = $('m-line-state').value;
-    if (!code) { toast('Pick the trapping state for this line.'); return; }
+    if (!code) { toast('Pick the trapping province or territory for this line.'); return; }
+    var stateChanged = ln.state !== code;
     ln.name = name;
     ln.state = code;
+    /* Canada conversion: province and postal code never disagree,
+       whichever door changed the province; a province change on the
+       active line arms the pending map jump instead of moving the map
+       now (the one-door ruling over Q110's fitMapHome). */
+    if (stateChanged && ln.postal && postalProvinceCode(ln.postal, code) !== code) ln.postal = '';
+    if (stateChanged && id === Store.data.activeLineId) ln.jumpPending = true;
     rememberEntry('linename', name); /* Q12 */
     Store.save();
     closeModal();
     renderLines();
     renderSettingsLineName();
+    renderSettingsPostal(); /* the box reflects a cleared code at once */
     renderLineBar();
-    if (id === Store.data.activeLineId) { renderSeasons($('seasons-search').value); fitMapHome(); } /* Q110: home wins on state change too */
+    if (id === Store.data.activeLineId) { renderSeasons($('seasons-search').value); if (!stateChanged) fitMapHome(); }
     toast('Line saved.');
   };
   $('m-del').onclick = function () { closeModal(); deleteLine(id); };
@@ -11380,6 +11682,7 @@ function enterMain() {
   renderHistory(); renderTotals(); renderSeasons(''); renderLicenses();
   renderMapStatusFilters();
   buildStateSelect($('settings-state'), activeStateCode());
+  renderSettingsPostal();
   renderSettingsLineName();
   renderLineBar();
   $('settings-weather').checked = !!Store.data.weatherOn;
@@ -11676,7 +11979,7 @@ function maybePromptHomeOnce() {
   l.homeAsked = true; Store.save();
   showModal(
     '<h3>Where\'s your home ground?</h3>' +
-    '<p>The map can open right on your home ground every time — your county, your farms, right where you trap. Takes ten seconds.</p>' +
+    '<p>The map can open right on your home ground every time — your ' + divisionTermLc() + ', your farms, right where you trap. Takes ten seconds.</p>' +
     '<div class="btn-row home-choices"><button class="btn-secondary" id="m-home-skip" type="button">Not now</button>' +
     '<button class="btn-secondary" id="m-home-map" type="button">Choose on map</button>' +
     '<button class="btn-primary" id="m-home-gps" type="button">Use my location</button></div>'
@@ -11975,7 +12278,15 @@ function tripMiles(t) {
   if (isFinite(gm)) return gm;
   var s = parseFloat(t.startOdo), e = parseFloat(t.endOdo);
   if (!isFinite(s) || !isFinite(e)) return NaN;
-  return e - s;
+  /* Canada conversion (2026-12-01): odometer readings are stored in
+     the unit the vehicle's dash uses, recorded per trip as t.odoUnit
+     at entry; convert to miles here so every display (which formats
+     from miles via fmtMiles) reads true. Before this fix the list
+     pushed a kilometre difference through fmtMiles as if it were
+     miles — a ×1.609 inflation for km-dash vehicles. A record with
+     no unit (unmigrated backup) reads as km, the Canadian dash. */
+  var diff = e - s;
+  return (t.odoUnit === 'mi') ? diff : diff / 1.60934;
 }
 function fmtMiles(n) {
   if (!isFinite(n)) return '—';
@@ -12147,6 +12458,10 @@ function showTripModal(lineId, tripId) {
     '<div class="odo-photo-row"><button type="button" class="btn-secondary odo-photo-btn" id="m-end-photo">📷 Photo of the reading</button>' +
     '<span class="dim" id="m-end-photo-note"></span></div>' +
     '<input type="number" id="m-trip-end" inputmode="decimal" min="0" step="any" placeholder="e.g. 48296" value="' + esc(t ? t.endOdo : '') + '">' +
+    /* Canada conversion: the dash's own unit, stored on the trip at
+       entry — a Canadian truck may read in miles and vice versa. */
+    '<label class="field" for="m-trip-odounit">Odometer reads in</label>' +
+    '<select id="m-trip-odounit"><option value="km">Kilometres</option><option value="mi">Miles</option></select>' +
     '<div class="odo-miles" id="m-trip-miles"></div>' +
     '<div class="tflow-step"><span class="mflow-n">3</span>More photos <span class="dim">(optional)</span></div>' +
     '<p class="dim" style="margin:0 0 4px">Route map screenshot, paperwork — anything for the record.</p>' +
@@ -12174,13 +12489,18 @@ function showTripModal(lineId, tripId) {
     var s = parseFloat($('m-trip-start').value), e = parseFloat($('m-trip-end').value);
     var el = $('m-trip-miles');
     if (isFinite(s) && isFinite(e) && e >= s) {
-      el.textContent = 'Trip distance: ' + (e - s).toFixed(1) + (unitsMetric() ? ' km' : ' mi');
+      /* The difference is in the odometer's own unit; the readout shows
+         it converted to the reader's Units preference. */
+      var diffMi = ($('m-trip-odounit').value === 'mi') ? (e - s) : (e - s) / 1.60934;
+      el.textContent = 'Trip distance: ' + fmtMiles(diffMi);
     } else {
       el.textContent = '';
     }
   }
   $('m-trip-start').oninput = updateOdoMiles;
   $('m-trip-end').oninput = updateOdoMiles;
+  $('m-trip-odounit').onchange = updateOdoMiles;
+  $('m-trip-odounit').value = (t && t.odoUnit) ? t.odoUnit : (unitsMetric() ? 'km' : 'mi');
   updateOdoMiles();
   /* Q72: wire the camera buttons — one hidden input, reused for all three. */
   var photoTarget = null;
@@ -12280,6 +12600,7 @@ function showTripModal(lineId, tripId) {
     rec.date = date;
     rec.startOdo = parseFloat(s);
     rec.endOdo = parseFloat(e);
+    rec.odoUnit = ($('m-trip-odounit').value === 'mi') ? 'mi' : 'km'; /* the dash's unit, stored with the trip */
     rec.notes = $('m-trip-notes').value.trim();
     if (!t) {
       if (!Array.isArray(Store.data.trips)) Store.data.trips = [];
@@ -12349,14 +12670,12 @@ function wireUp() {
     if (!e.target || !e.target.closest) return;
     var inp = e.target.closest('.attr-row-input');
     if (inp && inp.getAttribute('data-attr')) updateAttrAdd(inp.getAttribute('data-attr'));
-    if (e.target.closest('#sf-bait-rows') &&
-        typeof updateBaitWarn === 'function') updateBaitWarn();
   });
   /* splash -> next */
   $('btn-gps-state').onclick = gpsPreselect;
   $('btn-start').onclick = function () {
     var code = $('onboard-state').value;
-    if (!code) { toast('Pick your trapping state first.'); return; }
+    if (!code) { toast('Pick your trapping province or territory first.'); return; }
     var al0 = activeLine();
     if (al0) al0.state = code;
     Store.save();
@@ -12393,10 +12712,10 @@ function wireUp() {
   /* Q53: home picker bar on the map. */
   $('btn-home-ok').onclick = confirmHomePin;
   $('btn-home-cancel').onclick = cancelHomePick;
-  /* Tanner 2026-10-07: ZIP jump in the home picker. */
-  $('btn-home-zip').onclick = homeZipJump;
+  /* Canada conversion: postal-code jump in the home picker. */
+  $('btn-home-zip').onclick = homePostalJump;
   $('home-zip').addEventListener('keydown', function (ev) {
-    if (ev.key === 'Enter') { ev.preventDefault(); homeZipJump(); }
+    if (ev.key === 'Enter') { ev.preventDefault(); homePostalJump(); }
   });
   /* Q186: city jump in the home picker (bundled city list, offline). */
   $('home-city').addEventListener('input', renderCityMatches);
@@ -12444,6 +12763,7 @@ function wireUp() {
     }
   });
   var bs = $('build-stamp'); if (bs) bs.textContent = APP_VERSION;
+  updateDivisionTermLabels();
   $('btn-drop-pin').onclick = function () { setDropPinMode(!dropPinMode); };
   $('btn-measure').onclick = function () { setMeasureMode(!measureMode); }; /* fg / Lefty note 3 */
   $('btn-add-gps').onclick = function () {
@@ -12489,7 +12809,7 @@ function wireUp() {
   $('btn-place-cancel').onclick = cancelPlacePin;
   $('btn-switch-state').onclick = function () {
     switchTab('settings');
-    toast('Change your trapping state below.');
+    toast('Change your trapping province or territory below.');
   };
 
   /* set form */
@@ -12843,7 +13163,7 @@ function wireUp() {
     for (var i = 0; i < files.length; i++) {
       (function (f) {
         IDB.put('photos', { id: uid('p'), name: f.name, blob: f, lineId: activeLineId(), createdAt: Date.now() })
-          .then(function () { done++; if (done === files.length) { renderLicenses(); toast('License photo saved on this phone.'); } })
+          .then(function () { done++; if (done === files.length) { renderLicenses(); toast('Licence photo saved on this phone.'); } })
           .catch(function () { toast('Could not save that photo.'); });
       })(files[i]);
     }
@@ -12854,21 +13174,45 @@ function wireUp() {
   $('landowner-search').oninput = function () { renderLandowners(); };
 
   /* settings */
-  $('settings-state').onchange = function () {
-    var code = this.value;
-    var al = activeLine();
-    if (!code || !al || code === al.state) return;
-    al.state = code;
-    Store.save();
-    renderSeasons('');
-    renderCanadaSettings();
-    fitMapHome(); /* Q110: the line's home wins over the new state's center */
-    /* Tanner 2026-09-30: the state-mismatch alert must re-evaluate now —
-       otherwise it sits on screen after the state was just fixed in Settings. */
-    checkStateMismatch(lastStateInfo);
-    var e = stateEntry(code);
-    toast('Trapping province/territory is now ' + (e ? e.name : code) + '.');
-  };
+  /* Canada conversion (2026-12-01): the province picker and the postal
+     box beside it commit through the ONE door (applyLineStateChange);
+     the postal box commits through commitSettingsPostal below. The home
+     picker's box (#home-zip) is deliberately NOT given the same
+     auto-apply: it has its own Go button beside the box, and it commits
+     nothing — homePostalJump only pans the map inside a live picking
+     session, with the map moving in front of the user's eyes as the
+     confirmation. */
+  $('settings-state').onchange = function () { applyLineStateChange(this.value); };
+  var settingsPostalInp = $('settings-postal');
+  if (settingsPostalInp) {
+    /* The iOS keypad has no Enter key, and the trapper couldn't tell
+       whether a typed code had taken — so the box commits ITSELF the
+       moment a valid FSA lands (and again when the full code
+       completes), then blurs: the keyboard drops and the province
+       flipping above is the visible proof. commitSettingsPostal is
+       idempotent per value, so the 'change' the auto-blur fires is a
+       no-op. A partial second half never auto-fires; the ordinary
+       change path still takes the final value on leaving the field. */
+    var commitSettingsPostal = function (auto) {
+      var v = settingsPostalInp.value.trim();
+      if (settingsPostalCommitted !== null && v === settingsPostalCommitted) {
+        if (auto) settingsPostalInp.blur(); /* already took — just drop the keyboard */
+        return;
+      }
+      settingsPostalChanged();
+      settingsPostalCommitted = settingsPostalInp.value.trim();
+      if (auto) settingsPostalInp.blur();
+    };
+    settingsPostalInp.addEventListener('change', function () { commitSettingsPostal(false); });
+    settingsPostalInp.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter') { ev.preventDefault(); commitSettingsPostal(false); }
+    });
+    settingsPostalInp.addEventListener('input', function () {
+      var c = postalParse(settingsPostalInp.value);
+      if (c.length === 3 && /^[A-Z]\d[A-Z]$/.test(c) && postalLookup(c)) commitSettingsPostal(true);
+      else if (c.length === 6 && /^[A-Z]\d[A-Z]\d[A-Z]\d$/.test(c)) commitSettingsPostal(true);
+    });
+  }
   $('btn-backup').onclick = exportFullBackup;
   $('btn-export-media').onclick = exportMediaZip; /* Q214 */
   $('btn-share-line').onclick = shareActiveLine; /* fx: AirDrop / Nearby Share a line */
@@ -12963,6 +13307,7 @@ function wireUp() {
   document.addEventListener('wheel', function (e) {
     if (e.ctrlKey && !pinchOnMap(e)) e.preventDefault();
   }, { passive: false });
+  loadDivisions(); /* ca6: warm the boundary data (and its SW cache) */
   backfillCounties();
 }
 
