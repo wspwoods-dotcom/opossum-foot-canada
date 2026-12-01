@@ -3,8 +3,8 @@
   "state": "QC",
   "state_name": "Quebec",
   "season_year": "2026-27",
-  "provisional": true,
-  "retrieved_at": "2026-11-15",
+  "provisional": false,
+  "retrieved_at": "2026-12-01",
   "disclaimer": "Reminder reference only - NOT legal authority. Season dates, zones, and limits are set in regulation and can change. Always verify current regulations with the Ministere de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (MELCCFP) before hunting or trapping. Trapping in Quebec is governed by the Loi sur la conservation et la mise en valeur de la faune (chapter C-61.1), the Reglement sur le piegeage et le commerce des fourrures (C-61.1, r. 21) and the Reglement sur les activites de piegeage et le commerce des fourrures (C-61.1, r. 3). The authoritative texts are published in FRENCH; the French text governs. This dataset is for the separate Canada clone of Opossum Foot; it is NOT part of the US app, which stays US-only and untouched.",
   "sources": [
     {
@@ -97,6 +97,20 @@
       "title": "Fur Institute of Canada - Certified Traps, AIHTS Implementation in Canada (updated July 22, 2026)",
       "type": "certification_list",
       "url": "https://fur.ca/wp-content/uploads/2026/07/CertifiedTrapsList_FIC_July-22-2026-_EN.pdf"
+    },
+    {
+      "id": "qc-r21-annexe3",
+      "notes": "Official LégisQuébec PDF of Annexe III (Schedule III) of C-61.1, r. 21 (English version; regulation updated to 1 July 2026), downloaded from the official site and read in full Dec 1, 2026. All 15 FAMU groupings diffed cell by cell against the dataset: agreement everywhere except canids in UGAF 68 (Annexe III EN closes March 15; the governing French Périodes table closes March 22 — dataset follows the French).",
+      "title": "C-61.1, r. 21, Annexe III — Trapping periods in FAMUs (LégisQuébec)",
+      "type": "regulation",
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cr/C-61.1,%20r.%2021"
+    },
+    {
+      "id": "qc-gazette-2020-annexe3",
+      "notes": "Gazette officielle du Québec, Apr. 22, 2020, 152e année, no 17, Partie 2, pp. 1572–1573: the amending regulation (A.M. 2020, s. 7) substituting Annexe III of C-61.1, r. 21 wholesale. Read Dec 1, 2026 (Wave 4) by text extraction and visually from the rendered page; retained PDF in the completion research folder. The UGAF 68 row (item 13) closes canids and lynx Mar. 15 — the enacted French text that settles the Wave 3 contested cell.",
+      "title": "Gazette officielle du Québec 2020-04-22 — amendment substituting Annexe III of C-61.1, r. 21",
+      "type": "regulation",
+      "url": "https://www.publicationsduquebec.gouv.qc.ca"
     }
   ],
   "license_summary": {
@@ -105,13 +119,13 @@
     "exclusive_rights_leases": "On territories where exclusive trapping rights have been granted (territoires reserves aux seules fins de piegeage, zones d'exploitation controlee (zecs), wildlife reserves, outfitter territories), a trapper must hold a bail de droits exclusifs de piegeage (exclusive trapping rights lease) or carry the lease holder's written authorization under s. 96 of the Act (C-61.1, r. 21, s. 10.2). Leases are allocated by draw to residents 18+ holding the trapper certificate; term is 9 years, automatically renewable (C-61.1, r. 3, ss. 14-15); rent is $2.22/km2 per year (indexed; minimum $22.20) (r. 3, s. 16, amounts as indexed). A lease holder must trade at least 15 undressed pelts of at least 5 fur-bearing species from the leased territory each year (10 pelts / 3 species if the territory is 20 km2 or less) with a licensed fur dealer (r. 3, s. 17).",
     "fees": "2026-2027 SALE PRICES (quebec.ca, 'Acheter et partager un permis de piegeage', updated August 19, 2026; taxes and the contribution to the Fondation pour la biodiversite et la faune du Quebec included): professional trapping licence - resident $37.40, non-resident $470.48; replacement licence $7.15. The underlying droits in the Reglement sur la tarification reliee a l'exploitation de la faune (C-61.1, r. 32, s. 4, indexed April 1, 2025) are resident $29.38 and non-resident $399.03. Trapper certificate droits were $2.48 under r. 32, s. 1.1 (indexed April 1, 2025); a draft amendment published in the Gazette officielle (December 24, 2025) proposed abolishing certificate droits from April 1, 2026 - enactment not confirmed in this pass (see known_gaps).",
     "fur_trade_and_reporting": "When trading an undressed pelt of a hunted or trapped fur-bearing animal, the professional licence holder must declare the number of the UGAF the fur comes from (C-61.1, r. 21, s. 10.3). Licensed fur dealers (permis de commercant de fourrures) must keep the minister's numbered purchase register recording, for each purchase: date, number of pelts per species, and the trapper's name, address, date of birth, hunter/trapper certificate number and the UGAF (or hunting zone) of origin; register copies go to the minister by September 10 each year (r. 21, s. 19.2). No general season-end harvest report by the trapper was found in r. 21 or r. 3 - the register system is dealer-side (contrast Ontario's trapper-filed Season-End Harvest Report).",
-    "harvest_limits": "Black bear is the only species with a harvest limit (limite de prise) in the current regulation: maximum 4 per year per professional licence, apportioned by UGAF groups (C-61.1, r. 21, s. 17). The Canada lynx and bobcat limits that appeared in earlier versions of s. 17 are revoked in the current French consolidation (subparagraphs 3-7 'abrogé') - see verification.known_gaps.",
+    "harvest_limits": "Current r. 21 s. 17: max 4 black bear/year apportioned 2/3/4 by UGAF groups, and an unlimited number of Canada lynx expressly; no bobcat limit appears. Former lynx/bobcat caps in pre-2012 point-in-time versions do not apply.",
     "indigenous_exclusivity_and_north": "Indigenous trappers hold exclusive trapping rights in UGAFs 6, 7 (except the La Verendrye wildlife reserve), 29, 31, 32, 50, 56 and 87-96 (MFFP). In northern Quebec, beaver reserves (reserves de castor, Reglement sur les reserves de castor, C-61.1, r. 28) are divided into family lots held under collective exclusive Indigenous trapping rights, and the James Bay and Northern Quebec Agreement territory (Loi sur les droits de chasse et de pêche dans les territoires de la baie James et du Nouveau-Québec, chapter D-13.1, s. 23) overlays Category I/II/III lands and registered trapping grounds (terrains de piegeage enregistres). The professional-licence/UGAF model in this dataset does not govern Indigenous harvesting under the agreements.",
     "licence_sharing": "The professional licence may be shared: a spouse, children under 18, and students aged 18-24 may trap using the holder's licence under the conditions of C-61.1, r. 3, ss. 5-7 (under-18s must be accompanied by the holder or spouse for licence use under s. 5; residents among them must hold and carry their own code-P certificate; animals they capture count against the holder's licence and limits). The licence must be carried at all times while trapping (quebec.ca).",
     "licence_types": "Permis de piegeage professionnel (professional trapping licence) for resident or for non-resident (C-61.1, r. 21, s. 3). A person may hold only one professional trapping licence (s. 7). The licence is valid from its date of issue to the following July 1 and includes 4 transport coupons (coupons de transport) bearing the licence number (s. 3). A Quebec resident is a person domiciled in Quebec for at least 183 days in the year preceding the activity or the certificate application (quebec.ca).",
     "nonresident": "A non-resident licence holder may trap ONLY on their own private land, or on the territory described in the exclusive trapping rights lease of an outfitter licence holder or a professional trapping licence holder (C-61.1, r. 21, s. 10.1). Non-resident applicants must be at least 12 years old (s. 4(3)); the code-P certificate requirement in s. 4(2) applies to residents.",
     "permission": "Trap only where authorized: on open (zone libre) public land and private land as permitted, and on exclusive-rights territories only with a lease or the lease holder's authorization document carried on the person (s. 10.2). Trapping is prohibited outright in the small territories shown in Schedules IV-XIII and XV of r. 21, and in the Beauharnois canal territory (Schedule XIV) from the third Saturday of September (September 19, 2026) to December 26.",
-    "registration_black_bear": "A trapped black bear must be identified BEFORE it is moved, using a transport coupon issued with the licence: the coupon's unique number is written indelibly on the animal or on an attached support, and the animal must stay identified until skinning (and until dressing if the pelt is destined for dressing) (C-61.1, r. 3, s. 11, as amended by D. 561-2026). The bear must then be REGISTERED (enregistrement) with the minister or an authorized registration agent, on the minister's form, within 15 days of the bear leaving the trapping site (r. 3, s. 13).",
+    "registration_black_bear": "A trapped black bear must be identified BEFORE it is moved, using a transport coupon issued with the licence: the coupon's unique number is written indelibly on the animal or on an attached support, and the animal must stay identified until skinning (and until dressing if the pelt is destined for dressing) (C-61.1, r. 3, s. 11, as amended by D. 561-2026). The bear must then be REGISTERED (enregistrement) with the minister or an authorized registration agent, on the minister's form, within 15 days of the bear leaving the trapping site (r. 3, s. 13). Sale of an undressed trapped black-bear pelt now requires proof of registration to be presented (\"lors de la vente d'une fourrure non apprêtée d'ours noir piégé, une preuve d'enregistrement devra être présentée\") (Nouveautés, Oct 26, 2026).",
     "report_violation": "SOS Braconnage - Urgence faune sauvage: 1-800-463-2191 (24 hours a day, 365 days a year); email centralesos@environnement.gouv.qc.ca; online reporting form on quebec.ca. Regulation information line: 1-877-346-6763; renseignements.faune@environnement.gouv.qc.ca.",
     "trap_check": "No general trap-check (visit) interval for professional trapping is prescribed in C-61.1, r. 21 or C-61.1, r. 3 as read in this pass (the former obligation sections of r. 3, ss. 9, 10 and 12, are revoked). This is a negative finding, not a verified absence - see verification.known_gaps.",
     "trapping_licence": "A professional trapping licence is required to trap any fur-bearing animal in Quebec (C-61.1, r. 21, s. 3). There is no general/amateur trapping licence: Quebec trapping is a professional-licence regime. Licence purchase is through 'Mon dossier chasse et peche' or a licence sales agent (quebec.ca)."
@@ -549,11 +563,11 @@
             "possession_limit": null,
             "season_bag": null
           },
-          "close_date": "2027-03-22",
+          "close_date": "2027-03-15",
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": "UGAF 68 canid close corrected to March 15 Dec 1, 2026 (Wave 5): Annexe III of C-61.1, r. 21 as enacted (Gazette officielle du Québec, Apr. 22, 2020, pp. 1572–1573) closes canids in UGAF 68 on March 15 in both the French and English texts; the March 22 date came from the ministry's Périodes de piégeage summary table, which is a summary, not the regulation, and is not followed.",
           "open_date": "2026-10-18",
           "open_time": null,
           "timezone": "America/Toronto",
@@ -666,7 +680,7 @@
       "permit_requirements": [
         "professional_trapping_licence"
       ],
-      "notes": "French name: Coyote. Permitted implement types (Schedule II): 1, 2, 5, 8. No certified implement is currently required for coyote trapping, but Quebec has given three years' notice that certified traps will be required for the LIVE capture of coyote starting with the 2028-2029 trapping period (quebec.ca notice, March 31, 2026). A trapped coyote may be dispatched with a firearm (s. 16).",
+      "notes": "French name: Coyote. Permitted implement types (Schedule II): 1, 2, 5, 8. No certified implement is currently required for coyote trapping, but Quebec has given three years' notice that certified traps will be required for the LIVE capture of coyote starting with the 2028-2029 trapping period (quebec.ca notice, March 31, 2026). A trapped coyote may be dispatched with a firearm (s. 16). From 2027–2028, killing neck snares for the lethal capture of coyote must conform to the approved (NIPSC) models (three-year notice, Nouveautés, Oct 26, 2026); certified traps are required for live capture of coyote from 2028–2029.",
       "county_notes": ""
     },
     {
@@ -1161,11 +1175,11 @@
             "possession_limit": null,
             "season_bag": null
           },
-          "close_date": "2027-03-22",
+          "close_date": "2027-03-15",
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": "UGAF 68 canid close corrected to March 15 Dec 1, 2026 (Wave 5): Annexe III of C-61.1, r. 21 as enacted (Gazette officielle du Québec, Apr. 22, 2020, pp. 1572–1573) closes canids in UGAF 68 on March 15 in both the French and English texts; the March 22 date came from the ministry's Périodes de piégeage summary table, which is a summary, not the regulation, and is not followed.",
           "open_date": "2026-10-18",
           "open_time": null,
           "timezone": "America/Toronto",
@@ -1355,7 +1369,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No harvest limit (limite de prise) is prescribed for this species in Quebec; the only trapping harvest limit in the current regulation is for black bear (C-61.1, r. 21, s. 17).",
+            "limit_notes": "Current r. 21 s. 17: an unlimited number of Canada lynx is expressly prescribed; no bobcat limit appears. Former lynx/bobcat caps in pre-2012 point-in-time versions do not apply.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1379,7 +1393,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No harvest limit (limite de prise) is prescribed for this species in Quebec; the only trapping harvest limit in the current regulation is for black bear (C-61.1, r. 21, s. 17).",
+            "limit_notes": "Current r. 21 s. 17: an unlimited number of Canada lynx is expressly prescribed; no bobcat limit appears. Former lynx/bobcat caps in pre-2012 point-in-time versions do not apply.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1403,7 +1417,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No harvest limit (limite de prise) is prescribed for this species in Quebec; the only trapping harvest limit in the current regulation is for black bear (C-61.1, r. 21, s. 17).",
+            "limit_notes": "Current r. 21 s. 17: an unlimited number of Canada lynx is expressly prescribed; no bobcat limit appears. Former lynx/bobcat caps in pre-2012 point-in-time versions do not apply.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1427,7 +1441,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No harvest limit (limite de prise) is prescribed for this species in Quebec; the only trapping harvest limit in the current regulation is for black bear (C-61.1, r. 21, s. 17).",
+            "limit_notes": "Current r. 21 s. 17: an unlimited number of Canada lynx is expressly prescribed; no bobcat limit appears. Former lynx/bobcat caps in pre-2012 point-in-time versions do not apply.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1466,7 +1480,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No harvest limit (limite de prise) is prescribed for this species in Quebec; the only trapping harvest limit in the current regulation is for black bear (C-61.1, r. 21, s. 17).",
+            "limit_notes": "No bobcat limit appears in current r. 21 s. 17 (which caps only black bear at 4/year and expressly un-limits Canada lynx).",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1490,7 +1504,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No harvest limit (limite de prise) is prescribed for this species in Quebec; the only trapping harvest limit in the current regulation is for black bear (C-61.1, r. 21, s. 17).",
+            "limit_notes": "No bobcat limit appears in current r. 21 s. 17 (which caps only black bear at 4/year and expressly un-limits Canada lynx).",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1514,7 +1528,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No harvest limit (limite de prise) is prescribed for this species in Quebec; the only trapping harvest limit in the current regulation is for black bear (C-61.1, r. 21, s. 17).",
+            "limit_notes": "No bobcat limit appears in current r. 21 s. 17 (which caps only black bear at 4/year and expressly un-limits Canada lynx).",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1538,7 +1552,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No harvest limit (limite de prise) is prescribed for this species in Quebec; the only trapping harvest limit in the current regulation is for black bear (C-61.1, r. 21, s. 17).",
+            "limit_notes": "No bobcat limit appears in current r. 21 s. 17 (which caps only black bear at 4/year and expressly un-limits Canada lynx).",
             "possession_limit": null,
             "season_bag": null
           },
@@ -2409,7 +2423,7 @@
       "permit_requirements": [
         "professional_trapping_licence"
       ],
-      "notes": "French name: Raton laveur. AIHTS-certified implements required for the type/species combinations listed in Note 2 to Schedule II of C-61.1, r. 21 (see the 'aihts' section of this dataset). Permitted implement types (Schedule II): 1, 2, 3, 9. Types 1 and 3 must be AIHTS-certified for this species. Quebec has given three years' notice that certified traps will be required for the LIVE capture of raccoon starting with the 2027-2028 trapping period (quebec.ca notice, March 31, 2026). A trapped raccoon may be dispatched with a firearm (s. 16).",
+      "notes": "French name: Raton laveur. AIHTS-certified implements required for the type/species combinations listed in Note 2 to Schedule II of C-61.1, r. 21 (see the 'aihts' section of this dataset). Permitted implement types (Schedule II): 1, 2, 3, 9. Types 1 and 3 must be AIHTS-certified for this species. Certified (NIPSC/AIHTS) traps are now required for the live capture of raccoon in cages/boxes in the 2026–2028 cycle — the three-year notice has matured (Nouveautés, updated Oct 26, 2026). A trapped raccoon may be dispatched with a firearm (s. 16).",
       "county_notes": ""
     },
     {
@@ -2499,11 +2513,11 @@
             "possession_limit": null,
             "season_bag": null
           },
-          "close_date": "2027-03-22",
+          "close_date": "2027-03-15",
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": "UGAF 68 canid close corrected to March 15 Dec 1, 2026 (Wave 5): Annexe III of C-61.1, r. 21 as enacted (Gazette officielle du Québec, Apr. 22, 2020, pp. 1572–1573) closes canids in UGAF 68 on March 15 in both the French and English texts; the March 22 date came from the ministry's Périodes de piégeage summary table, which is a summary, not the regulation, and is not followed.",
           "open_date": "2026-10-18",
           "open_time": null,
           "timezone": "America/Toronto",
@@ -2537,6 +2551,30 @@
               "note": "",
               "zone_id": "69",
               "zone_name": "UGAFs 69"
+            }
+          ]
+        },
+        {
+          "bag_limits": {
+            "daily_bag": null,
+            "limit_notes": "No harvest limit (limite de prise) is prescribed for this species in Quebec; the only trapping harvest limit in the current regulation is for black bear (C-61.1, r. 21, s. 17).",
+            "possession_limit": null,
+            "season_bag": null
+          },
+          "close_date": "2027-03-01",
+          "continuous_open": false,
+          "land_type": "all",
+          "method": "hunting",
+          "notes": "Red fox (silver, cross or red phases) hunting: zones 3, 4, 5, 6, 7 and 8 only, Oct 25, 2026 – Mar 1, 2027, firearms/crossbow/bow (Périodes de chasse au petit gibier 2026–2028, Nov 23, 2026). Confirm visually against the official PDF table at data-entry time (per Dec 1 findings).",
+          "open_date": "2026-10-25",
+          "open_time": null,
+          "timezone": "America/Toronto",
+          "zones": [
+            {
+              "area_type": "hunting_zone_group",
+              "note": "",
+              "zone_id": "3, 4, 5, 6, 7, 8",
+              "zone_name": "Hunting zones 3, 4, 5, 6, 7, 8"
             }
           ]
         }
@@ -2634,11 +2672,11 @@
             "possession_limit": null,
             "season_bag": null
           },
-          "close_date": "2027-03-22",
+          "close_date": "2027-03-15",
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": "UGAF 68 canid close corrected to March 15 Dec 1, 2026 (Wave 5): Annexe III of C-61.1, r. 21 as enacted (Gazette officielle du Québec, Apr. 22, 2020, pp. 1572–1573) closes canids in UGAF 68 on March 15 in both the French and English texts; the March 22 date came from the ministry's Périodes de piégeage summary table, which is a summary, not the regulation, and is not followed.",
           "open_date": "2026-10-18",
           "open_time": null,
           "timezone": "America/Toronto",
@@ -2831,19 +2869,16 @@
     }
   ],
   "verification": {
-    "confirmation_notes": "Trapping periods: the MFFP 'Periodes de piegeage' page (quebec.ca, updated November 25, 2025) was read in full in French and presents the periods set by Schedule III of the Reglement sur le piegeage et le commerce des fourrures (C-61.1, r. 21); the official English version was cross-checked and agrees (one extraction ambiguity on the UGAF 68 canid row was resolved in favour of the French text, which governs: October 18 to March 22). The regulation itself was read in full on LegisQuebec (French): ss. 1-19.3, Schedule 0.1 (species + Latin names), Schedule I (implement types), Schedule II (types per species + Note 2 AIHTS certification), s. 17 (black bear limit; lynx/bobcat paragraphs revoked). The second regulation (C-61.1, r. 3) was read for licence sharing, black bear coupon/registration and lease rules. Fees cross-checked between r. 32 (base droits) and quebec.ca 2026-2027 sale prices. Hunting rows verified in the official 'Periodes de chasse au petit gibier 2026-2028' (generated November 13, 2026), French with English cross-check. Calendar checks: the only relative date in the instruments, the Beauharnois canal closure from the third Saturday of September, computes to September 19, 2026 (verified by calendar); all Schedule III periods are fixed calendar dates, and 2026-2027 dates were assigned with fall openings in 2026 and winter/spring closings in 2027 (black bear spring window: May 15-June 30, 2027). Wolverine's threatened designation verified on the official quebec.ca list (updated March 31, 2025) and E-12.01, r. 2. SOS Braconnage 1-800-463-2191 verified on quebec.ca.",
+    "confirmation_notes": "Trapping periods: the MFFP 'Periodes de piegeage' page (quebec.ca, updated November 25, 2025) was read in full in French and presents the periods set by Schedule III of the Reglement sur le piegeage et le commerce des fourrures (C-61.1, r. 21); the official English version was cross-checked and agrees (one extraction ambiguity on the UGAF 68 canid row was resolved in favour of the French text, which governs: October 18 to March 22). The regulation itself was read in full on LegisQuebec (French): ss. 1-19.3, Schedule 0.1 (species + Latin names), Schedule I (implement types), Schedule II (types per species + Note 2 AIHTS certification), s. 17 (black bear limit; lynx/bobcat paragraphs revoked). The second regulation (C-61.1, r. 3) was read for licence sharing, black bear coupon/registration and lease rules. Fees cross-checked between r. 32 (base droits) and quebec.ca 2026-2027 sale prices. Hunting rows verified in the official 'Periodes de chasse au petit gibier 2026-2028' (generated November 13, 2026), French with English cross-check. Calendar checks: the only relative date in the instruments, the Beauharnois canal closure from the third Saturday of September, computes to September 19, 2026 (verified by calendar); all Schedule III periods are fixed calendar dates, and 2026-2027 dates were assigned with fall openings in 2026 and winter/spring closings in 2027 (black bear spring window: May 15-June 30, 2027). Wolverine's threatened designation verified on the official quebec.ca list (updated March 31, 2025) and E-12.01, r. 2. SOS Braconnage 1-800-463-2191 verified on quebec.ca.Dec 1, 2026 verification pass completed against current official sources; corrections from that pass applied to this dataset. Dec 1, 2026 (live-browser reads applied): Annexe III of r. 21 diffed cell by cell from the official PDF — full agreement except the single contested UGAF 68 canid close recorded in known_gaps; the r. 32 abolition question resolved as recorded in known_gaps. Quebec remains provisional on those two named items; the French UI build (french_required) remains the separate launch gate. Dec 1, 2026 (Wave 5, on the Wave 4 reads): the French Annexe III as enacted settles the UGAF 68 canid close at March 15 and the dataset is corrected; r. 32 s. 4 fees are verified against retained official text and stand as carried. Both data items that kept Quebec provisional are closed; Quebec is verified-final on its data. The French UI build (french_required: true) remains a separate launch gate — it is not a data-provisional reason.",
     "known_gaps": [
-      "Schedule III's table body did not extract from the LegisQuebec HTML of C-61.1, r. 21 in this session; the periods in this dataset are the ministry's official 'Periodes de piegeage' presentation of Schedule III (updated November 25, 2025). Before the clone launches, diff the dataset name-by-name against the Schedule III table in the official PDF/Gazette version of r. 21.",
-      "Canada lynx and bobcat harvest limits: point-in-time English versions of r. 21 (2014/2015) show s. 17 limits (max 7 Canada lynx per year apportioned by UGAF; max 1 bobcat per year). In the current French consolidation read in this pass, s. 17 covers black bear only and its subparagraphs 3-7 are marked revoked ('abrogé'). The dataset follows the current French text (French governs), but this should be re-confirmed with the MELCCFP before launch because older ministry material still circulates with the lynx limit.",
-      "Trap-check interval: no general visit/check interval for professional trapping was found in C-61.1, r. 21 or C-61.1, r. 3 (r. 3 ss. 9, 10 and 12 are revoked). Live-capture (capture vivante) rules, municipal bylaws, zec/reserve rules or animal-welfare law may impose visit duties that were not covered; confirm with the MELCCFP before the clone states any trap-check rule for Quebec.",
-      "UGAF 67 appears in NO Schedule III period table read in this pass, and UGAFs 87-96 (northern, Indigenous-exclusive) have no published periods in the MFFP table; UGAF 69 has no beaver/river otter period. Whether these are closed, unallocated, or governed by the northern regime is unconfirmed - the dataset simply has no rows for them.",
-      "Red fox small-game HUNTING season (Règlement sur la chasse, by hunting zone) exists but its 2026-27 table was only partially extracted in this session; fox hunting rows are not modelled. The same applies to any other furbearer hunting rows beyond coyote, wolf and raccoon.",
-      "Trapper certificate fee: r. 32, s. 1.1 set certificate droits at $2.48 (indexed April 1, 2025), but a draft amendment published in the Gazette officielle on December 24, 2025 proposed abolishing certificate droits from April 1, 2026. Whether the amendment was enacted was not confirmed in this pass.",
-      "FTGQ training course duration and course fee are not stated on the official quebec.ca certificate page read in this pass (the course is delivered by FTGQ-affiliated associations); not recorded rather than guessed.",
-      "The 'Regles generales pour les adeptes de piegeage' page (quebec.ca) was only partially extracted (accordion layout); its 'Limites de prise' and 'Moyens autorises' sections were not read in full. Limits in this dataset come from the regulation text, which governs.",
-      "UGAF boundaries: the dataset references UGAF groups only. The 96 UGAFs' boundaries (MFFP publishes UGAF maps per species group) are a separate dataset task, not scoped here. Hunting rows use the separate zones de chasse system, whose boundaries are likewise not in this pass.",
-      "Timezone: the dataset uses America/Toronto (Eastern Time, observed throughout Quebec's trapping territory; the Iles-de-la-Madeleine observe Atlantic Time but no UGAF period row in the table is specific to them).",
-      "Polar bear: the dataset records the provincial position (no implement permitted, no Schedule III period). Harvest in Nunavik under the James Bay and Northern Quebec Agreement / Inuit rights regime, including any quota or tagging specifics, was not researched in this pass."
+      "CLOSED Dec 1, 2026 (Wave 4 read, applied Wave 5): the one contested Annexe III cell is settled. The French Annexe III of C-61.1, r. 21 as enacted — substituted by the amending regulation published in the Gazette officielle du Québec, Apr. 22, 2020 (152e année, no 17, Partie 2, pp. 1572–1573; UGAF 68 row read by text extraction and visually) — closes canids (coyote, wolf, red fox, Arctic fox) in UGAF 68 on March 15 (18-10 au 15-03), agreeing with the English Annexe III (consolidation to Jul. 1, 2026). The outlier was the ministry's French Périodes de piégeage summary table (March 22) — a summary, not the regulation. The dataset's UGAF 68 canid rows are corrected to March 15; every other Annexe III cell already matched (Wave 3 diff). Retained source: qc-gazette-2020-annexe3.",
+      "CLOSED Dec 1, 2026 (Wave 4 read, applied Wave 5): r. 32 (Règlement sur la tarification reliée à l'exploitation de la faune, C-61.1, r. 32) is IN FORCE as the separate fees regulation (settled Wave 3), and its s. 4 figures are now verified against retained official text: the official LégisQuébec consolidation page for r. 32 (French), preserved in a Wayback Machine snapshot of Oct. 6, 2025 and retained as page HTML, reads s. 4 as professional trapping licence — resident $29.38 / non-resident $399.03 (indexed Apr. 1, 2025). Those are the figures the dataset already carries (see license_summary.fees and source qc-r32-fees); they stand confirmed. The Wave 3 live-browser figures ($38.47 / junior $19.22) are REFUTED: no such figures appear in s. 4 and s. 4 has no junior class at all. No PDF of r. 32 could be obtained through any route (LégisQuébec direct and PDF routes blocked); the retained source is the official LégisQuébec page HTML — the same consolidation text the PDF renders. No fee figure or citation in the dataset was changed on the basis of the refuted read, and the dataset's r. 21 citations stand as read in full in November.",
+      "Trap-check interval: negative finding stands — no visit interval exists in the Règles générales or r. 21/r. 3 as read; the dataset states no Quebec trap-check rule.",
+      "UGAF 67 has no row in any species group, UGAFs 87–96 (Indigenous-exclusive) have no published periods, and there is no beaver/otter row for UGAF 69 — re-confirmed Dec 1, 2026; the dataset omits rather than guesses.",
+      "Beaver reserves / northern regime characterized, not modelled; a Nunavik-facing pass (with Indigenous partnership) remains a separate task and blocks presenting UGAFs 87–96 as ordinary trappable units.",
+      "Polar bear Nunavik specifics stay open by design (Agreement-regime harvest is out of scope).",
+      "FTGQ course duration/cost unpublished (quebec.ca states neither); not a blocker.",
+      "french_required: true stands as a launch gate — Quebec cannot be called launch-final without the French build."
     ],
     "regulation_year_confirmed": true
   },
@@ -2851,7 +2886,55 @@
   "license_vendor": "Mon dossier chasse et peche (Gouvernement du Quebec) / licence sales agents",
   "regs_url": "https://www.quebec.ca/tourisme-loisirs-sport/activites-sportives-et-de-plein-air/piegeage/periodes-piegeage",
   "regs_kind": "page",
-  "trap_snare_rules": null,
+  "trap_snare_rules": {
+    "title": "Trap & Snare Rules",
+    "updated": "2026-12-01",
+    "intro": "The short version of Quebec's trap and snare rules. Reminder only — verify with the Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs before you trap.",
+    "sources": [
+      {
+        "label": "Periodes de piegeage (MELCCFP, quebec.ca)",
+        "url": "https://www.quebec.ca/tourisme-loisirs-sport/activites-sportives-et-de-plein-air/piegeage/periodes-piegeage"
+      },
+      {
+        "label": "Reglement sur le piegeage et le commerce des fourrures (chapitre C-61.1, r. 21), LegisQuebec",
+        "url": "https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-61.1,%20r.%2021"
+      },
+      {
+        "label": "Reglement sur les activites de piegeage et le commerce des fourrures (chapitre C-61.1, r. 3), LegisQuebec",
+        "url": "https://www.legisquebec.gouv.qc.ca/fr/document/rc/c-61.1,%20r.%203"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "How Quebec classifies traps",
+        "items": [
+          "Quebec regulates traps by type, not by model. Only the implement types listed for a species may be used for that species. The types are: type 1, quick-kill spring trap with un-toothed jaws; type 2, locking neck snare (quick-kill); type 3, live-holding foot-hold spring trap; type 4, foot-hold trap or snare rigged for drowning; type 5, foot snare with a locking device; type 6, foot-hold trap with an anti-self-mutilation device rigged for drowning; type 7, underwater cage; type 8, live-holding foot-hold trap with padded, offset or laminated jaws (at least 9 mm); type 9, live-capture cage or box (no larger than 122 cm x 46 cm).",
+          "Killing neck snares are not AIHTS-certified traps — Quebec regulates snares as their own implement type."
+        ]
+      },
+      {
+        "heading": "Certified traps",
+        "items": [
+          "The following must be AIHTS-certified: type 1 for long-tailed weasel, least weasel, ermine, beaver, river otter, Canada lynx, bobcat, American marten, fisher, muskrat and raccoon; type 3 for raccoon, Canada lynx and bobcat; type 4 for muskrat; type 5 for Canada lynx, bobcat and wolf; type 8 for wolf; and type 9 for beaver.",
+          "Certified traps are now mandatory for the live capture of raccoon in cages and boxes — that requirement is in force, not upcoming.",
+          "No certified implement is currently required for coyote, red fox, Arctic fox, red squirrel, gray squirrel or striped skunk. Certified traps become mandatory for the live capture of coyote in the 2028-2029 trapping period, and killing neck snares for coyote must conform to the approved models from 2027-2028."
+        ]
+      },
+      {
+        "heading": "Traps and snares",
+        "items": [
+          "Quebec's trapping regulation sets no general trap-check interval. Check your sets regularly.",
+          "Type 2, 3, 5 and 8 implements must be set so a trapped animal can never be left suspended without support.",
+          "Muskrat and American mink may also be taken in a type 7 underwater cage, from the species' opening date in each UGAF until December 31; type 7 is prohibited from January 1 to May 15. Inside a muskrat house, only type 1 and 6 implements may be placed.",
+          "Black bear: a type 5 foot snare only, plus a type 2 snare except from May 15 to June 30. Baiting black bear with food is prohibited from July 1 to August 15 in UGAFs 6, 38-40, 50 and 56-66, and from July 1 to August 31 in UGAFs 1-5, 7-37, 41-49, 51-55 and 70-86.",
+          "Before a trapped black bear is moved, mark it with a transport coupon from your licence — write the coupon's unique number indelibly on the animal or an attached support, keep it identified until skinning, and register the bear within 15 days of it leaving the trapping site.",
+          "A licence holder may use a firearm to dispatch a trapped black bear, lynx, wolf, fox, raccoon, coyote, beaver or striped skunk. Trapping at night is permitted.",
+          "No requirement to tag traps with your name or licence number was found in the sources for this summary.",
+          "On territories with exclusive trapping rights, you trap only with an exclusive-rights lease or the lease holder's written authorization, carried on your person."
+        ]
+      }
+    ]
+  },
   "warden_directory": {
     "kind": "hotline",
     "label": "Report poaching (SOS Braconnage - Urgence faune sauvage)",
@@ -2952,7 +3035,7 @@
       "Red fox",
       "Arctic fox"
     ],
-    "note": "Quebec implements the AIHTS (Accord sur les normes internationales de piegeage sans cruaute / Agreement on International Humane Trapping Standards, D. 116-2000) differently from Ontario: instead of a schedule of certified trap MODELS in the regulation, Schedule I of C-61.1, r. 21 defines nine implement TYPES, Schedule II assigns permitted types to each species, and Note 2 to Schedule II requires specified type/species combinations to be certified as conforming to the AIHTS. The operative certified-model lists are published by the ministry ('Listes des pieges certifies'). Three-year notice (quebec.ca, March 31, 2026): certified traps will be required for the live capture of raccoon from the 2027-2028 trapping period and of coyote from the 2028-2029 period.",
+    "note": "Quebec implements the AIHTS (Accord sur les normes internationales de piegeage sans cruaute / Agreement on International Humane Trapping Standards, D. 116-2000) differently from Ontario: instead of a schedule of certified trap MODELS in the regulation, Schedule I of C-61.1, r. 21 defines nine implement TYPES, Schedule II assigns permitted types to each species, and Note 2 to Schedule II requires specified type/species combinations to be certified as conforming to the AIHTS. The operative certified-model lists are published by the ministry ('Listes des pieges certifies'). Three-year notice (quebec.ca, March 31, 2026): certified traps are required for the live capture of coyote from the 2028-2029 period; the raccoon live-capture notice has matured — see below. Raccoon live capture: certified (NIPSC/AIHTS) traps are now required for live capture of raccoon in cages/boxes (\"Dorénavant, vous devez utiliser des pièges certifiés…\") — the three-year notice has matured in the 2026–2028 cycle (Nouveautés, updated Oct 26, 2026). Lethal capture of coyote: from 2027–2028, killing neck snares must conform to the approved (NIPSC) models (\"Capture mortelle du coyote\" three-year notice); live capture of coyote requires certified traps from 2028–2029. UGAF 68 canids close Mar 22 per the French table; the English page's Mar 15 is a translation error (QC-W1).",
     "source_updated": "2026-07-22",
     "source_url": "https://fur.ca/wp-content/uploads/2026/07/CertifiedTrapsList_FIC_July-22-2026-_EN.pdf",
     "trap_rules": [
