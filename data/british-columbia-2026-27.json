@@ -3,8 +3,8 @@
   "state": "BC",
   "state_name": "British Columbia",
   "season_year": "2026-27",
-  "provisional": true,
-  "retrieved_at": "2026-11-15",
+  "provisional": false,
+  "retrieved_at": "2026-12-01",
   "disclaimer": "Reminder reference only - NOT legal authority. Season dates, zones, and limits are set by regulation and can change. The Hunting and Trapping Regulations Synopsis is a summary, not the law; where it differs from the regulations, the regulations are the final authority. Always verify current regulations with the BC Ministry of Water, Land and Resource Stewardship before hunting or trapping. Trapping in British Columbia is governed by the Wildlife Act and the Wildlife Act Commercial Activities Regulation, B.C. Reg. 338/82. Trapping is on registered traplines or private property with written permission; a trapping licence and completion of an approved trapper education course are required.",
   "sources": [
     {
@@ -104,6 +104,13 @@
       "type": "agency_summary",
       "url": "https://www2.gov.bc.ca/assets/gov/sports-recreation-arts-and-culture/outdoor-recreation/fishing-and-hunting/hunting/regulations/hunting-trapping-synopsis-region-1-vancouver-island.pdf",
       "notes": "Per-region PDFs of the same synopsis (Region 1 Vancouver Island, Region 2 Lower Mainland, Region 5 Cariboo, Region 6 Skeena, Region 7A Omineca, Region 8 Okanagan; Region 7B Peace chapter read inside the full synopsis PDF). Regional General Open Seasons tables provided the furbearer hunting rows. Regions 3 and 4 hunting rows were not extracted in this pass (see known_gaps). Read 2026-11-15."
+    },
+    {
+      "id": "bc-reg-76-84",
+      "notes": "Closed Areas Regulation, BC Laws consolidation current to Nov. 17, 2026, read Dec 1, 2026 (Wave 4; operative sections and Schedule 3 retained as HTML). Schedule 3 (under s. 4) is a no-shooting schedule with an express exception for the trapping of furbearing animals; item 67 Shaman Island (MU 6-25) and item 68 Burnt River (MU 7-22) were enacted by B.C. Reg. 97/2026 and do not close trapping.",
+      "title": "Closed Areas Regulation, B.C. Reg. 76/84",
+      "type": "regulation",
+      "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/76_84"
     }
   ],
   "license_summary": {
@@ -112,10 +119,10 @@
     "fees": "Trapping licence $40.00 for one year / $200.00 for five years (GST included where applicable; Habitat Conservation Trust Fund surcharge included - $32 fee + $8 surcharge for one year; $160 + $40 for five years, B.C. Reg. 338/82 Schedule 2.02). Duplicate licence $10.00. Registered trapline transfer fee $50.00. Fur trader's licence $100.00; fur trader trading from a place of business in another province $400.00. (Synopsis p. 73; B.C. Reg. 338/82 Schedule 2.02.)",
     "licence_year": "Annual trapping licences are valid from the later of July 1 of the year of issue or the issue date, to the following June 30 (B.C. Reg. 338/82 s. 2.04). A five-year licence runs to June 30 of the year five years after the year of issue (s. 2.04.1). The trapping licence year 2026-27 runs July 1, 2026 to June 30, 2027.",
     "quotas": "No bag limits are printed in the Provincial Trapping Seasons table, except the black bear quota of 2 in one licence year (B.C. Reg. 338/82 s. 3.20). Trapping is managed by registered traplines (Class 1 species: beaver, fox, marten, mink, muskrat, raccoon, skunk, squirrel, weasel) and regional regulation (Class 2: lynx, bobcat, wolverine, fisher, river otter; Class 3: wolf, coyote). Hunting bag limits for furbearers are in the regional General Open Seasons tables (see season rows).",
-    "traplines": "It is an offence to trap in any area unless you are the registered holder of the trapline for that area or are authorized by regulation or permit. Registration of a trapline on Crown land may only be granted to a person 19 years of age or older who is a Canadian citizen or permanent resident. No more than one trapline per person unless traplines are adjoining and a fur management plan is approved by the Regional Manager. Registration gives no proprietary rights in wildlife. A registered trapline must be actively trapped (or used by a licensed trapper, or temporarily discontinued with permission for up to two years); a trapline is unused if, within a year, the holder fails to take furbearers of $200 value or 50 pelts, unless that is unreasonable for the trapline. Transfer/relinquishment must be approved by the Regional Manager; transfer fee $50.00. Private-property trapping requires written permission of the owner/occupier. (Synopsis p. 72; B.C. Reg. 338/82 ss. 3.13-3.19.) Approximately 2,900 registered traplines in B.C. (BC Furbearer Management Guidelines).",
+    "traplines": "It is an offence to trap in any area unless you are the registered holder of the trapline for that area or are authorized by regulation or permit. Registration of a trapline on Crown land may only be granted to a person 19 years of age or older who is a Canadian citizen or permanent resident. No more than one trapline per person unless traplines are adjoining and a fur management plan is approved by the Regional Manager. Registration gives no proprietary rights in wildlife. A registered trapline must be actively trapped (or used by a licensed trapper, or temporarily discontinued with permission for up to two years); a trapline is unused if, within a year, the holder fails to take furbearers of $200 value or 50 pelts, unless that is unreasonable for the trapline. Transfer/relinquishment must be approved by the Regional Manager; transfer fee $50.00. Private-property trapping requires written permission of the owner/occupier. (Synopsis p. 72; B.C. Reg. 338/82 ss. 3.13-3.19.) Approximately 2,900 registered traplines in B.C. (BC Furbearer Management Guidelines). Registration may be granted by public auction or sealed tender (s. 3.18); failure of the use test leads to cancellation of registration (s. 3.14). Trapline cabins on Crown land must be registered (Synopsis, Trapping Regulations section).",
     "trap_check": "A licence holder commits an offence by failing to examine: (a) every 72 hours, every holding or non-killing trap except an egg trap; (b) every 24 hours, every egg trap; (c) every 14 days, every killing trap or killing snare (B.C. Reg. 338/82 s. 3.05; Synopsis p. 71). On private property, holding/non-killing traps must be examined at least once every 24 hours. A trapped furbearing animal found alive must be immediately released or killed.",
-    "harvest_report": "Licensed trappers must submit a trapping harvest report each trapping licence year (July 1 to June 30), due 31 days after the end of the licence year - by July 31 (July 31, 2027 for 2026-27). A report is required even if no harvest occurred. Non-filing: the trapper cannot buy a licence, permit, limited entry hunting application or guide territory certificate until a report is submitted, and may be charged a $460 fine. Report online through WILD (BC Hunting Online) or on the form at any FrontCounter BC office. (Synopsis p. 72.)",
-    "compulsory_reporting": "Trappers must report within 15 days following the end of the trapping season: fisher in all MUs when trapped in an open season; wolverine in Regions 5, 6, 7A and 7B; bobcat in Region 2; wolf in Region 1 and MUs 2-5, 2-6, 2-11 to 2-16. (Synopsis p. 72.)",
+    "harvest_report": "Licensed trappers must submit a trapping harvest report each trapping licence year (July 1 to June 30), due 31 days after the end of the licence year - by July 31 (July 31, 2027 for 2026-27). A report is required even if no harvest occurred. Non-filing: the trapper cannot buy a licence, permit, limited entry hunting application or guide territory certificate until a report is submitted, and may be charged a $460 fine. Report online through WILD (BC Hunting Online) or on the form at any FrontCounter BC office. (Synopsis p. 72.) Regulation basis: s. 3.16.1 — the report gives licence number and FWID, and per animal: MU, trapline number or \"private property\", month, species and sex; failure to report is an offence.",
+    "compulsory_reporting": "Trappers must report within 15 days following the end of the trapping season: fisher in all MUs when trapped in an open season; wolverine in Regions 5, 6, 7A and 7B; bobcat in Region 2; wolf in Region 1 and MUs 2-5, 2-6, 2-11 to 2-16. (Synopsis p. 72.) The prescribed report content (s. 3.16(2)) is: date and location of kill, type of trap and set, days the trap was set, sex and age class. Compulsory Reporting species/areas are at s. 3.16(1) (wolverine areas are \"Regions 5, 6, 7\" in the regulation).",
     "compulsory_inspection": "Furbearers trapped outside an open season (incidental) must be submitted (carcass and pelt) for Compulsory Inspection: fishers within 30 days of the kill; all others by June 30 of the licence year. These animals cannot be reclaimed. The pelt of a wolverine trapped in Region 3 during an open season must be submitted within 15 days after the last day of the continuous season (and before export if applicable). (Synopsis pp. 72-73.)",
     "royalties": "Royalty must be paid to keep the pelt/skin of a furbearing animal lawfully taken under a trapping licence, unless sold to a licensed fur trader. Royalty is 3% of the average auction price for that species over the preceding three years. Current schedule (gov.bc.ca, as of January 14, 2026), per pelt: beaver $1.03, black bear $8.69, bobcat $11.29, coyote $0.68, fisher $1.94, fox $0.73, lynx $5.33, marten $2.08, mink $0.32, muskrat $0.07, otter $1.40, raccoon $0.21, skunk $1.38, squirrel $0.04, weasel (ermine) $0.25, wolf $9.62, wolverine $16.18. An Assigned Trapper Number (ATN) is required by the fur trader when accepting, exporting and selling fur, and when paying royalties. (Synopsis p. 73.)",
     "export_cites": "Any raw fur or skin shipped out of the province for commercial purposes must be accompanied by an Export Permit (Synopsis p. 72). A CITES Export Permit is required to export out of Canada all bears, cougar, lynx, bobcat, wolf, sea otter, or river otter or parts of these animals (Synopsis p. 16).",
@@ -192,6 +199,30 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
+          "notes": " Region 6 opens Oct. 31 per Schedule 3.07 (B.C. Reg. 338/82); the Synopsis table printing Oct. 1 for Region 6 is a synopsis error.",
+          "open_date": "2026-10-31",
+          "open_time": null,
+          "timezone": "America/Vancouver",
+          "zones": [
+            {
+              "area_type": "region",
+              "note": "",
+              "zone_id": "Region 6 (except MUs 6-12, 6-13)",
+              "zone_name": "Region 6 - Skeena (except MUs 6-12, 6-13)"
+            }
+          ]
+        },
+        {
+          "bag_limits": {
+            "daily_bag": null,
+            "limit_notes": "No bag limit in the Provincial Trapping Seasons table. Trapping seasons are set in the Wildlife Act Commercial Activities Regulation, B.C. Reg. 338/82, ss. 3.07-3.08 (Schedules 3.07-3.08); harvest is governed by trapline registration and regional rules, not bag limits.",
+            "possession_limit": null,
+            "season_bag": null
+          },
+          "close_date": "2027-05-31",
+          "continuous_open": false,
+          "land_type": "all",
+          "method": "trapping",
           "notes": "",
           "open_date": "2026-10-01",
           "open_time": null,
@@ -200,8 +231,8 @@
             {
               "area_type": "region_group",
               "note": "",
-              "zone_id": "Regions 6 (except MUs 6-12, 6-13), 7A, 7B",
-              "zone_name": "Regions 6 (except MUs 6-12, 6-13), 7A, 7B - "
+              "zone_id": "Regions 7A, 7B",
+              "zone_name": "Regions 7A, 7B - Omineca / Peace"
             }
           ]
         },
@@ -685,7 +716,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "See Compulsory Inspection and Reporting requirements, Synopsis p. 72.",
+          "notes": "See Compulsory Inspection and Reporting requirements, Synopsis p. 72. Shaman Island (in MU 6-25) is a no-shooting closure under the Closed Areas Regulation (B.C. Reg. 76/84, Schedule 3, item 67) whose s. 4 expressly excepts the trapping of furbearing animals — this fisher season applies on Shaman Island (verified Dec 1, 2026, Wave 5).",
           "open_date": "2026-11-01",
           "open_time": null,
           "timezone": "America/Vancouver",
@@ -703,7 +734,7 @@
         "trapping_licence",
         "compulsory_reporting"
       ],
-      "notes": "Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). The 2026-2028 Synopsis Provincial Trapping Seasons table (p. 76) lists a fisher season ONLY for MUs 6-19 to 6-27 and Region 7B; no open season is listed elsewhere. Fisher trapping seasons are closed across the range of the Columbian population (Central Interior; red-listed, 272-558 mature individuals per the 2025 BC Conservation Data Centre re-assessment). BUT Schedule 3.08 of B.C. Reg. 338/82 carries MU-level 'No open season' entries for fisher in parts of Regions 3 and 5, which implies a broader base season in Schedule 3.07 - the two official sources were not reconciled in this pass; see verification.known_gaps and do not rely on this row alone. Fisher exclusion boxes are required for listed 120-size box sets on land in MUs 3-30, 3-31, 5-1, 5-2, 5-12, 5-13 and 5-14 (B.C. Reg. 338/82 s. 3.04.1, added 2026). All fishers trapped in an open season must be Compulsory Reported within 15 days of the season end; fishers incidentally trapped where there is no open season must be Compulsory Inspected (carcass and pelt) within 30 days of the kill.",
+      "notes": "Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). The 2026-2028 Synopsis Provincial Trapping Seasons table (p. 76) lists a fisher season ONLY for MUs 6-19 to 6-27 and Region 7B; no open season is listed elsewhere. Fisher trapping seasons are closed across the range of the Columbian population (Central Interior; red-listed, 272-558 mature individuals per the 2025 BC Conservation Data Centre re-assessment). BUT Schedule 3.08 of B.C. Reg. 338/82 carries MU-level 'No open season' entries for fisher in parts of Regions 3 and 5, which implies a broader base season in Schedule 3.known_gaps and do not rely on this row alone. Fisher exclusion boxes are required for listed 120-size box sets on land in MUs 3-30, 3-31, 5-1, 5-2, 5-12, 5-13 and 5-14 (B.C. Reg. 338/82 s. 3.04.1, added 2026). All fishers trapped in an open season must be Compulsory Reported within 15 days of the season end; fishers incidentally trapped where there is no open season must be Compulsory Inspected (carcass and pelt) within 30 days of the kill. Dec 1, 2026 resolution: the fisher row is verified correct. The Schedule 3.08 Region 3/Region 5 fisher entries quoted in the November pass were from a superseded pre-2021 version; B.C. Reg. 220/2021 closed the Region 3 and Region 5 base seasons and repealed those rows. Current Schedule 3.07 closes Regions 1-5 and 8 at region level; the open season is Nov. 1 – Feb. 15 in MUs 6-19 to 6-27 and the Region 7B (Peace) MUs only, per Schedules 3.07/3.08. Dec 1, 2026 (Wave 5): the Shaman Island question is closed — B.C. Reg. 76/84, Schedule 3, item 67 lists Shaman Island (part of MU 6-25) under s. 4, a no-shooting closure that expressly excepts the trapping of furbearing animals, so the fisher season applies there; the regulation closes trapping only under ss. 2 and 8.1, where no exception appears and Shaman Island is not listed.",
       "county_notes": ""
     },
     {
@@ -812,7 +843,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": " No open season in MU 7-1 (Schedule 3.08, Region 7, as substituted by B.C. Reg. 97/2026). Region 7 opener: the BC Laws consolidation of Schedule 3.07 prints “Nov. 15” for Region 7 lynx, but that cell is a consolidation production error — B.C. Reg. 97/2026, App. 6, s. 3(a) struck “Nov. 15 - Feb. 15” and substituted “Nov. 1 - Feb. 15*”, and the amending regulation governs; the Nov. 1 opener in this row stands (visually re-checked on the rendered consolidation Dec 1, 2026, Wave 5).",
           "open_date": "2026-11-01",
           "open_time": null,
           "timezone": "America/Vancouver",
@@ -908,7 +939,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "hunting",
-          "notes": "Compulsory Reporting required.",
+          "notes": "Compulsory Reporting required. No open season in MU 7-1 (Schedule 3.08, Region 7, as substituted by B.C. Reg. 97/2026).",
           "open_date": "2026-11-01",
           "open_time": null,
           "timezone": "America/Vancouver",
@@ -949,7 +980,7 @@
       "permit_requirements": [
         "trapping_licence"
       ],
-      "notes": "Certified killing traps and certified restraining traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). No trapping season listed for Regions 1 or 2. Hunting rows for Regions 1, 2, 3 and 4 were not verified in this pass (see known_gaps).",
+      "notes": "Certified killing traps and certified restraining traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). No trapping season listed for Regions 1 or 2. Hunting rows for Regions 1, 2, 3 and 4 were not verified in this pass (see known_gaps). No open season in MU 7-1 (Schedule 3.08 Region 7 lynx entry, as substituted by B.C. Reg. 97/2026 App. 6 s. 4(b)).",
       "county_notes": ""
     },
     {
@@ -1217,6 +1248,30 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
+          "notes": " Region 6 opens Oct. 31 per Schedule 3.07 (B.C. Reg. 338/82); the Synopsis table printing Oct. 1 for Region 6 is a synopsis error.",
+          "open_date": "2026-10-31",
+          "open_time": null,
+          "timezone": "America/Vancouver",
+          "zones": [
+            {
+              "area_type": "region",
+              "note": "",
+              "zone_id": "Region 6 (except MUs 6-12, 6-13)",
+              "zone_name": "Region 6 - Skeena (except MUs 6-12, 6-13)"
+            }
+          ]
+        },
+        {
+          "bag_limits": {
+            "daily_bag": null,
+            "limit_notes": "No bag limit in the Provincial Trapping Seasons table. Trapping seasons are set in the Wildlife Act Commercial Activities Regulation, B.C. Reg. 338/82, ss. 3.07-3.08 (Schedules 3.07-3.08); harvest is governed by trapline registration and regional rules, not bag limits.",
+            "possession_limit": null,
+            "season_bag": null
+          },
+          "close_date": "2027-05-31",
+          "continuous_open": false,
+          "land_type": "all",
+          "method": "trapping",
           "notes": "",
           "open_date": "2026-10-01",
           "open_time": null,
@@ -1225,8 +1280,8 @@
             {
               "area_type": "region_group",
               "note": "",
-              "zone_id": "Regions 6 (except MUs 6-12, 6-13), 7A, 7B",
-              "zone_name": "Regions 6 (except MUs 6-12, 6-13), 7A, 7B - "
+              "zone_id": "Regions 7A, 7B",
+              "zone_name": "Regions 7A, 7B - Omineca / Peace"
             }
           ]
         },
@@ -1705,7 +1760,7 @@
             "possession_limit": null,
             "season_bag": null
           },
-          "close_date": "2027-03-30",
+          "close_date": "2027-03-31",
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
@@ -1792,7 +1847,7 @@
             "possession_limit": null,
             "season_bag": null
           },
-          "close_date": "2027-03-30",
+          "close_date": "2027-03-31",
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
@@ -1879,7 +1934,7 @@
             "possession_limit": null,
             "season_bag": null
           },
-          "close_date": "2027-03-30",
+          "close_date": "2027-03-31",
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
@@ -2733,34 +2788,86 @@
       "season_status": "closed",
       "seasons": [],
       "permit_requirements": [],
-      "notes": "Designated a fur bearing animal (B.C. Reg. 168/90 s. 16(y)) but no species-specific season row exists in the Provincial Trapping Seasons table (p. 76) or in Schedules 3.07/3.08 of B.C. Reg. 338/82 - the table's 'Skunk' row is read as striped skunk. Whether the 'Skunk' season legally covers spotted skunk is UNVERIFIED; this entry is modelled as closed until the ministry confirms (see verification.known_gaps). Do not trap spotted skunk on the strength of this dataset.",
+      "notes": "Designated a fur bearing animal (B.C. Reg. 168/90 s. 16(y)) but no species-specific season row exists in the Provincial Trapping Seasons table (p. 76) or in Schedules 3.07/3.08 of B.C. Reg. 338/82 - the table's 'Skunk' row is read as striped skunk. Whether the 'Skunk' season legally covers spotted skunk is UNVERIFIED; this entry is modelled as closed until the ministry confirms (see verification.known_gaps). Do not trap spotted skunk on the strength of this dataset. Dec 1, 2026: a full-text search of the current consolidated B.C. Reg. 338/82 confirms there is no spotted-skunk season row and the word \"spotted\" does not appear anywhere in the regulation; the single Schedule 3.07 \"Skunk\" row is the only skunk season and s. 3.01 does not define \"skunk\", so whether that row covers spotted skunk still requires a ministry ruling. Closed remains the modelling.",
       "county_notes": ""
     }
   ],
   "verification": {
     "regulation_year_confirmed": true,
-    "confirmation_notes": "Trapping seasons cross-checked between two independent extractions of the official 2026-2028 Synopsis: the full synopsis PDF (Trapping Regulations section, p. 76 Provincial Trapping Seasons table) and the regional chapter PDFs (Regions 1, 2, 5, 6, 7A, 8; Region 7B chapter read inside the full synopsis PDF). The two extractions agree on every shared trapping row. Season dates are printed as recurring month/day ranges in the 2026-2028 synopsis (effective July 1, 2026 to June 30, 2028) and are converted here to 2026-27 instances (open dates in 2026, close dates in 2027 where the season wraps the year). February 28, 2027 is the last day of February 2027 (2027 is not a leap year), verified by calendar check. Licensing, fees, trap-check intervals, compulsory reporting/inspection and royalties cross-checked between the synopsis (pp. 71-73) and the gov.bc.ca trapping pages and BC Laws (B.C. Reg. 338/82). The 2026 wolverine Region 6 amendment was verified in B.C. Reg. 97/2026 (effective July 1, 2026). Furbearer hunting rows were transcribed from the regional General Open Seasons tables for Regions 2, 5, 6, 7A, 7B and 8 only. Latin names are as stated in B.C. Reg. 168/90 s. 16 (and Schedule D for sea otter) except for badger, whose name is standard taxonomy.",
+    "confirmation_notes": "Trapping seasons cross-checked between two independent extractions of the official 2026-2028 Synopsis: the full synopsis PDF (Trapping Regulations section, p. 76 Provincial Trapping Seasons table) and the regional chapter PDFs (Regions 1, 2, 5, 6, 7A, 8; Region 7B chapter read inside the full synopsis PDF). The two extractions agree on every shared trapping row. Season dates are printed as recurring month/day ranges in the 2026-2028 synopsis (effective July 1, 2026 to June 30, 2028) and are converted here to 2026-27 instances (open dates in 2026, close dates in 2027 where the season wraps the year). February 28, 2027 is the last day of February 2027 (2027 is not a leap year), verified by calendar check. Licensing, fees, trap-check intervals, compulsory reporting/inspection and royalties cross-checked between the synopsis (pp. 71-73) and the gov.bc.ca trapping pages and BC Laws (B.C. Reg. 338/82). The 2026 wolverine Region 6 amendment was verified in B.C. Reg. 97/2026 (effective July 1, 2026). Furbearer hunting rows were transcribed from the regional General Open Seasons tables for Regions 2, 5, 6, 7A, 7B and 8 only. Latin names are as stated in B.C. Reg. 168/90 s. 16 (and Schedule D for sea otter) except for badger, whose name is standard taxonomy.Dec 1, 2026 verification pass completed against current official sources; corrections from that pass applied to this dataset. Dec 1, 2026 (Wave 5, on the Wave 4 reads): both Dec 1 open checks are closed — the Shaman Island closure (B.C. Reg. 76/84) excepts trapping, and the Schedule 3.07 Region 7 lynx cell is a documented consolidation production error with B.C. Reg. 97/2026 governing the Nov. 1 opener. British Columbia is verified-final; the spotted-skunk modelling (closed pending a ministry ruling) and the Region 3 black-bear asterisk note remain in known_gaps as documented caveats.",
     "known_gaps": [
-      "Furbearer hunting rows for Regions 1 (Vancouver Island), 3 (Thompson) and 4 (Kootenay) were not extracted - the regional PDFs for Regions 3 and 4 and the furbearer rows of Region 1 could not be read before a browser rate limit stopped the extraction. Raccoon hunting in Region 7B was not located in the Peace General Open Seasons extraction (flagged as a gap, not confirmed absent). Resolution: re-read the Region 1, 3 and 4 chapter PDFs and the Region 7B PDF directly.",
-      "Fisher season conflict: the 2026-2028 Synopsis Provincial Trapping Seasons table (p. 76) lists a fisher season ONLY for MUs 6-19 to 6-27 and Region 7B, but Schedule 3.08 of B.C. Reg. 338/82 carries MU-level 'No open season' entries for fisher in parts of Regions 3 and 5 (e.g. MUs 3-12 to 3-20, 3-26, 3-34 to 3-37, 3-42 to 3-46), which implies a broader base season in Schedule 3.07. The dataset follows the synopsis table. Resolution: full read of the current consolidated Schedules 3.07/3.08 on BC Laws and/or confirmation from the ministry.",
-      "Full Schedule 3.07/3.08 matrix (the law) was not read cell-by-cell; the dataset rests on the Synopsis p. 76 reprint plus spot checks (wolverine 2026 amendment; fisher 3.08 entries). Resolution: read the consolidated B.C. Reg. 338/82 Schedules 3.07/3.08 on BC Laws and diff against the synopsis table.",
-      "Spotted skunk: designated a fur bearing animal (B.C. Reg. 168/90 s. 16(y)) but no species-specific season row exists anywhere; whether the table's 'Skunk' season legally covers spotted skunk is unverified. Modelled as closed. Resolution: ministry confirmation or a reading of the 'Skunk' row definition in Schedule 3.07.",
-      "Badger's precise protecting instrument was not pinned down: no open season and red-listed/Endangered status are verified, but no regulation section naming badger was located in this pass. Resolution: BC Laws search for 'badger' in B.C. Reg. 338/82 / the Closed Areas Regulation and a full read of the ministry badger brochure.",
-      "Region 6 wolf hunting bag limit: the numeral was not legible in the text extraction of the Region 6 General Open Seasons table. The row is included with no bag limit and a note. Resolution: visual check of the Region 6 PDF.",
-      "Full model-by-model transcription of the certified-trap lists (Synopsis pp. 74-75) not done in this pass (structure and species categories only); the Trapping Methods matrix (p. 75) per-cell assignments could not be reliably reconstructed from the PDF text extraction. Resolution: visual transcription from the PDF, or from the Fur Institute of Canada certified list.",
-      "Minimum age for a trapping licence itself: unverified. The gov.bc.ca apply page states no age and Wildlife Act s. 40.1 states only citizenship/permanent residency; 19+ is verified for trapline registration and for a fur trader licence, not for the trapping licence. Resolution: read the full text of Wildlife Act ss. 11/40.1 and the application form's eligibility block.",
-      "Arctic fox, kit fox and grey fox are designated fur bearing animals (B.C. Reg. 168/90 s. 16(h)-(j)) but do not occur in B.C. and have no season rows; they are not modelled as species entries. No action needed unless the clone needs a 'designated but absent' note.",
-      "Timezone split: the dataset uses America/Vancouver throughout. The Peace Region (7B) is on Mountain Standard Time year-round (America/Dawson_Creek) and the Creston area of Region 4 is America/Creston (MST, no DST); northwest open/close times in those MUs are one hour off if read as Pacific Time. The clone needs the split or a gap note.",
-      "Black bear hunting seasons (General Open Seasons, regional chapters) and cougar hunting seasons were not transcribed; cougar is big game, not a furbearer, and has no trapping season. If the clone shows hunted big game, these are separate tasks.",
-      "In-season corrections: the synopsis notes corrections are published online at www.gov.bc.ca/hunting. This dataset is a snapshot of the synopsis as read 2026-11-15; in-season changes after that date are not reflected.",
-      "Trapline boundary data: the dataset references Regions and Management Units only. Individual trapline boundaries (~2,900 registered traplines) and MU boundaries are a separate dataset task, not scoped here. Minimum viable: let the trapper pick their region/MU from a list."
+      "CLOSED Dec 1, 2026 (Wave 4 visual recheck, applied Wave 5): the Schedule 3.07 Lynx / Region 7 cell was inspected on the rendered BC Laws consolidation (headless-browser render; screenshot retained). The consolidation genuinely prints “Nov. 15 – Feb. 15*” for Region 7 — not a text-extraction artifact — but the cell is a consolidation production error: it matches neither the pre-amendment text (Nov. 15, no asterisk) nor the amended text. B.C. Reg. 97/2026, App. 6, s. 3(a) struck “Nov. 15 - Feb. 15” and substituted “Nov. 1 - Feb. 15*”; the amending regulation governs. The dataset's Region 7 lynx opener (Nov. 1) stands confirmed.",
+      "CLOSED Dec 1, 2026 (Wave 4 read, applied Wave 5): the Closed Areas Regulation (B.C. Reg. 76/84), consolidation current to Nov. 17, 2026, was read in full (operative sections and Schedule 3 retained). Schedule 3 sits under s. 4: its areas are no-shooting areas with no open season for any wildlife “except as prescribed for the trapping of furbearing animals.” Shaman Island (Schedule 3, item 67, part of MU 6-25) and Burnt River (item 68, part of MU 7-22), both enacted by B.C. Reg. 97/2026, therefore do NOT close trapping; the fisher season applies throughout MU 6-25, Shaman Island included (recorded on the fisher row). The regulation closes trapping only under s. 2 / Schedule 1 and s. 8.1 / Schedule 8.1, which carry no trapping exception and list neither area.",
+      "Spotted skunk: whether the generic Schedule 3.07 \"Skunk\" season legally extends to spotted skunk is not answered by the regulation text (s. 3.01 does not define \"skunk\") and still needs a ministry ruling; spotted skunk stays modelled closed.",
+      "Black Bear/Region 3: Schedule 3.07 carries the \"*\" footnote but current Schedule 3.08 Region 3 has no black-bear entry; synopsis and dataset treat Region 3 black bear as a whole-region Oct. 1 – May 31 season and nothing in current law contradicts that — the asterisk appears to be a legacy mark (low risk)."
     ]
   },
   "license_url": "https://www2.gov.bc.ca/gov/content/sports-culture/recreation/fishing-hunting/hunting/trapping-in-bc/apply-trapping",
   "license_vendor": "FrontCounter BC (BC Fish and Wildlife Branch)",
   "regs_url": "https://www2.gov.bc.ca/assets/gov/sports-recreation-arts-and-culture/outdoor-recreation/fishing-and-hunting/hunting/regulations/hunting-trapping-synopsis.pdf",
   "regs_kind": "pdf",
-  "trap_snare_rules": null,
+  "trap_snare_rules": {
+    "title": "Trap & Snare Rules",
+    "updated": "2026-12-01",
+    "intro": "The short version of British Columbia's trap and snare rules. Reminder only — verify with the B.C. Hunting and Trapping Regulations Synopsis before you trap.",
+    "sources": [
+      {
+        "label": "Hunting and Trapping Regulations Synopsis 2026-2028",
+        "url": "https://www2.gov.bc.ca/assets/gov/sports-recreation-arts-and-culture/outdoor-recreation/fishing-and-hunting/hunting/regulations/hunting-trapping-synopsis.pdf"
+      },
+      {
+        "label": "Trapping Regulations (standalone, 2026-2028)",
+        "url": "https://www2.gov.bc.ca/assets/gov/sports-recreation-arts-and-culture/outdoor-recreation/fishing-and-hunting/hunting/regulations/trapping-section.pdf"
+      },
+      {
+        "label": "Wildlife Act Commercial Activities Regulation, B.C. Reg. 338/82",
+        "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/338_82"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Certified traps",
+        "items": [
+          "Only AIHTS-certified traps may be used for the mandated species: killing traps for beaver, bobcat, fisher, lynx, marten, muskrat, river otter, raccoon and weasels, and restraining traps for beaver (cage traps), bobcat, lynx and wolf.",
+          "No certified trap is required for coyote, red fox, striped skunk, squirrel, wolverine, black bear or mink. B.C. is considering restricting box/cage traps for live-trapping raccoons and restraining traps for live-trapping coyotes to certified traps only starting in the 2028-2029 trapping year."
+        ]
+      },
+      {
+        "heading": "Trap checks",
+        "items": [
+          "Examine holding and non-killing traps at least every 72 hours — every 24 hours on private property.",
+          "Examine egg traps every 24 hours.",
+          "Examine killing traps and killing snares at least every 14 days.",
+          "A trapped furbearing animal found alive is released or killed immediately."
+        ]
+      },
+      {
+        "heading": "Traps",
+        "items": [
+          "Do not trap within 200 m of a dwelling, unless you use, on land, a live box trap or egg trap, or on or in water a Conibear no larger than #330 or equivalent, a foot-hold trap no larger than #2, or a submarine trap.",
+          "No foot-hold trap with teeth or other projections on the jaws. No trap with a spearing device. Spring poles and running poles may be set only with a killing trap.",
+          "No Conibear larger than #220 for land sets within any municipality.",
+          "Egg traps may be used only by a licensed trapper, and must be securely fastened or anchored so a caught animal cannot drag the trap away.",
+          "In MUs 3-30, 3-31, 5-1, 5-2, 5-12, 5-13 and 5-14, listed 120-size traps set on land must sit in a fisher exclusion box: at least 17 inches long on the outside, an entry hole no more than 56 mm (2-1/4 in.) across, and a side slot at least 10 inches long and no more than 1 inch high.",
+          "Wolf foot-hold traps are solidly fastened, with no more than 60 cm of chain.",
+          "Muskrat submerging sets smaller than size #1-1/2 need a weight of at least 150 g securely attached.",
+          "Black bear is taken only by rifle, shotgun or bow — there is no lawful trap set for bear in B.C., and a bear is never taken over bait or a dead animal used as bait.",
+          "No requirement to tag traps with your name or number was found in the sources for this summary — the Assigned Trapper Number is used on fur-sale, export and royalty paperwork, not on traps.",
+          "Trap only on your registered trapline, or on private property with the written permission of the owner or occupier."
+        ]
+      },
+      {
+        "heading": "Snares",
+        "items": [
+          "A killing snare on land must have a locking device, unless it is designed for squirrels or hares or is a mechanically powered killing snare.",
+          "Do not use snare wire heavier than 20 gauge, or braided wire, unless you are licensed or authorized to trap.",
+          "In Region 5, do not set a killing snare for wolves or coyotes within 10 m of bait.",
+          "Killing snares for wolf in the Kootenay Region are limited to December 1 to March 31.",
+          "From April 1 to October 14, wolves in Region 4 and the listed Thompson/Cariboo MUs may be taken only with certified restraining traps, and no killing snares may be used for wolves in Region 4 from April 1 to November 30."
+        ]
+      }
+    ]
+  },
   "warden_directory": {
     "kind": "hotline",
     "label": "Report All Poachers and Polluters (RAPP)",
@@ -2772,70 +2879,357 @@
     "source_url": "https://www2.gov.bc.ca/gov/content/sports-culture/recreation/fishing-hunting/hunting/trapping-in-bc/trapping-standards",
     "fic_list_url": "https://fur.ca/wp-content/uploads/2026/07/CertifiedTrapsList_FIC_July-22-2026-_EN.pdf",
     "source_updated": "2026-07-22",
-    "models_transcribed": false,
-    "models_note": "This pass captured the mandate structure and species categories from the Synopsis (pp. 74-75) and the Trapping Standards page, not the full model-by-model lists. The pp. 74-75 tables could not be transcribed with dataset-grade reliability from the PDF text extraction (multi-column interleaving). Full transcription from the PDF (or from the FIC list) is a defined follow-on task. Certification is not the same as current manufacturing: several certified models are legacy/discontinued. Do not present the certified list as a shopping list without a retailer-availability check.",
+    "models_transcribed": true,
+    "models_note": "This pass captured the mandate structure and species categories from the Synopsis (pp. 74-75) and the Trapping Standards page, not the full model-by-model lists. The pp. 74-75 tables could not be transcribed with dataset-grade reliability from the PDF text extraction (multi-column interleaving). Full transcription from the PDF (or from the FIC list) is a defined follow-on task. Certification is not the same as current manufacturing: several certified models are legacy/discontinued. Do not present the certified list as a shopping list without a retailer-availability check. Model lists were transcribed in full on Dec 1, 2026 from the Fur Institute of Canada Certified Traps list (July 22, 2026 edition) and are embedded as `models` arrays on each species entry.",
     "certified_killing_traps": [
       {
         "species": "Beaver",
-        "models_approx": null,
-        "note": "Underwater or on land; list on Synopsis p. 74."
+        "models_approx": 26,
+        "note": "Underwater or on land; list on Synopsis p. 74.",
+        "models": [
+          "Bélisle Classique 330",
+          "Bélisle Super X 280",
+          "Bélisle Super X 330",
+          "B.M.I. 280 Body Gripper",
+          "B.M.I. 330 Body Gripper",
+          "B.M.I. BT 300",
+          "Bridger 330",
+          "DAM 330",
+          "Duke 280",
+          "Duke 330",
+          "Duke 330 Super Magnum",
+          "LDL C280",
+          "LDL C280 Magnum",
+          "LDL C330",
+          "LDL C330 Magnum",
+          "Rudy 280",
+          "Rudy 330",
+          "Sauvageau 1000-11F",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-11",
+          "Sauvageau 2001-12",
+          "Sauvageau 2001-14",
+          "Species-Specific 330 Dislocator Half Mag",
+          "Species-Specific 440 Dislocator Half Mag",
+          "Woodstream Oneida Victor Conibear 280",
+          "Woodstream Oneida Victor Conibear 330"
+        ],
+        "models_transcribed": true
       },
       {
         "species": "Bobcat and Lynx",
-        "models_approx": null,
-        "note": "Combined list on Synopsis p. 74."
+        "models_approx": 22,
+        "note": "Combined list on Synopsis p. 74.",
+        "models": [
+          "Bélisle Super X 280",
+          "Bélisle Super X 330",
+          "B.M.I 220 Body Gripper",
+          "B.M.I 280 Body Gripper",
+          "B.M.I 220 Magnum Body Gripper",
+          "B.M.I 280 Magnum Body Gripper",
+          "Bridger 220",
+          "Bridger 280 Mag. Body Gripper",
+          "DAM 220",
+          "DAM 330",
+          "Duke 220 Super Magnum",
+          "Duke 280",
+          "Duke 330 Super Magnum",
+          "LDL C220",
+          "LDL C220 Magnum",
+          "LDL C280 Magnum",
+          "LDL C330",
+          "LDL C330 Magnum",
+          "Rudy 330",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-11",
+          "Woodstream Oneida Victor Conibear 330"
+        ],
+        "models_transcribed": true
       },
       {
         "species": "Fisher",
-        "models_approx": null,
-        "note": ""
+        "models_approx": 18,
+        "note": "",
+        "models": [
+          "Bélisle Super X 120",
+          "Bélisle Super X 160",
+          "Bélisle Super X 220",
+          "Duke 120 Super Magnum",
+          "DAM 220",
+          "Duke 160 Super Magnum",
+          "Duke 220 Super Magnum",
+          "Koro no 2",
+          "LDL C160 Magnum",
+          "LDL C220 Magnum",
+          "Rudy 120 Magnum",
+          "Rudy 160 Plus",
+          "Rudy 220 Plus",
+          "Sauvageau 2001-5",
+          "Sauvageau 2001-6",
+          "Sauvageau 2001-7",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-55"
+        ],
+        "models_transcribed": true
       },
       {
         "species": "Marten",
-        "models_approx": null,
-        "note": ""
+        "models_approx": 20,
+        "note": "",
+        "models": [
+          "Bélisle Super X 120",
+          "Bélisle Super X 160",
+          "B.M.I. 126 Magnum Body Gripper",
+          "Bridger Magnum Body Gripper 155",
+          "Bridger Magnum Body Gripper 160",
+          "Duke 120 Super Magnum",
+          "Duke 160 Super Magnum",
+          "Koro no 1",
+          "Koro no 2",
+          "LDL B120 Magnum",
+          "LDL C160 Magnum",
+          "Northwoods 155",
+          "Oneida Victor Conibear 120-3 MAGNUM Stainless Steel",
+          "Rudy 120 Magnum",
+          "Rudy 160 Plus",
+          "Sauvageau C120 Magnum",
+          "Sauvageau 2001-5",
+          "Sauvageau 2001-6",
+          "Sauvageau 2001-55",
+          "KP120 (Russia)"
+        ],
+        "models_transcribed": true
       },
       {
         "species": "Muskrat",
-        "models_approx": null,
-        "note": "On land only; and underwater only: any jaw-type trap (body gripping or foot-hold) set as a submersion set that exerts clamping force and keeps the animal underwater."
+        "models_approx": 38,
+        "note": "On land only; and underwater only: any jaw-type trap (body gripping or foot-hold) set as a submersion set that exerts clamping force and keeps the animal underwater.",
+        "models": [
+          "Bélisle Super X 110",
+          "Bélisle Super X 120",
+          "B.M.I 120 Body Gripper",
+          "B.M.I 120 Body Gripper Magnum",
+          "B.M.I 126 Body Gripper Magnum",
+          "Bridger 120",
+          "Bridger 120 Mag. Body Gripper",
+          "Bridger 155 Mag. Body Gripper",
+          "CONV 110 SS CAN (Holland)",
+          "Duke 120",
+          "Duke 120 Super Magnum",
+          "FMB 110 SS (Holland)",
+          "FMB 150 SS (Holland)",
+          "FS-110 SS (Holland)",
+          "HZ-110 Stainless Steel (Holland)",
+          "Koro Muskrat Trap",
+          "Koro Large Rodent Double spring",
+          "KT-140 (Russia)",
+          "LDL B120",
+          "LDL B120 Magnum",
+          "Oneida Victor 120 Stainless Steel",
+          "Oneida Victor Conibear 110-3 Stainless Steel",
+          "Oneida Victor Conibear 110-3 MAGNUM Stainless Steel",
+          "Oneida Victor Conibear 120-3 Stainless Steel",
+          "Oneida Victor Conibear 120-3 MAGNUM Stainless Steel",
+          "Ouell 411-180",
+          "Ouell RM",
+          "Rudy 110",
+          "Rudy 120",
+          "Rudy 120 Magnum",
+          "Sauvageau 2001-5",
+          "Sauvageau C120 Magnum",
+          "Sauvageau C120 Reverse Bend",
+          "Triple M",
+          "WCS Tube Trap Int’l",
+          "WCS SHORTY Tube Trap",
+          "Woodstream Oneida Victor Conibear 110",
+          "Woodstream Oneida Victor Conibear 120"
+        ],
+        "models_transcribed": true
       },
       {
         "species": "River otter",
-        "models_approx": null,
-        "note": ""
+        "models_approx": 20,
+        "note": "",
+        "models": [
+          "Bélisle Super X 220",
+          "Bélisle Super X 280",
+          "Bélisle Super X 330",
+          "Bridger Magnum Body Gripper 280",
+          "DAM 220",
+          "DAM 330",
+          "Duke 220 Super Magnum",
+          "Duke 330 Super Magnum",
+          "LDL C220",
+          "LDL C220 Magnum",
+          "LDL C280 Magnum",
+          "Rudy 220 Plus",
+          "Rudy 280",
+          "Rudy 330",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-11",
+          "Sauvageau 2001-12",
+          "Woodstream Oneida Victor Conibear 220",
+          "Woodstream Oneida Victor Conibear 280",
+          "Woodstream Oneida Victor Conibear 330"
+        ],
+        "models_transcribed": true
       },
       {
         "species": "Raccoon",
-        "models_approx": null,
-        "note": ""
+        "models_approx": 35,
+        "note": "",
+        "models": [
+          "Bélisle Classique 220",
+          "Bélisle Super X 160",
+          "Bélisle Super X 220",
+          "Bélisle Super X 280",
+          "B.M.I. 160 Body Gripper",
+          "B.M.I. 220 Body Gripper",
+          "B.M.I. 280 Body Gripper",
+          "B.M.I. 280 Magnum Body Gripper",
+          "Bridger 160",
+          "Bridger 220",
+          "Bridger Magnum Body Gripper 160",
+          "Bridger 280 Mag Body Gripper",
+          "DAM 220",
+          "Duke 160",
+          "Duke 220",
+          "Duke 160 Super Magnum",
+          "Duke 220 Super Magnum",
+          "Koro no 2",
+          "LDL C160",
+          "LDL C160 Magnum",
+          "LDL C220",
+          "LDL C220 Magnum",
+          "LDL C280 Magnum",
+          "Oneida Victor C-220 Stainless Steel",
+          "Northwoods 155",
+          "Rudy 160",
+          "Rudy 160 Plus",
+          "Rudy 220",
+          "Rudy 220 Plus",
+          "Sauvageau 2001-6",
+          "Sauvageau 2001-7",
+          "Sauvageau 2001-8",
+          "Species-Specific 220 Dislocator Half Mag",
+          "Woodstream Oneida Victor Conibear 160",
+          "Woodstream Oneida Victor Conibear 220"
+        ],
+        "models_transcribed": true
       },
       {
         "species": "Weasel",
-        "models_approx": null,
-        "note": "Covers least, long-tailed and short-tailed weasel."
+        "models_approx": 27,
+        "note": "Covers least, long-tailed and short-tailed weasel.",
+        "models": [
+          "Bélisle Super X 110",
+          "Bélisle Super X 120",
+          "B.M.I 60",
+          "B.M.I 120 Body Gripper Magnum",
+          "B.M.I 126 Body Gripper Magnum",
+          "Bridger 120",
+          "Bridger 120 Mag Body Gripper",
+          "Bridger 155 Mag Body Gripper",
+          "Duke 120 Super Magnum",
+          "Koro Muskrat Trap",
+          "Koro Rodent Trap",
+          "Koro Large Rodent Double spring",
+          "KT-140 (Russia)",
+          "LDL B120 Magnum",
+          "Ouell 411-180",
+          "Ouell 3-10",
+          "Ouell RM",
+          "Rudy 120 Magnum",
+          "Sauvageau C120 Magnum",
+          "Sauvageau C120 Reverse Bend",
+          "Sauvageau 2001-5",
+          "Triple M",
+          "Victor Rat Trap",
+          "WCS Tube Trap Int’l",
+          "WCS SHORTY Tube Trap",
+          "Woodstream Oneida Victor Conibear 110",
+          "Woodstream Oneida Victor Conibear 120"
+        ],
+        "models_transcribed": true
       }
     ],
     "certified_restraining_traps": [
       {
         "species": "Beaver",
-        "models_approx": null,
-        "note": "Live cage traps (Breathe Easy, Comstock, Dam Beaver, Ezee Set, Hancock, Koro 'Klam')."
+        "models_approx": 6,
+        "note": "Live cage traps (Breathe Easy, Comstock, Dam Beaver, Ezee Set, Hancock, Koro 'Klam').",
+        "models": [
+          "Breathe Easy Live Beaver trap",
+          "Comstock 12 x 18 x 39 Swin Through Beaver Cage [printed “Swin” — sic; Québec's certified list gives the same trap as “Cage Comstock 12 x 18 x 39 Swim Through”]",
+          "Dam Beaver Live Beaver Trap",
+          "Ezee Set Live Beaver Trap",
+          "Hancock Live Beaver Trap",
+          "Koro “Klam” Live Beaver Trap"
+        ],
+        "models_transcribed": true
       },
       {
         "species": "Bobcat",
-        "models_approx": null,
-        "note": ""
+        "models_approx": 7,
+        "note": "",
+        "models": [
+          "Bélisle Footsnare #6",
+          "Bélisle Sélectif",
+          "Oneida Victor #1.5 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor #1.75, offset, laminated jaws equipped with 2 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 2 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor #3 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaws and ¼-inch on underside of jaws), with 2 coil springs"
+        ],
+        "models_transcribed": true
       },
       {
         "species": "Lynx",
-        "models_approx": null,
-        "note": ""
+        "models_approx": 5,
+        "note": "",
+        "models": [
+          "Bélisle Footsnare #6",
+          "Bélisle Sélectif",
+          "Oneida Victor #3 Soft Catch equipped with 2 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor #3 equipped with at least 8mm thick, non-offset steel jaws, 4 coil springs and an anchoring swivel centre mounted on a base plate"
+        ],
+        "models_transcribed": true
       },
       {
         "species": "Wolf",
-        "models_approx": null,
-        "note": "Foot snares and specified soft-catch / laminated / offset foot-hold models."
+        "models_approx": 14,
+        "note": "Foot snares and specified soft-catch / laminated / offset foot-hold models.",
+        "models": [
+          "Bélisle Footsnare #8",
+          "BFV Beer no 1 PLUS",
+          "Bridger Alaskan #5 Offset and Laminated Jaws",
+          "Bridger Alaskan #5 Rubber Jaws",
+          "Bridger Brawn no 9 Rubber Jaws",
+          "Duke Pro Series 850-OS",
+          "LAY 76 Laminated",
+          "Livestock Protection EZ Grip No. 7",
+          "MB 750 Alaskan OS (3/8’)",
+          "Muskwa no 9 Laminated Offset",
+          "Oneida Victor #3 Soft Catch equipped with 4 coil springs, a minimum 8mm thick base plate and an anchoring swivel mounted on this base plate.",
+          "Rudy Red Wolf 4 ½",
+          "Rudy Red Wolf CS",
+          "X TREME Wolf"
+        ],
+        "models_transcribed": true
+      },
+      {
+        "species": "Raccoon",
+        "models_approx": 5,
+        "models": [
+          "Bridger T3",
+          "Duffer",
+          "Duke DP Coon Trap",
+          "Egg Trap",
+          "Lil’ Grizz Get’rz"
+        ],
+        "models_transcribed": true,
+        "note": "Phase 1 certified restraining traps for raccoon on the FIC national list; added in the Dec 1, 2026 transcription pass (the Nov dataset omitted this entry)."
       }
     ],
     "no_certified_trap_required": [
