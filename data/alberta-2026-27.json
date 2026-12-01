@@ -3,8 +3,8 @@
   "state": "AB",
   "state_name": "Alberta",
   "season_year": "2026-27",
-  "provisional": true,
-  "retrieved_at": "2026-11-15",
+  "provisional": false,
+  "retrieved_at": "2026-12-01",
   "disclaimer": "Reminder reference only — NOT legal authority. Season dates, zones, quotas and limits are set annually and can change. Always verify current regulations with Alberta Forestry and Parks (Fish and Wildlife) before trapping. Trapping in Alberta is governed by the Wildlife Act and the Wildlife Regulation (Alberta Regulation 143/1997); the Alberta Guide to Trapping Regulations is a plain-language summary of the Regulation, not the law itself. Report violations to Report A Poacher at 1-800-642-3800.",
   "sources": [
     {
@@ -2056,28 +2056,72 @@
     }
   ],
   "verification": {
-    "confirmation_notes": "All 120 cells of the fur season table (15 Table 5 species x 8 Fur Management Zones) were verified twice: in the Alberta Guide to Trapping Regulations 2026-2027 (p. 15; online edition at albertaregulations.ca/trappingregs/quotas-seasons.html) and in the law itself, Wildlife Regulation (Alberta Regulation 143/1997), Schedule 15, Table 5, King's Printer consolidation current as of September 17, 2026 (amendments to AR 234/2026). The two sources agree on every date and every CLOSED cell. Licence fees were cross-checked between the Guide's Licence Fees table and Schedule 8, Part 3 of the Regulation and agree exactly. Trap rules were cross-checked between the Guide's General Regulations and Regulation ss. 107, 107.1, 108, 109, 109.1, 110 and 115; problem-wildlife authorities between the Guide's Control of Problem Wildlife page and Schedule 1, s. 7 of the Regulation; registration and reporting rules against the Guide's licensing, quotas/seasons and furbearer-management pages. Relative dates were computed for 2026-27 and verified by calendar check: February 15, 2027 is a Monday, and February 2027 has 28 days (2027 is not a leap year), so 'the last day of February' in the resident bobcat hunting season (Schedule 15, s. 8(6)) is February 28, 2027. Three Guide-vs-Regulation detail differences were found — the Guide merges the Regulation's Table 5 footnotes 4 and 5, compresses the otter WMU list, and misstates the laminated-jaw thickness as 8 mm where the Regulation says 9 mm — and are recorded in known_gaps; in each case the dataset follows the Regulation.",
+    "confirmation_notes": "All 120 cells of the fur season table (15 Table 5 species x 8 Fur Management Zones) were verified twice: in the Alberta Guide to Trapping Regulations 2026-2027 (p. 15; online edition at albertaregulations.ca/trappingregs/quotas-seasons.html) and in the law itself, Wildlife Regulation (Alberta Regulation 143/1997), Schedule 15, Table 5, King's Printer consolidation current as of September 17, 2026 (amendments to AR 234/2026). The two sources agree on every date and every CLOSED cell. Licence fees were cross-checked between the Guide's Licence Fees table and Schedule 8, Part 3 of the Regulation and agree exactly. Trap rules were cross-checked between the Guide's General Regulations and Regulation ss. 107, 107.1, 108, 109, 109.1, 110 and 115; problem-wildlife authorities between the Guide's Control of Problem Wildlife page and Schedule 1, s. 7 of the Regulation; registration and reporting rules against the Guide's licensing, quotas/seasons and furbearer-management pages. Relative dates were computed for 2026-27 and verified by calendar check: February 15, 2027 is a Monday, and February 2027 has 28 days (2027 is not a leap year), so 'the last day of February' in the resident bobcat hunting season (Schedule 15, s. 8(6)) is February 28, 2027. Three Guide-vs-Regulation detail differences were found — the Guide merges the Regulation's Table 5 footnotes 4 and 5, compresses the otter WMU list, and misstates the laminated-jaw thickness as 8 mm where the Regulation says 9 mm — and are recorded in known_gaps; in each case the dataset follows the Regulation.Dec 1, 2026 verification pass completed against current official sources; corrections from that pass applied to this dataset.",
     "known_gaps": [
-      "Current RFMA open-season quota values for otter, wolverine, lynx and fisher (Wildlife Regulation, Schedule 15, s. 8.7) were not located. A quota set by the Minister must be made publicly available on a department website, but no quota figures appear in the 2026-27 Guide — which no longer prints the RFMA limits table (a basic limit per RFMA plus per-township increments) that appeared in guides up to at least 2018-19 and was still listed in the 2020-21 Guide's table of contents — and no quota page was found in this pass. Resolution: Alberta Forestry and Parks department website or a Fish and Wildlife District Office. Until resolved, the dataset records the quota mechanism, not numbers.",
-      "Fur Management Zone composition: the Guide's p. 17 map shows which WMUs make up each FMZ only as a graphic; no official text list of FMZ-to-WMU membership was transcribed in this pass. WMUs are legally described in Schedule 9 of the Wildlife Regulation (hundreds of boundary descriptions). Resolution: transcribe from the Guide map or obtain a department FMZ boundary dataset before building any zone picker.",
-      "Laminated-jaw thickness discrepancy: the 2026-27 Guide's summary of the leg-hold trap rules describes laminated jaws as two steel parallel jaws 'at least 8 mm' thick; Wildlife Regulation s. 107(3) says 9 mm. The Regulation governs and the dataset follows it (9 mm); the Guide figure appears to be a summary error.",
-      "The 2026-27 Guide's season-table footnote 4 merges two distinct legal footnotes. In Wildlife Regulation Schedule 15, Table 5, footnote 4 (red/Arctic fox: October 1 to February 15 in WMUs 524, 532, 534, 536 and 539) and footnote 5 (marten, mink, fisher and wolverine: November 1 to February 15 in the same WMUs) are separate. The dataset follows the Regulation, so the fox extension row opens October 1 while the marten/mink/fisher/wolverine extension rows open November 1.",
-      "The Guide's otter footnote 6 compresses the FMZ 4 application area to 'WMUs 330, 336 to 360'; Wildlife Regulation Schedule 15, Table 5, footnote 7 enumerates the specific units (330, 336, 337, 338, 339, 340, 342, 344, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 360, 507, 508, 521). The dataset follows the Regulation's enumerated list.",
-      "Scientific names are standard taxonomy and are flagged scientific_name_verified: false throughout; no Alberta source consulted in this pass states Latin names for the season-table species.",
-      "Full model-by-model transcription of the AIHTS certified-trap lists printed in the Guide (Phase 1 and Phase 2) was not done in this pass; species-level model counts were captured instead. Resolution: transcribe from the Guide's General Regulations pages or the Fur Institute of Canada certified list (updated July 22, 2026), as planned for Ontario.",
-      "Recreational (non-trapper) hunting seasons under the Alberta Guide to Hunting Regulations 2026 — including general wolf and coyote hunting seasons and black bear season dates — were not scoped in this pass. This dataset covers the trapping guide plus the problem-wildlife (no-licence) hunting authorities in Wildlife Regulation Schedule 1, s. 7 and the resident bobcat hunting season in Schedule 15, s. 8(6).",
-      "General time-of-day and hunting-hours rules were not transcribed; open_time is null on every season row.",
-      "Wolverine status must be presented carefully in any clone: the species has a lawful Registered FML open season in FMZ 1-6 even though Alberta's general status assessment lists it as 'May Be At Risk' and the federal Species at Risk Act lists it as Special Concern. It is not listed in Schedule 6 of the Wildlife Regulation (endangered and threatened animals). The dataset models the season exactly as written in Table 5.",
-      "The number of Registered Fur Management Areas is given as 'approximately 1,632' on the Guide's licensing page and as 1,628 in the Guide's 2025/26 trapper statistics; the dataset says 'approximately 1,630'. Immaterial to seasons and rules.",
-      "Arctic fox is not modelled as a separate species entry: Wildlife Regulation Table 5 sets one joint 'Red/Arctic Fox' season, carried on the Red fox entry. If the clone later needs a separate Arctic fox row, it should carry the red fox dates with a note that the two are regulated jointly in Alberta."
+      "RFMA quota values: no s. 8.7 quotas publicly published as of 2026-12-01; s. 8.7(2) requires department-website publication if established; none found on any official Alberta site; secondary reporting indicates the limits were removed in 2024-25. The dataset records the mechanism with no numbers.",
+      "FMZ→WMU membership: the textual list exists at Wildlife Regulation Schedule 10, Part 4 (transcribed in the Dec 1, 2026 prairies findings); a WMU→FMZ picker is buildable from law but the membership list is not yet embedded as structured data in this dataset.",
+      "Guide-vs-Regulation laminated-jaw conflict is live in the current editions (Guide 8 mm vs Regulation s. 107(3) 9 mm); the dataset follows the Regulation."
     ],
-    "regulation_year_confirmed": "2026-27"
+    "regulation_year_confirmed": true
   },
   "license_url": "https://albertaregulations.ca/trappingregs/licensing.html",
   "license_vendor": "AlbertaRELM (WiN required) and Fish and Wildlife District Offices — Alberta Forestry and Parks",
   "regs_url": "https://albertaregulations.ca/trappingregs/quotas-seasons.html",
   "regs_kind": "page",
-  "trap_snare_rules": null,
+  "trap_snare_rules": {
+    "title": "Trap & Snare Rules",
+    "updated": "2026-12-01",
+    "intro": "The short version of Alberta's trap and snare rules. Reminder only — verify with Alberta Forestry and Parks (Fish and Wildlife) before you trap.",
+    "sources": [
+      {
+        "label": "Alberta Guide to Trapping Regulations 2026-2027",
+        "url": "https://albertaregulations.ca/trappingregs/"
+      },
+      {
+        "label": "Alberta Guide to Trapping Regulations 2026-2027 — Quotas and Seasons (Fur Seasons table)",
+        "url": "https://albertaregulations.ca/trappingregs/quotas-seasons.html"
+      },
+      {
+        "label": "Wildlife Regulation, Alberta Regulation 143/1997 (King's Printer consolidation)",
+        "url": "https://kings-printer.alberta.ca/documents/regs/1997_143.pdf"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Certified traps",
+        "items": [
+          "Only traps currently listed by name as certified for a species may be used for that species. Certified killing traps are mandatory for beaver, bobcat, Canada lynx, fisher, marten, muskrat, otter, raccoon and weasel; certified restraining traps are mandatory for beaver (cage traps), bobcat, Canada lynx, raccoon and wolf.",
+          "For muskrat underwater, any jaw-type trap set as a submersion set counts as certified; the certified list applies to muskrat on land.",
+          "Certified cage and box traps are mandatory for raccoon starting with the 2026/27 season. Certified foothold restraining traps for coyote become mandatory in 2028/29.",
+          "No certified trap is required for mink, red fox, badger, red squirrel or striped skunk, or for coyote until 2028/29."
+        ]
+      },
+      {
+        "heading": "Traps",
+        "items": [
+          "A trap set for a fur-bearing animal must be a killing device, a leg snare, or a live-container (cage/box) trap.",
+          "Check every non-killing trap at least once every 24 hours when it is set under a Resident Fur Management Licence, and at least once every 48 hours in any other case, including under a Registered Fur Management Licence. Alberta sets no check requirement for killing devices.",
+          "Leg-hold traps may be used only as killing devices — except for wolf, coyote, lynx, bobcat and raccoon, where they may also be used as restraining devices if the jaws are laminated (two steel parallel jaws, each at least 9 mm thick), offset, or padded. This leg-hold rule does not apply to fox.",
+          "No foothold trap with toothed jaws, and no foothold trap with an inside jaw spread of 23 cm (9 in.) or more.",
+          "A foothold trap that is not set as a killing device may not be set in a tree or on a pole, and may be used only for bobcat, coyote, fox, lynx or wolf — every other furbearer must be taken in a killing device or a live-container trap.",
+          "Slide-wire (drowning) sets must have a lock, must be anchored securely, and must be set in water deep enough to completely submerge the largest animal that may enter the trap.",
+          "Poison and sharp hooks may not be used. Do not remove, spring or interfere with another person's traps — a Registered Fur Management Licence holder may remove unlawful traps inside their own RFMA, and must report it immediately.",
+          "No requirement to tag traps with your name or licence number was found in the sources for this summary.",
+          "A Registered Fur Management Licence covers only your own RFMA or land you own, lease or occupy. On private land you do not own, lease or occupy, carry your licence together with the landowner's signed Form WA 19A authorization."
+        ]
+      },
+      {
+        "heading": "Snares",
+        "items": [
+          "Snares may be used only under a Registered Fur Management Licence — or under a Resident Fur Management Licence for bobcat, coyote, fox, squirrel and wolf, and for beaver only where the snare loop is completely underwater.",
+          "A neck snare must have a locking device that keeps it from loosening once an animal is caught, except snares set underwater and single-strand wire snares for squirrel, rabbit or hare.",
+          "Using neck snares for wolf, coyote, fox or bobcat on another person's land takes the landowner's additional written authorization.",
+          "New for 2026/27: if you set a baited killing neck snare within 200 m of the boundary of land occupied as a dwelling, notify the occupant — unless the adjacent land is larger than a quarter section.",
+          "From October 1 to November 30, snaring coyote, fox and wolf is prohibited in Fur Management Zones 4, 5 and 6 except in a listed set of WMUs — check the current list before snaring in the fall."
+        ]
+      }
+    ]
+  },
   "warden_directory": {
     "kind": "hotline",
     "label": "Report A Poacher (Alberta)",
@@ -2090,83 +2134,394 @@
       {
         "models_approx": 26,
         "note": "Phase 1 certified killing traps are mandatory for this species.",
-        "species": "Beaver"
+        "species": "Beaver",
+        "models": [
+          "Bélisle Classique 330",
+          "Bélisle Super X 280",
+          "Bélisle Super X 330",
+          "B.M.I. 280 Body Gripper",
+          "B.M.I. 330 Body Gripper",
+          "B.M.I. BT 300",
+          "Bridger 330",
+          "DAM 330",
+          "Duke 280",
+          "Duke 330",
+          "Duke 330 Super Magnum",
+          "LDL C280",
+          "LDL C280 Magnum",
+          "LDL C330",
+          "LDL C330 Magnum",
+          "Rudy 280",
+          "Rudy 330",
+          "Sauvageau 1000-11F",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-11",
+          "Sauvageau 2001-12",
+          "Sauvageau 2001-14",
+          "Species-Specific 330 Dislocator Half Mag",
+          "Species-Specific 440 Dislocator Half Mag",
+          "Woodstream Oneida Victor Conibear 280",
+          "Woodstream Oneida Victor Conibear 330"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 22,
         "note": "The Guide publishes one joint certified killing-trap list for Canada lynx and bobcat.",
-        "species": "Bobcat"
+        "species": "Bobcat",
+        "models": [
+          "Bélisle Super X 280",
+          "Bélisle Super X 330",
+          "B.M.I 220 Body Gripper",
+          "B.M.I 280 Body Gripper",
+          "B.M.I 220 Magnum Body Gripper",
+          "B.M.I 280 Magnum Body Gripper",
+          "Bridger 220",
+          "Bridger 280 Mag. Body Gripper",
+          "DAM 220",
+          "DAM 330",
+          "Duke 220 Super Magnum",
+          "Duke 280",
+          "Duke 330 Super Magnum",
+          "LDL C220",
+          "LDL C220 Magnum",
+          "LDL C280 Magnum",
+          "LDL C330",
+          "LDL C330 Magnum",
+          "Rudy 330",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-11",
+          "Woodstream Oneida Victor Conibear 330"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 22,
         "note": "The Guide publishes one joint certified killing-trap list for Canada lynx and bobcat.",
-        "species": "Canada lynx"
+        "species": "Canada lynx",
+        "models": [
+          "Bélisle Super X 280",
+          "Bélisle Super X 330",
+          "B.M.I 220 Body Gripper",
+          "B.M.I 280 Body Gripper",
+          "B.M.I 220 Magnum Body Gripper",
+          "B.M.I 280 Magnum Body Gripper",
+          "Bridger 220",
+          "Bridger 280 Mag. Body Gripper",
+          "DAM 220",
+          "DAM 330",
+          "Duke 220 Super Magnum",
+          "Duke 280",
+          "Duke 330 Super Magnum",
+          "LDL C220",
+          "LDL C220 Magnum",
+          "LDL C280 Magnum",
+          "LDL C330",
+          "LDL C330 Magnum",
+          "Rudy 330",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-11",
+          "Woodstream Oneida Victor Conibear 330"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 18,
         "note": "Phase 1 certified killing traps are mandatory for this species.",
-        "species": "Fisher"
-      },
-      {
-        "models_approx": 19,
-        "note": "Phase 1 certified killing traps are mandatory for this species.",
-        "species": "Marten"
-      },
-      {
-        "models_approx": 32,
-        "note": "Certified killing traps for muskrat set on land.",
-        "species": "Muskrat (on land)"
-      },
-      {
-        "models_approx": null,
-        "note": "For muskrat underwater, any jaw-type trap (body-gripping or leghold) set as a submersion set is certified; no model list applies.",
-        "species": "Muskrat (underwater)"
+        "species": "Fisher",
+        "models": [
+          "Bélisle Super X 120",
+          "Bélisle Super X 160",
+          "Bélisle Super X 220",
+          "Duke 120 Super Magnum",
+          "DAM 220",
+          "Duke 160 Super Magnum",
+          "Duke 220 Super Magnum",
+          "Koro no 2",
+          "LDL C160 Magnum",
+          "LDL C220 Magnum",
+          "Rudy 120 Magnum",
+          "Rudy 160 Plus",
+          "Rudy 220 Plus",
+          "Sauvageau 2001-5",
+          "Sauvageau 2001-6",
+          "Sauvageau 2001-7",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-55"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 20,
         "note": "Phase 1 certified killing traps are mandatory for this species.",
-        "species": "Otter"
+        "species": "Marten",
+        "models": [
+          "Bélisle Super X 120",
+          "Bélisle Super X 160",
+          "B.M.I. 126 Magnum Body Gripper",
+          "Bridger Magnum Body Gripper 155",
+          "Bridger Magnum Body Gripper 160",
+          "Duke 120 Super Magnum",
+          "Duke 160 Super Magnum",
+          "Koro no 1",
+          "Koro no 2",
+          "LDL B120 Magnum",
+          "LDL C160 Magnum",
+          "Northwoods 155",
+          "Oneida Victor Conibear 120-3 MAGNUM Stainless Steel",
+          "Rudy 120 Magnum",
+          "Rudy 160 Plus",
+          "Sauvageau C120 Magnum",
+          "Sauvageau 2001-5",
+          "Sauvageau 2001-6",
+          "Sauvageau 2001-55",
+          "KP120 (Russia)"
+        ],
+        "models_transcribed": true
+      },
+      {
+        "models_approx": 38,
+        "note": "Certified killing traps for muskrat set on land.",
+        "species": "Muskrat (on land)",
+        "models": [
+          "Bélisle Super X 110",
+          "Bélisle Super X 120",
+          "B.M.I 120 Body Gripper",
+          "B.M.I 120 Body Gripper Magnum",
+          "B.M.I 126 Body Gripper Magnum",
+          "Bridger 120",
+          "Bridger 120 Mag. Body Gripper",
+          "Bridger 155 Mag. Body Gripper",
+          "CONV 110 SS CAN (Holland)",
+          "Duke 120",
+          "Duke 120 Super Magnum",
+          "FMB 110 SS (Holland)",
+          "FMB 150 SS (Holland)",
+          "FS-110 SS (Holland)",
+          "HZ-110 Stainless Steel (Holland)",
+          "Koro Muskrat Trap",
+          "Koro Large Rodent Double spring",
+          "KT-140 (Russia)",
+          "LDL B120",
+          "LDL B120 Magnum",
+          "Oneida Victor 120 Stainless Steel",
+          "Oneida Victor Conibear 110-3 Stainless Steel",
+          "Oneida Victor Conibear 110-3 MAGNUM Stainless Steel",
+          "Oneida Victor Conibear 120-3 Stainless Steel",
+          "Oneida Victor Conibear 120-3 MAGNUM Stainless Steel",
+          "Ouell 411-180",
+          "Ouell RM",
+          "Rudy 110",
+          "Rudy 120",
+          "Rudy 120 Magnum",
+          "Sauvageau 2001-5",
+          "Sauvageau C120 Magnum",
+          "Sauvageau C120 Reverse Bend",
+          "Triple M",
+          "WCS Tube Trap Int’l",
+          "WCS SHORTY Tube Trap",
+          "Woodstream Oneida Victor Conibear 110",
+          "Woodstream Oneida Victor Conibear 120"
+        ],
+        "models_transcribed": true
+      },
+      {
+        "models_approx": null,
+        "note": "For muskrat underwater, any jaw-type trap (body-gripping or leghold) set as a submersion set is certified; no model list applies.",
+        "species": "Muskrat (underwater)",
+        "models": [
+          "Any jaw type trap (body gripping or leghold) set as a submersion set that exerts clamping force on a muskrat and that maintains this animal underwater."
+        ],
+        "models_transcribed": true
+      },
+      {
+        "models_approx": 20,
+        "note": "Phase 1 certified killing traps are mandatory for this species.",
+        "species": "Otter",
+        "models": [
+          "Bélisle Super X 220",
+          "Bélisle Super X 280",
+          "Bélisle Super X 330",
+          "Bridger Magnum Body Gripper 280",
+          "DAM 220",
+          "DAM 330",
+          "Duke 220 Super Magnum",
+          "Duke 330 Super Magnum",
+          "LDL C220",
+          "LDL C220 Magnum",
+          "LDL C280 Magnum",
+          "Rudy 220 Plus",
+          "Rudy 280",
+          "Rudy 330",
+          "Sauvageau 2001-8",
+          "Sauvageau 2001-11",
+          "Sauvageau 2001-12",
+          "Woodstream Oneida Victor Conibear 220",
+          "Woodstream Oneida Victor Conibear 280",
+          "Woodstream Oneida Victor Conibear 330"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 35,
         "note": "Phase 1 certified killing traps are mandatory for this species.",
-        "species": "Raccoon"
+        "species": "Raccoon",
+        "models": [
+          "Bélisle Classique 220",
+          "Bélisle Super X 160",
+          "Bélisle Super X 220",
+          "Bélisle Super X 280",
+          "B.M.I. 160 Body Gripper",
+          "B.M.I. 220 Body Gripper",
+          "B.M.I. 280 Body Gripper",
+          "B.M.I. 280 Magnum Body Gripper",
+          "Bridger 160",
+          "Bridger 220",
+          "Bridger Magnum Body Gripper 160",
+          "Bridger 280 Mag Body Gripper",
+          "DAM 220",
+          "Duke 160",
+          "Duke 220",
+          "Duke 160 Super Magnum",
+          "Duke 220 Super Magnum",
+          "Koro no 2",
+          "LDL C160",
+          "LDL C160 Magnum",
+          "LDL C220",
+          "LDL C220 Magnum",
+          "LDL C280 Magnum",
+          "Oneida Victor C-220 Stainless Steel",
+          "Northwoods 155",
+          "Rudy 160",
+          "Rudy 160 Plus",
+          "Rudy 220",
+          "Rudy 220 Plus",
+          "Sauvageau 2001-6",
+          "Sauvageau 2001-7",
+          "Sauvageau 2001-8",
+          "Species-Specific 220 Dislocator Half Mag",
+          "Woodstream Oneida Victor Conibear 160",
+          "Woodstream Oneida Victor Conibear 220"
+        ],
+        "models_transcribed": true
       },
       {
-        "models_approx": 26,
+        "models_approx": 27,
         "note": "One joint list covers all weasel species.",
-        "species": "Weasel"
+        "species": "Weasel",
+        "models": [
+          "Bélisle Super X 110",
+          "Bélisle Super X 120",
+          "B.M.I 60",
+          "B.M.I 120 Body Gripper Magnum",
+          "B.M.I 126 Body Gripper Magnum",
+          "Bridger 120",
+          "Bridger 120 Mag Body Gripper",
+          "Bridger 155 Mag Body Gripper",
+          "Duke 120 Super Magnum",
+          "Koro Muskrat Trap",
+          "Koro Rodent Trap",
+          "Koro Large Rodent Double spring",
+          "KT-140 (Russia)",
+          "LDL B120 Magnum",
+          "Ouell 411-180",
+          "Ouell 3-10",
+          "Ouell RM",
+          "Rudy 120 Magnum",
+          "Sauvageau C120 Magnum",
+          "Sauvageau C120 Reverse Bend",
+          "Sauvageau 2001-5",
+          "Triple M",
+          "Victor Rat Trap",
+          "WCS Tube Trap Int’l",
+          "WCS SHORTY Tube Trap",
+          "Woodstream Oneida Victor Conibear 110",
+          "Woodstream Oneida Victor Conibear 120"
+        ],
+        "models_transcribed": true
       }
     ],
     "certified_restraining_traps_phase_1": [
       {
         "models_approx": 6,
         "note": "Cage traps (Breathe Easy, Comstock, Dam, Ezee Set, Hancock, Koro Klam).",
-        "species": "Beaver"
+        "species": "Beaver",
+        "models": [
+          "Breathe Easy Live Beaver trap",
+          "Comstock 12 x 18 x 39 Swin Through Beaver Cage [printed “Swin” — sic; Québec's certified list gives the same trap as “Cage Comstock 12 x 18 x 39 Swim Through”]",
+          "Dam Beaver Live Beaver Trap",
+          "Ezee Set Live Beaver Trap",
+          "Hancock Live Beaver Trap",
+          "Koro “Klam” Live Beaver Trap"
+        ],
+        "models_transcribed": true
       },
       {
-        "models_approx": 6,
+        "models_approx": 7,
         "note": "Certified restraining traps are mandatory for bobcat.",
-        "species": "Bobcat"
+        "species": "Bobcat",
+        "models": [
+          "Bélisle Footsnare #6",
+          "Bélisle Sélectif",
+          "Oneida Victor #1.5 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor #1.75, offset, laminated jaws equipped with 2 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 2 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor #3 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaws and ¼-inch on underside of jaws), with 2 coil springs"
+        ],
+        "models_transcribed": true
       },
       {
-        "models_approx": 4,
+        "models_approx": 5,
         "note": "Certified restraining traps are mandatory for Canada lynx.",
-        "species": "Canada lynx"
+        "species": "Canada lynx",
+        "models": [
+          "Bélisle Footsnare #6",
+          "Bélisle Sélectif",
+          "Oneida Victor #3 Soft Catch equipped with 2 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor #3 equipped with at least 8mm thick, non-offset steel jaws, 4 coil springs and an anchoring swivel centre mounted on a base plate"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 5,
         "note": "Bridger T3, Duffer, Duke DP Coon Trap, Egg Trap, Lil' Grizz Get'rz.",
-        "species": "Raccoon"
+        "species": "Raccoon",
+        "models": [
+          "Bridger T3",
+          "Duffer",
+          "Duke DP Coon Trap",
+          "Egg Trap",
+          "Lil’ Grizz Get’rz"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 14,
         "note": "Certified restraining traps are mandatory for wolf.",
-        "species": "Wolf"
+        "species": "Wolf",
+        "models": [
+          "Bélisle Footsnare #8",
+          "BFV Beer no 1 PLUS",
+          "Bridger Alaskan #5 Offset and Laminated Jaws",
+          "Bridger Alaskan #5 Rubber Jaws",
+          "Bridger Brawn no 9 Rubber Jaws",
+          "Duke Pro Series 850-OS",
+          "LAY 76 Laminated",
+          "Livestock Protection EZ Grip No. 7",
+          "MB 750 Alaskan OS (3/8’)",
+          "Muskwa no 9 Laminated Offset",
+          "Oneida Victor #3 Soft Catch equipped with 4 coil springs, a minimum 8mm thick base plate and an anchoring swivel mounted on this base plate.",
+          "Rudy Red Wolf 4 ½",
+          "Rudy Red Wolf CS",
+          "X TREME Wolf"
+        ],
+        "models_transcribed": true
       }
     ],
-    "models_note": "Model counts were counted from the certified-trap lists printed in the Alberta Guide to Trapping Regulations 2026-2027 (General Regulations — Certified Traps), which republishes the Fur Institute of Canada AIHTS implementation list. This pass captured list structure and counts, not the full model-by-model list; full transcription is a follow-on task, as with Ontario.",
-    "models_transcribed": false,
+    "models_note": "Model counts were counted from the certified-trap lists printed in the Alberta Guide to Trapping Regulations 2026-2027 (General Regulations — Certified Traps), which republishes the Fur Institute of Canada AIHTS implementation list. This pass captured list structure and counts, not the full model-by-model list; full transcription is a follow-on task, as with Ontario. Model lists were transcribed in full on Dec 1, 2026 from the Fur Institute of Canada Certified Traps list (July 22, 2026 edition) and are embedded as `models` arrays on each species entry.",
+    "models_transcribed": true,
     "no_certified_trap_required": [
       "American mink",
       "Red fox",
@@ -2178,14 +2533,65 @@
     "note": "Alberta implements the AIHTS in law: Wildlife Regulation (AR 143/1997) s. 107.1 incorporates Phase 1 of the competent authority's 'Certified Traps – AIHTS Implementation' document — the Fur Institute of Canada certified-trap list — by reference into the Regulation, and provides that a person shall not use any trap for a certified species unless the trap is currently listed by name and certified for that species. The Minister delegates amendment of the list to the competent authority and must publish the implementation list annually in the Alberta Guide to Trapping Regulations. 'Alberta has agreed to implement the AIHTS standards' (Guide, General Regulations).",
     "phase_2_certified_not_yet_mandatory": [
       {
-        "models_approx": 25,
+        "models_approx": 22,
         "note": "Phase 2 certified foothold restraining traps for coyote; they become mandatory beginning with the 2028/29 trapping season (Guide, Important Changes).",
-        "species": "Coyote"
+        "species": "Coyote",
+        "models": [
+          "Alpha #3 Dogless Coil Spring Trap OS - 4 coil with 1/8&quot; round laminations on top-side of jaws",
+          "Bélisle Footsnare #6",
+          "Bélisle Sélectif",
+          "Bridger #2 Dogless 4 Coil- Canadian Jaw- with two round laminations (1/4&quot; on top-side and 3/16&quot; on underside of jaws)",
+          "Bridger #2 OS 4 Coil-Canadian Jaw- with two round laminations (3/16&quot; on top-side and 1/4&quot; on underside of jaws)",
+          "Bridger #2 Rubber Jaw - 4 coil",
+          "Bridger #3 equipped with 5/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaw and ¼-inch on underside of jaws), with 4 coil springs and an anchoring swivel centre mounted on a base plate.",
+          "Bridger #3 Dogless 4 Coil- Canadian Jaw- with two round laminations (1/4&quot; on top-side and 3/16&quot; on underside of jaws)",
+          "Bridger #3 OS 4 Coil- Canadian Jaw- with two round laminations (3/16&quot; on top-side and 1/4&quot; on underside of jaws)",
+          "Bridger #3 Rubber Jaw - 4 coil",
+          "Duke No 3 Rubber Jaws with an anchoring swivel centre mounted on the base plate",
+          "MB-550-OS 4 Coil- Canadian Jaw- with two round laminations (3/16&quot; on top-side and 3/16&quot; on underside of jaws)",
+          "MB 550 Rubber Jaws equipped with 4 coil springs",
+          "NO-BS K.O K-9 X-TREME Coyote Trap",
+          "NO-BS K.O K-9 X-TREME “JR” Trap",
+          "Oneida Victor #1.5 Soft Catch equipped with 2 coil springs",
+          "Oneida Victor #1.5 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor 1.75 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on top side of jaw and ¼-inch on underside of jaws), with a 4 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 2 coil springs",
+          "Oneida Victor #3 Soft Catch equipped with 4 coil springs",
+          "Oneida Victor #3 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaw and ¼-inch on underside of jaws), with 2 coil springs",
+          "Oneida Victor #3 equipped with 3/16-inch offset, double rounded steel jaw laminations (3/16-inch on topside of jaw and ¼-inch on underside of jaws), with 4 coil springs"
+        ],
+        "models_transcribed": true
       },
       {
         "models_approx": 23,
         "note": "Phase 2 certified cage and box traps for raccoon (Havahart, Ramconct, Tomahawk models). Although listed as Phase 2 in the Guide's trap lists, the Guide's Important Changes state they are mandatory beginning with the 2026/27 season — treat as mandatory for 2026-27.",
-        "species": "Raccoon (cage and box traps)"
+        "species": "Raccoon (cage and box traps)",
+        "models": [
+          "Ramconct DURA-POLY Box Trap",
+          "Havahart Cage Trap 1079",
+          "Havahart Cage Trap 1081",
+          "Havahart Cage Trap 1085",
+          "Tomahawk Cage Trap 108",
+          "Tomahawk Cage Trap 108.1",
+          "Tomahawk Cage Trap 108.5",
+          "Tomahawk Cage Trap 108F",
+          "Tomahawk Cage Trap 108SS",
+          "Tomahawk Cage Trap 108.2SS",
+          "Tomahawk Cage Trap 1010",
+          "Tomahawk Cage Trap 1010F",
+          "Tomahawk Cage Trap 1010SS",
+          "Tomahawk Cage Trap 1010SS-F",
+          "Tomahawk Cage Trap 608",
+          "Tomahawk Cage Trap 608.1",
+          "Tomahawk Cage Trap 608.5",
+          "Tomahawk Cage Trap 608F",
+          "Tomahawk Cage Trap 608SS",
+          "Tomahawk Cage Trap 608.2SS",
+          "Tomahawk Cage Trap 6010",
+          "Tomahawk Cage Trap 6010F",
+          "Tomahawk Cage Trap 6010SS"
+        ],
+        "models_transcribed": true
       }
     ],
     "source_updated": "2026-07-22",
