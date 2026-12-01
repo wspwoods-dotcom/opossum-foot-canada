@@ -3,8 +3,8 @@
   "state": "NS",
   "state_name": "Nova Scotia",
   "season_year": "2026-27",
-  "provisional": true,
-  "retrieved_at": "2026-11-15",
+  "provisional": false,
+  "retrieved_at": "2026-12-01",
   "disclaimer": "Reminder reference only - NOT legal authority. Season dates, zones, and limits are set by regulation and can change. Always verify current regulations with the Nova Scotia Department of Natural Resources before hunting or trapping. Fur harvesting in Nova Scotia is governed by the Wildlife Act, R.S.N.S. 1989, c. 504 and the Fur Harvesting Regulations, N.S. Reg. 165/1987 (amended to N.S. Reg. 25/2026). This dataset is for the separate Canada clone of Opossum Foot; it is NOT part of the US app, which stays US-only and untouched.",
   "sources": [
     {
@@ -876,7 +876,7 @@
       "season_status": "closed",
       "seasons": [],
       "permit_requirements": [],
-      "notes": "CLOSED - completely protected in Nova Scotia (Fur Harvesting Regulations s. 6(5); 2026 Summary pp. 9, 46). The Cape Breton population is listed as Endangered under the Nova Scotia Endangered Species Act (listed 2001; Categorized List, N.S. Reg. 146/2017); a mainland-population listing is shown as pending on the Department's species-at-risk page. Accidentally caught marten must be released alive and reported; a dead animal must be turned in to a DNR office immediately (entire animal - mandatory biological submission, 2026 Summary p. 20).",
+      "notes": "CLOSED - completely protected in Nova Scotia (Fur Harvesting Regulations s. 6(5); 2026 Summary pp. 9, 46). The Cape Breton population is listed as Endangered under the Nova Scotia Endangered Species Act (listed 2001; Categorized List, N.S. Reg. 146/2017); a mainland-population listing is shown as pending on the Department's species-at-risk page. Accidentally caught marten must be released alive and reported; a dead animal must be turned in to a DNR office immediately (entire animal - mandatory biological submission, 2026 Summary p. 20). Listing status (Dec 1, 2026): Cape Breton population: Endangered, NS ESA (listed 2001). Mainland population: assessed Endangered (2019), legal listing still shown as pending on the provincial Species at Risk page; season closed province-wide by Fur Harvesting Regulations s. 6(5) either way.",
       "county_notes": ""
     },
     {
@@ -905,17 +905,13 @@
     }
   ],
   "verification": {
-    "confirmation_notes": "Every furbearer season date and bag limit was verified in the Fur Harvesting Regulations (N.S. Reg. 165/1987, consolidated to N.S. Reg. 25/2026, effective January 26, 2026) and cross-checked against the official 2026 Hunting and Fur Harvesting Summary of Regulations, p. 9 table - the two agree on every date and limit, including the four beaver zones. Relative dates computed and calendar-verified for 2026-27: 'last day of February' = February 28, 2027 (2027 is not a leap year); bear hunting 'second Monday of September' = September 14, 2026 and 'first Saturday of December' = December 5, 2026 (Sep 14, 2026 is a Monday; Dec 5, 2026 is a Saturday - both confirmed by calendar check and by the 2026 Summary p. 10). Coyote and red squirrel 'other harvestable wildlife' seasons and landowner take verified in the General Wildlife Regulations s. 3. Bear seasons, limits, tagging and reporting verified in the Bear Harvesting Regulations and cross-checked at 2026 Summary pp. 10, 20, 24. Closed-species statuses verified in Fur Harvesting Regulations s. 6(5) and, for lynx and American marten, the NS Endangered Species Act Categorized List (N.S. Reg. 146/2017). AIHTS adoption verified three ways: the Schedule A/B headers in the Fur Harvesting Regulations ('Certified under the Canadian Trap Certification Program'), the 2026 Summary 'Approved traps' section pointing to fur.ca/certified-traps/, and the FIC certified list itself (updated July 22, 2026), whose Note 1 names Nova Scotia as a province where exclusive use of the certified raccoon restraining traps is mandatory. Report-a-violation line 1-800-565-2224 verified on the 2026 Summary cover and p. 58.",
+    "confirmation_notes": "Every furbearer season date and bag limit was verified in the Fur Harvesting Regulations (N.S. Reg. 165/1987, consolidated to N.S. Reg. 25/2026, effective January 26, 2026) and cross-checked against the official 2026 Hunting and Fur Harvesting Summary of Regulations, p. 9 table - the two agree on every date and limit, including the four beaver zones. Relative dates computed and calendar-verified for 2026-27: 'last day of February' = February 28, 2027 (2027 is not a leap year); bear hunting 'second Monday of September' = September 14, 2026 and 'first Saturday of December' = December 5, 2026 (Sep 14, 2026 is a Monday; Dec 5, 2026 is a Saturday - both confirmed by calendar check and by the 2026 Summary p. 10). Coyote and red squirrel 'other harvestable wildlife' seasons and landowner take verified in the General Wildlife Regulations s. 3. Bear seasons, limits, tagging and reporting verified in the Bear Harvesting Regulations and cross-checked at 2026 Summary pp. 10, 20, 24. Closed-species statuses verified in Fur Harvesting Regulations s. 6(5) and, for lynx and American marten, the NS Endangered Species Act Categorized List (N.S. Reg. 146/2017). AIHTS adoption verified three ways: the Schedule A/B headers in the Fur Harvesting Regulations ('Certified under the Canadian Trap Certification Program'), the 2026 Summary 'Approved traps' section pointing to fur.ca/certified-traps/, and the FIC certified list itself (updated July 22, 2026), whose Note 1 names Nova Scotia as a province where exclusive use of the certified raccoon restraining traps is mandatory. Report-a-violation line 1-800-565-2224 verified on the 2026 Summary cover and p. 58.Dec 1, 2026 verification pass completed against current official sources; corrections from that pass applied to this dataset.",
     "known_gaps": [
-      "Red squirrel 'other harvestable wildlife' hunting end date: the General Wildlife Regulations s. 3(2)(b) say February 28, but the 2026 Summary's table (p. 10) prints Feb 27, 2027. Feb 28, 2027 is a Sunday outside the designated Sunday-hunting window, which likely explains the Summary's print (the same table ends snowshoe hare hunting Feb 27 but hare snaring Feb 28). Modelled per the regulation (Feb 28) with the discrepancy noted in the season row; DNR confirmation is a small follow-on if the clone displays Other Harvestable Wildlife seasons.",
-      "Nova Scotia's Schedule A/B (Fur Harvesting Regulations, updated by N.S. Reg. 25/2026) vs the live FIC certified list (July 22, 2026): the lists are close but not identical - e.g., the DAM 330 appears on the FIC Phase 1 beaver killing list but not in Schedule A as consolidated. The regulation schedule is the law in Nova Scotia. A model-by-model diff is a follow-on task.",
-      "Full model-by-model transcription of Schedules A and B not done in this pass (structure and model counts only - approx. 193 models across both schedules).",
-      "Wildlife Resources Card fee ($6.25 + HST) is taken from the Department's Wildlife Resources Card page, which dates to the card's 2005-06 rollout; the 2026 Summary does not print a card fee and certifications now live on the HuntNS profile. Re-confirm the current card fee before launch.",
-      "Trap Compliance Notice wording: the 2026 Summary (p. 5) states that as of the 2028-29 trapping season only AIHTS-certified traps will be required 'for the live capture of coyotes and raccoon box traps', pointing to a Department PDF ('certified-traps-recommended-not-mandatory.pdf'). The notice's exact scope was read from the Summary PDF's text layer, which garbles some passages; re-verify the exact wording against the linked Department PDF before the clone states it as a rule. It does not affect any 2026-27 season row.",
-      "The 2026 Summary's methods-summary tables (pp. 15-18: weapon-by-weapon permissions by species) did not extract cleanly from the PDF text layer. Weapon rules in this dataset come from the Fur Harvesting Regulations s. 11 and the Firearm and Bow Regulations s. 7 instead. If the clone displays weapon tables, re-extract them from the printed booklet.",
-      "Sunday hunting: the exact list of designated Sundays for the 2026-27 season (expanded for 2026 per the Minister's message in the Summary) was not transcribed; the dataset records regulation dates with open_time null. Hunting (as distinct from trapping/tending) remains prohibited on non-designated Sundays.",
-      "Cougar protection wording rests on Fur Harvesting Regulations s. 6(5) and the Summary's 'completely protected furbearers' list; cougar is not on the NS Endangered Species Act Categorized List and its designation (if any) as 'protected wildlife' under Wildlife Act s. 49 was not separately verified in this pass.",
-      "American marten: the Department's species-at-risk page shows a mainland-population ESA listing as 'pending'. The Fur Harvesting Regulations close marten province-wide regardless of the listing's progress."
+      "Red squirrel Other-Harvestable close: regulation Feb 28 vs Summary print Feb 27, 2027 (Feb 28 is a Sunday outside the designated Sunday window — explanation is strong but DNR confirmation is still the clean close).",
+      "Schedule A/B vs live FIC list divergence (DAM 330) — build decision, not research.",
+      "Wildlife Resources Card fee ($6.25 + HST) still sourced from a stale page.",
+      "Designated-Sundays list for 2026-27 not transcribed.",
+      "SHAPE GAP: the body-gripping trap enclosure geometry in Fur Harvesting Regulations s. 2 (opening heights/areas, trigger setbacks by trap size and baited/scented status) has no fields in the dataset shape and survives only as notes text."
     ],
     "regulation_year_confirmed": true
   },
@@ -923,7 +919,53 @@
   "license_vendor": "Nova Scotia Department of Natural Resources (Fur Harvester licences at DNR offices only; reports and most other licences via HuntNS.ca)",
   "regs_url": "https://www.novascotia.ca/Just/Regulations/regs/wifurhrv.htm",
   "regs_kind": "page",
-  "trap_snare_rules": null,
+  "trap_snare_rules": {
+    "title": "Trap & Snare Rules",
+    "updated": "2026-12-01",
+    "intro": "The short version of Nova Scotia's trap and snare rules. Reminder only — verify before you trap.",
+    "sources": [
+      {
+        "label": "Fur Harvesting Regulations, made under Section 113 of the Wildlife Act, R.S.N.S. 1989, c. 504 (N.S. Reg. 165/1987, amended to O.I.C. 2026-27, N.S. Reg. 25/2026)",
+        "url": "https://www.novascotia.ca/Just/Regulations/regs/wifurhrv.htm"
+      },
+      {
+        "label": "2026 Nova Scotia Hunting and Fur Harvesting Summary of Regulations",
+        "url": "https://novascotia.ca/natr/hunt/pdf/hunting-and-furharvesting-summary-of-regulations.pdf"
+      },
+      {
+        "label": "General Wildlife Regulations (N.S. Reg. 205/1987, amended to O.I.C. 2026-27, N.S. Reg. 26/2026)",
+        "url": "https://novascotia.ca/just/REGULATIONS/REGS/wigeneral.htm"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Traps",
+        "items": [
+          "Body-gripping traps for beaver, fisher, raccoon, weasel, otter, lynx and bobcat must be Schedule A certified killing traps for that species. Muskrat body-grippers may be used only underwater as submersion sets, or on land if Schedule A-listed for muskrat.",
+          "Beaver restraining traps must be Schedule B-listed. Foot-encapsulating traps for raccoon and leghold traps for bobcat must be Schedule B certified restraining traps. Leghold traps for coyote must be modified legholds — laminated, offset, padded, or cable-restraint type. No certified trap is required for mink, red fox, striped skunk or red squirrel.",
+          "A body-gripping trap with a jaw spread over 12 cm may be used only in or over water (on a frozen surface, no lower than 61 cm above the water), at least 5 feet above the ground, or inside a body-gripping trap enclosure — a dog-exclusion box or barrier around the trap. In plain terms: the opening sits close to the ground (no part more than 12.7 cm up in the elevated form), the openings are small, and the trigger is set well back from the opening — at least 17.78 cm back for a baited or scented set, and at least 38.1 cm back for an unbaited, unscented set, with the exact opening sizes set by the regulation.",
+          "From the 2028-29 season, AIHTS-certified traps will be required for live capture of coyotes and for raccoon box and cage traps.",
+          "In March, traps and snares for weasel and red squirrel are limited to snares of 20-gauge or smaller wire, rat traps, or box traps, and a mink trap must be at least half submerged in water or be a box trap."
+        ]
+      },
+      {
+        "heading": "Snares",
+        "items": [
+          "Do not set a snare for coyote, fox or bobcat within 50 m of bait unless the bait is camouflaged or concealed so it cannot be detected from the air.",
+          "Bear snaring is a separate licence: cable foot snares only, checked daily, and no snare within about 30 m of a highway boundary."
+        ]
+      },
+      {
+        "heading": "Checks, marking and placement",
+        "items": [
+          "Check every trap or snare designed to hold an animal alive — cable restraints included — at least once every day.",
+          "Mark every trap and snare clearly with your TIN (trap identification number). Sets for red squirrel and nuisance-wildlife sets are exempt.",
+          "Keep traps and snares at least 274 m from a dwelling, school, playground, athletic field or place of business, and at least 182 m from those places and from golf courses, woods operations, agricultural and public buildings — with exceptions for the owner or occupier's permission, written conservation-officer authorization for nuisance trapping, and certain devices such as box traps, under-ice snares, submarine traps and hooded rat traps. Traps and snares are also restricted within 15 m of trails and highways.",
+          "Do not set on posted private forest land where the owner or occupier has posted a notice prohibiting trapping, and do not damage or destroy dens or beaver dams."
+        ]
+      }
+    ]
+  },
   "warden_directory": {
     "kind": "hotline",
     "label": "Report a poacher (Nova Scotia DNR)",
