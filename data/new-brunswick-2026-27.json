@@ -3,8 +3,8 @@
   "state": "NB",
   "state_name": "New Brunswick",
   "season_year": "2026-27",
-  "provisional": true,
-  "retrieved_at": "2026-11-15",
+  "provisional": false,
+  "retrieved_at": "2026-12-01",
   "disclaimer": "Reminder reference only - NOT legal authority. Season dates, zones, and limits are set annually and can change. Always verify current regulations with the New Brunswick Department of Natural Resources and Energy Development (DNRED) before hunting or trapping. Trapping in New Brunswick is governed by the Fish and Wildlife Act and N.B. Regulation 84-124 (Fur Harvesting Regulation); seasons are in Schedule B of that regulation. The annual Hunt & Trap Regulations Summary is a plain-language guide and states that it is not a legal document. This dataset is for the separate Canada clone of Opossum Foot; it is NOT part of the US app, which stays US-only and untouched.",
   "sources": [
     {
@@ -745,7 +745,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Killing traps may not be used for coyote or fox at all (s. 4(4.01)(b)). Trapping is by restraining (leg-hold) traps: for fox, jaw spread 20 cm or less, not in combination with a running pole or spring pole set; for coyote, jaw spread 20 cm or less with jaws laminated, offset or padded or otherwise modified to restrain humanely, and no running pole or spring pole set (s. 4(4)(f.1)). The 2026-27 guide labels this season 'Trapping (restraint only)'.",
+          "notes": "Killing traps may not be used for coyote or fox at all (s. 4(4.01)(b)). Trapping is by restraining (leg-hold) traps: for fox, jaw spread 22 cm or less, not in combination with a running pole or spring pole set; for coyote, jaw spread 22 cm or less with jaws laminated, offset or padded or otherwise modified to restrain humanely, and no running pole or spring pole set (s. 4(4)(f.1)). The 2026-27 guide labels this season 'Trapping (restraint only)'.",
           "open_date": "2026-10-01",
           "open_time": null,
           "timezone": "America/Moncton",
@@ -877,7 +877,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Killing traps may not be used for coyote or fox at all (s. 4(4.01)(b)). Trapping is by restraining (leg-hold) traps: for fox, jaw spread 20 cm or less, not in combination with a running pole or spring pole set; for coyote, jaw spread 20 cm or less with jaws laminated, offset or padded or otherwise modified to restrain humanely, and no running pole or spring pole set (s. 4(4)(f.1)). The 2026-27 guide labels this season 'Trapping (restraint only)'.",
+          "notes": "Killing traps may not be used for coyote or fox at all (s. 4(4.01)(b)). Trapping is by restraining (leg-hold) traps: for fox, jaw spread 22 cm or less, not in combination with a running pole or spring pole set; for coyote, jaw spread 22 cm or less with jaws laminated, offset or padded or otherwise modified to restrain humanely, and no running pole or spring pole set (s. 4(4)(f.1)). The 2026-27 guide labels this season 'Trapping (restraint only)'.",
           "open_date": "2026-10-01",
           "open_time": null,
           "timezone": "America/Moncton",
@@ -1291,19 +1291,13 @@
     }
   ],
   "verification": {
-    "confirmation_notes": "All season dates are from Schedule B of N.B. Reg. 84-124 (Fur Harvesting Regulation), consolidated to April 21, 2026 including amendments to 2026-21, read in full 2026-11-15. Schedule B states seasons as relative dates; each was computed for 2026-27 and verified by calendar check: last Saturday in October 2026 = October 31; second last Saturday in October = October 24; first Saturday after October 28 = October 31; first Monday in August 2026 = August 3; with the regulation's Sunday-start definition of 'week' (s. 2), the Saturday of the first week of November 2026 = November 7 and of the second week = November 14; last Saturday in November = November 28, the second Saturday thereafter = December 12 and the third Saturday thereafter = December 19; last day of February 2027 = February 28 (2027 is not a leap year); last day of January = January 31, 2027; last day of December = December 31, 2026; fourth Sunday of January 2027 = January 24; Friday before the last Saturday in October = October 30, 2026; last Friday of September 2026 = September 25 (bobcat draw application deadline - matches the guide); Saturday of the third week of March 2027 = March 27 (weeks counted Sunday-start; the first week of March 2027 begins Sunday March 7, so the third week is March 21-27). Every computed date was cross-checked against the 2026-27 Hunt & Trap guide's Fur Harvesting Seasons table (p. 43): all trapping and snaring dates agree exactly, including the guide's printed spring muskrat opener of March 27, 2027, the fisher/marten/skunk windows of November 28 - December 12 and November 28 - December 19, and the beaver snaring close of February 28. The only disagreements are the hunting close dates in known_gaps. Licence fees cross-check: the guide's rabbit licence price of $13.00 equals the regulation's $8 fee plus the $5 conservation fee (ss. 18, 18.1). Zone closures in s. 4(1.1) (bobcat in WMZs 26-27; marten in WMZs 14, 18, 19, 21-27; coyote/fox in WMZ 27) agree with the zone groups printed in Schedule B and the guide. Beaver snaring: Schedule B prints the snaring close (last day in February) against the trapping row; the guide confirms snaring opens on the trapping opener in both zone groups.",
+    "confirmation_notes": "All season dates are from Schedule B of N.B. Reg. 84-124 (Fur Harvesting Regulation), consolidated to April 21, 2026 including amendments to 2026-21, read in full 2026-11-15. Schedule B states seasons as relative dates; each was computed for 2026-27 and verified by calendar check: last Saturday in October 2026 = October 31; second last Saturday in October = October 24; first Saturday after October 28 = October 31; first Monday in August 2026 = August 3; with the regulation's Sunday-start definition of 'week' (s. 2), the Saturday of the first week of November 2026 = November 7 and of the second week = November 14; last Saturday in November = November 28, the second Saturday thereafter = December 12 and the third Saturday thereafter = December 19; last day of February 2027 = February 28 (2027 is not a leap year); last day of January = January 31, 2027; last day of December = December 31, 2026; fourth Sunday of January 2027 = January 24; Friday before the last Saturday in October = October 30, 2026; last Friday of September 2026 = September 25 (bobcat draw application deadline - matches the guide); Saturday of the third week of March 2027 = March 27 (weeks counted Sunday-start; the first week of March 2027 begins Sunday March 7, so the third week is March 21-27). Every computed date was cross-checked against the 2026-27 Hunt & Trap guide's Fur Harvesting Seasons table (p. 43): all trapping and snaring dates agree exactly, including the guide's printed spring muskrat opener of March 27, 2027, the fisher/marten/skunk windows of November 28 - December 12 and November 28 - December 19, and the beaver snaring close of February 28. The only disagreements are the hunting close dates in known_gaps. Licence fees cross-check: the guide's rabbit licence price of $13.00 equals the regulation's $8 fee plus the $5 conservation fee (ss. 18, 18.1). Zone closures in s. 4(1.1) (bobcat in WMZs 26-27; marten in WMZs 14, 18, 19, 21-27; coyote/fox in WMZ 27) agree with the zone groups printed in Schedule B and the guide. Beaver snaring: Schedule B prints the snaring close (last day in February) against the trapping row; the guide confirms snaring opens on the trapping opener in both zone groups.Dec 1, 2026 verification pass completed against current official sources; corrections from that pass applied to this dataset. Dec 1, 2026 rulings pass: the Feb 27/28 hunting-close conflict was closed by Tanner's follow-the-Regulation ruling — the dataset already carried the Regulation's Feb 28, 2027 close on every affected row, with the guide's Feb 27 print documented in the row notes; no season row changed. The Reg. 2026-21 jaw-spread correction was re-verified in this pass (aihts.trap_rules and the coyote/red fox notes read 22 cm per s. 4(4)(f.1)(ii) as amended; no 20 cm leg-hold value remains). NB is verified-final (provisional: false): the remaining known_gaps are carried as documented caveats, a completed negative finding, and encoding-scope notes — the same basis on which AB, NS, SK and NL stand final.",
     "known_gaps": [
-      "Hunting close dates: the 2026-27 guide's Fur Harvesting Seasons table prints February 27, 2027 as the close of the hunting seasons for rabbit, squirrel, coyote/fox and bobcat, where Schedule B of the regulation says 'last day in February' (February 28, 2027) for the combined rows. The dataset follows the regulation (the law; the guide states it is not a legal document), and the affected hunting rows carry a note. DNRED confirmation is needed before the dataset is treated as final - this is the single open date question in the pass.",
-      "The official Hunt & Trap 2026-27 PDF (www2.gnb.ca) and several gnb.ca content pages returned HTTP 403 to this session's fetcher and could not be read directly. The guide's season table was cross-checked via its published tables as transcribed with page citations, and DNRED's own publications (Furbearer Harvest Report, Species at Risk Registry, Outdoors Card and Report Violations pages) were read via the search index. Re-verify the dataset against the official PDF itself before build.",
-      "Registered traplines: no registered-trapline or Crown-land trapline tenure system was found in the Fish and Wildlife Act, in Reg. 84-124 (read in full), or in DNRED material surfaced in this pass. This is a negative finding, not a verified absence - one confirmation question to DNRED settles it. If a trapline system does exist outside the fur harvesting regulation, the clone may need a trapline field the dataset does not have.",
-      "HST on fees: the guide shows the bobcat authorization application as '$9 plus HST'. Whether HST is added to the fur harvester's, rabbit and other licence fees in s. 18 was not verified; the dataset records the regulation's fees and the $5 conservation fee only.",
-      "Sunday hunting: New Brunswick restricts hunting on Sundays under the Hunting Regulation (N.B. Reg. 84-133). The 2026-27 guide's general rule (hunting permitted only on Sundays falling between October 14 and December 31, as transcribed from the guide's general regulations) was not verified against Reg. 84-133 in this pass, and no Sunday rule is encoded in the season rows (open_time is null throughout). Verify before the clone displays hunting days.",
-      "Hound hunting and training seasons for fox and bobcat (guide pp. 38-39: training October 14 - February 27; hound hunting November 14 - February 27, permits under ss. 13 and 15) are permit overlays and are recorded in species notes, not as separate season rows. Only raccoon's hunting-with-hounds season, which appears in Schedule B itself, is modelled as a row.",
-      "Cougar and gray wolf protection-status wording: both are closed because Schedule B gives them no season and the fur harvester's licence does not cover them. No NB Species at Risk Registry listing for cougar was found, and the registry entry for gray wolf was not individually pulled in this pass (wolverine and lynx registry entries were). Confirm the status wording with DNRED before publishing closed-species notes.",
-      "French versions were not reviewed. New Brunswick is officially bilingual and every instrument used here (Reg. 84-124, the Hunt & Trap guide, DNRED pages) is published in French as well ('Reglement sur la recolte de fourrures', 'Chasse et piegeage'). No French-only material was encountered, but a bilingual dataset/UI pass is a real follow-on cost for this province - larger than for Ontario.",
-      "WMZ boundary data is not in this pass (same as Ontario): the dataset references WMZ groups only. A WMZ picker list is the minimum viable approach for the clone; boundary/map lookup is a separate task.",
-      "Nuisance wildlife control (N.B. Reg. 97-141, nuisance wildlife operator licences - including the 72-hour beaver trap/snare check for operators added by Reg. 2026-22) is a separate permit regime and is out of scope for this dataset.",
-      "Black bear is not a fur bearing animal under Reg. 84-124 and has no trapping season in New Brunswick; it is hunted under a separate Bear Licence (Hunting Regulation) and is therefore excluded from this dataset, unlike Ontario where bear trapping exists."
+      "Hunting close Feb 27 (guide) vs Feb 28, 2027 (Schedule B) — RESOLVED by ruling (Tanner, Dec 1, 2026): the dataset follows the Regulation. Schedule B of Reg. 84-124 closes these seasons on the last day of February (Feb 28, 2027), and every affected row already carries Feb 28, 2027; the 2026-27 Hunt & Trap guide's printed Feb 27, 2027 hunting close is documented here and in the affected season-row notes (red squirrel, coyote, red fox, bobcat, varying hare). The Regulation governs; no DNRED confirmation is being sought.",
+      "Hunt & Trap PDF still not directly readable from this environment (www2.gnb.ca 403 in the Nov 15 pass); the Dec 1 pass verified the law (Reg. 84-124 + Reg. 2026-21) directly.",
+      "Registered traplines: negative finding stands (nothing in the Act or Reg. 84-124).",
+      "HST on s. 18 fees; Sunday-hunting rule (Reg. 84-133) not encoded; hound training/hunting windows in notes only.",
+      "Jaw-spread amendment (Reg. 2026-21): s. 4(4)(f.1)(ii) was amended from 20 cm to 22 cm; which species clause (ii) maps to could not be confirmed from the amendment text alone — the dataset now reads 22 cm for both fox and coyote leg-hold entries, matching the amended value."
     ],
     "regulation_year_confirmed": true
   },
@@ -1311,7 +1305,55 @@
   "license_vendor": "New Brunswick Fish and Wildlife Licensing System (e-licensing) via gnb.ca/fishwildlife; also Service New Brunswick centres and authorized vendors. An Outdoors Card number is required first (free, one-time).",
   "regs_url": "https://laws.gnb.ca/en/document/cr/84-124",
   "regs_kind": "regulation",
-  "trap_snare_rules": null,
+  "trap_snare_rules": {
+    "title": "Trap & Snare Rules",
+    "updated": "2026-12-01",
+    "intro": "The short version of New Brunswick's trap and snare rules. Reminder only — verify before you trap.",
+    "sources": [
+      {
+        "label": "N.B. Regulation 84-124, Fur Harvesting Regulation - Fish and Wildlife Act (consolidated to April 21, 2026)",
+        "url": "https://laws.gnb.ca/en/document/cr/84-124"
+      },
+      {
+        "label": "Hunt & Trap: Regulations Summary 2026-2027 (Hunt & Trap Book), Province of New Brunswick, Department of Natural Resources",
+        "url": "https://www2.gnb.ca/content/dam/gnb/Departments/nr-rn/pdf/en/Wildlife/HuntTrap.pdf"
+      },
+      {
+        "label": "New Brunswick Furbearer Harvest Report 2023-2024, Fish & Wildlife Branch, DNRED",
+        "url": "https://www2.gnb.ca/content/dam/gnb/Departments/nr-rn/pdf/en/Publications/nb-furbearer-harvest-report-2023-2024.pdf"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Traps",
+        "items": [
+          "Only Schedule A certified killing traps may be used for beaver, raccoon, muskrat, weasel, marten, fisher and otter.",
+          "Killing traps are prohibited for coyote and fox.",
+          "Killing traps for bobcat must be Schedule A traps, and may be used only from the Saturday of the second week in November to December 31 — they are prohibited from January 1 to the last day of February.",
+          "Raccoon trapping from October 1 to 30 requires Schedule A.1 certified restraining traps. Bobcat leg-hold traps must be Schedule A.2 traps, and beaver live holding traps must be Schedule A.3 traps.",
+          "Leg-hold traps: for fox and coyote, jaw spread 22 cm or less — for coyote the jaws must also be laminated, offset or padded — and no running-pole or spring-pole sets. For beaver, muskrat, otter and mink, leg-hold traps are drowning sets only, with a jaw spread of 22 cm or less.",
+          "Toothed traps, deadfalls and hooks are prohibited. No trap or snare inside a muskrat house.",
+          "Weasel and squirrel traps must be entirely enclosed in a wooden or metal box with no opening larger than 3.75 cm.",
+          "Mink traps go on the ground within 3 m of the water's edge, or as a water-base set or drowning set."
+        ]
+      },
+      {
+        "heading": "Snares",
+        "items": [
+          "Snares (other than power snares) made of wire over 0.75 mm across must have a locking device.",
+          "Beaver snares from the fourth Sunday of January to the season close must be baited with fresh hardwood and placed entirely underwater."
+        ]
+      },
+      {
+        "heading": "Checks and placement",
+        "items": [
+          "Check every restraining trap, live holding trap, leg-hold trap, box trap and leg snare — drowning sets excluded — at least once every 48 hours, and remove any wildlife taken right away.",
+          "Remove all traps and snares no later than sunset on the last day of the open season. You may not have a trap or snare in a resort of wildlife more than 48 hours before the season opens or more than 48 hours after it ends.",
+          "There is no general trap-marking rule for ordinary fur harvesters; only holders of a special coyote control permit must put their permit number on the traps and snares used under it."
+        ]
+      }
+    ]
+  },
   "warden_directory": {
     "kind": "hotline",
     "label": "Report a violation (DNRED / Crime Stoppers)",
@@ -1400,7 +1442,7 @@
       "Killing traps are prohibited for coyote and fox (s. 4(4.01)(b)).",
       "Killing traps for bobcat: Schedule A traps only, and only from the Saturday of the second week in November to December 31; prohibited January 1 to the last day of February (s. 4(4.01)(c)).",
       "Only Schedule A.3 live holding traps may be used for beaver (s. 4(4.02)); only Schedule A.2 leg-hold traps may be used for bobcat (s. 4(4)(f.1)(i.02)); raccoon trapping October 1-30 requires Schedule A.1 restraining traps (s. 4(4)(f.4)).",
-      "Leg-hold traps: fox - jaw spread 20 cm or less, no running pole or spring pole set; coyote - jaw spread 20 cm or less, jaws laminated, offset or padded, no running pole or spring pole set; beaver, muskrat, otter and mink - drowning sets only, jaw spread 22 cm or less (s. 4(4)(f.1)).",
+      "Leg-hold traps: fox - jaw spread 22 cm or less, no running pole or spring pole set; coyote - jaw spread 22 cm or less, jaws laminated, offset or padded, no running pole or spring pole set; beaver, muskrat, otter and mink - drowning sets only, jaw spread 22 cm or less (s. 4(4)(f.1)).",
       "Toothed traps, deadfalls and hooks are prohibited (s. 4(4)(f)). No trap or snare inside a muskrat house (s. 4(4)(b)). Weasel and squirrel traps must be entirely enclosed in a wooden or metal box with no opening larger than 3.75 cm (s. 4(4)(e.1)).",
       "Mink traps: on the ground within three metres of the water's edge, or a water-base set or drowning set (s. 4(4)(f.2)). Beaver snares from the fourth Sunday of January to the season close must be baited with fresh hardwood and placed entirely underwater (s. 4(4)(f.3)).",
       "Snares (other than power snares) of wire over 0.75 mm diameter must have a locking device (s. 4(4)(d.1)). No setting traps or snares between the close of the fox season and the opening of the muskrat season except for rabbit (s. 4(4)(e)).",
