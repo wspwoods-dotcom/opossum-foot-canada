@@ -169,6 +169,10 @@ button, .btn {
    the regulations link keeps the yellow. */
 #seasons-warden { background: #6e2f28; color: #f5cf7a; }
 #seasons-warden .dim { color: #f5cf7a; }
+/* Canada conversion (2026-12-01): the report button carries the
+   province's report line + phone number under its label (the pack's
+   warden_directory.note) — readable case, not the button's all-caps. */
+#seasons-warden .warden-note { display: block; text-transform: none; font-weight: 400; font-size: 14px; line-height: 1.35; margin-top: 4px; }
 .btn-danger { background: #3a1f1b; color: #f0a49c; border: 1px solid #6e2f28; }
 .btn-small { min-height: 44px; font-size: 15px; padding: 8px 14px; width: auto; }
 button:disabled { opacity: .45; }
