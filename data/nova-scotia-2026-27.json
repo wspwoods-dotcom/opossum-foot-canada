@@ -204,7 +204,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "Certified body-gripping (Schedule A) or restraining (Schedule B) traps required. It is an offence to damage or disturb a beaver dam or lodge except as authorized. Pelt possession Nov 1 - Apr 15 under a Fur Harvester's Licence, or as registered 'kept' in the Fur Harvester Report.",
       "county_notes": ""
@@ -243,7 +243,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "No bag limit. Submarine traps are a standard muskrat set in Nova Scotia.",
       "county_notes": ""
@@ -282,7 +282,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "American mink. No bag limit; no AIHTS-certified trap requirement in Nova Scotia.",
       "county_notes": ""
@@ -321,7 +321,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "MANDATORY TURN-IN SPECIES in 2026-27: the whole skinned carcass must be turned in to a local DNR office and the pelt exhibited for stamping, declaring WRC number, date and location of capture and method of kill (Fur Harvesting Regulations s. 10; 2026 Summary pp. 20-21, 56). A Round Permit is required to sell an otter in the round. The dried pelt must be DNR-stamped before it can be sold to a furbuyer. Otter is CITES-listed; exporting out of Canada requires a CITES Export Permit.",
       "county_notes": ""
@@ -384,7 +384,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "The regulations set one season for 'weasel', covering the long-tailed weasel and the short-tailed weasel (ermine) found in Nova Scotia. No bag limit.",
       "county_notes": ""
@@ -447,7 +447,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "Bag limit 5 per licence - the only furbearer besides beaver and bear with a bag limit in Nova Scotia. Bobcat is CITES-listed; exporting out of Canada requires a CITES Export Permit.",
       "county_notes": ""
@@ -510,7 +510,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "No bag limit. Pelt possession Oct 15 - Apr 15 under a Fur Harvester's Licence, or as registered 'kept'. Voluntary coyote/fox carcass collection for disease monitoring ran fall 2024 - winter 2026 (2026 Summary p. 48).",
       "county_notes": ""
@@ -573,7 +573,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "Classed as 'Other Harvestable Wildlife' in Nova Scotia along with coyote and red squirrel. No certified trap required.",
       "county_notes": ""
@@ -645,7 +645,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "hunting",
-          "notes": "Red squirrel is also 'other harvestable wildlife' huntable with only a Wildlife Habitat Stamp (base licence), Nov 1 - Feb 28 (General Wildlife Regulations s. 3(2)(b)). The 2026 Summary's Other Harvestable Wildlife table (p. 10) prints the end date as Feb 27, 2027 - Feb 28, 2027 is a Sunday, outside the designated Sunday-hunting window; the regulation date (Feb 28) is shown here.",
+          "notes": "Red squirrel is also 'other harvestable wildlife' huntable with only a Wildlife Habitat Stamp (base licence), Nov 1 - Feb 28 (General Wildlife Regulations s. 3(2)(b)). The regulation end date is Feb 28; the 2026 summary prints Feb 27 because Feb 28, 2027 is a Sunday, outside the designated Sunday-hunting window.",
           "open_date": "2026-11-01",
           "open_time": null,
           "timezone": "America/Halifax",
@@ -660,9 +660,9 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
-      "notes": "Classed as 'Other Harvestable Wildlife' as well as a fur-bearing animal - two licence bases apply (see season rows). Pelts may be possessed year-round. No certified trap required.",
+      "notes": "Classed as 'Other Harvestable Wildlife' as well as a fur-bearing animal - two licence bases apply (see the seasons below). Pelts may be possessed year-round. No certified trap required.",
       "county_notes": ""
     },
     {
@@ -723,7 +723,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "No bag limit. Pelts may be possessed year-round without a permit. As of the 2028-29 trapping season, AIHTS-certified traps will be required for the live capture of coyotes (2026 Summary, Trap Compliance Notice, p. 5) - Phase 2 of the national AIHTS implementation; not yet mandatory in 2026-27.",
       "county_notes": ""
@@ -786,7 +786,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "No bag limit. Pelt possession Oct 15 - Apr 15. As of the 2028-29 trapping season, AIHTS-certified traps will be required for raccoon box traps (2026 Summary, Trap Compliance Notice, p. 5); certified restraining (foot-encapsulating) traps are already mandatory for raccoon foothold sets.",
       "county_notes": ""
@@ -849,8 +849,8 @@
         }
       ],
       "permit_requirements": [
-        "bear_hunting_licence",
-        "bear_snaring_licence"
+        "Bear hunting licence",
+        "Bear snaring licence"
       ],
       "notes": "Bear gallbladders must be sealed with a permanently attached locking seal before sale or export (seal $6.22 + HST at DNR offices). Exporting bear or bear parts out of Canada may require a CITES Export Permit. In Moose Management Zones 2, 3 and 4 (Cape Breton), possession/use of rifles, shotguns and muzzleloaders for bear hunting is prohibited Sep 14 - Oct 11, 2026 by Ministerial Order; bear hunting there may be done by trapping, snaring or crossbow.",
       "county_notes": ""
@@ -864,7 +864,7 @@
       "season_status": "closed",
       "seasons": [],
       "permit_requirements": [],
-      "notes": "CLOSED - no open season. 'No person shall at any time take, hunt, kill, trap or snare or possess a lynx, fisher, cougar or marten' (Fur Harvesting Regulations s. 6(5)); the 2026 Summary (p. 9) lists LYNX, MARTEN and FISHER as 'Closed season'. Exception: a licensed fur harvester may keep the pelt of ONE fisher taken accidentally in a trap lawfully set for another species, but the whole skinned carcass must be turned in to a DNR office and the pelt stamped (s. 6(6); s. 10; 2026 Summary pp. 9, 21, 56). Fisher is a mandatory carcass-submission species in 2026-27 for this reason. Note: the Summary's licensing section (p. 46) still lists fisher among 'harvestable furbearers' for licence purposes - the season is closed regardless.",
+      "notes": "CLOSED - no open season. 'No person shall at any time take, hunt, kill, trap or snare or possess a lynx, fisher, cougar or marten' (Fur Harvesting Regulations s. 6(5)); the 2026 Summary (p. 9) lists LYNX, MARTEN and FISHER as 'Closed season'. Exception: a licensed fur harvester may keep the pelt of ONE fisher taken accidentally in a trap lawfully set for another species, but the whole skinned carcass must be turned in to a DNR office and the pelt stamped (s. 6(6); s. 10; 2026 Summary pp. 9, 21, 56). Fisher is a mandatory carcass-submission species in 2026-27 for this reason. Note: fisher still appears among 'harvestable furbearers' in the licensing section — the season is closed regardless.",
       "county_notes": ""
     },
     {
