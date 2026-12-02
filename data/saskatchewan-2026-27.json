@@ -116,7 +116,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "No certified body-gripping trap is required for badger under s. 24(2)(k), but badger is one of the 12 AIHTS species; certified restraining traps exist for it. A landowner or occupant may kill a badger without a licence to protect property on their land (s. 6.2(4)).",
       "county_notes": ""
@@ -203,9 +203,9 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
-      "notes": "Black bear is 'big game' in Saskatchewan (The Wildlife Regulations, 1981, s. 2(d)). The rows above are the fur-licence trapping seasons; black bear hunting under a big game licence has its own seasons in The Open Seasons Game Regulations, 2009, which are not covered here. A CITES permit is required to ship bear pelts or parts across international borders.",
+      "notes": "Black bear is 'big game' in Saskatchewan (The Wildlife Regulations, 1981, s. 2(d)). The seasons shown are the fur-licence trapping seasons; black bear hunting under a big game licence has its own seasons in The Open Seasons Game Regulations, 2009. A CITES permit is required to ship bear pelts or parts across international borders.",
       "county_notes": ""
     },
     {
@@ -242,7 +242,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "Certified body-gripping trap required (The Wildlife Regulations, 1981, s. 24(2)(k)). 'Certified trap' means a body-gripping trap on the Fur Institute of Canada list of quick-kill traps certified under the Agreement on International Humane Trapping Standards (The Wildlife Regulations, 1981, s. 2(h.12)). Foot-hold traps set in water for beaver must be set so the animal drowns when caught (s. 24(2)(c)). No person shall shoot a beaver in the southern fur conservation area without the permission of the owner or occupant of the land (s. 25(1)). In rural municipalities that have passed an open-season bylaw, beavers may be hunted without a licence (s. 4(2)); a fur licence is still required to sell the pelts.",
       "county_notes": ""
@@ -281,7 +281,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "Certified body-gripping trap required (The Wildlife Regulations, 1981, s. 24(2)(k)). 'Certified trap' means a body-gripping trap on the Fur Institute of Canada list of quick-kill traps certified under the Agreement on International Humane Trapping Standards (The Wildlife Regulations, 1981, s. 2(h.12)). A CITES permit is required to ship bobcat pelts or parts across international borders.",
       "county_notes": ""
@@ -320,8 +320,8 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence",
-        "cougar_possession_permit"
+        "Fur licence",
+        "Cougar possession permit"
       ],
       "notes": "Anyone who kills a cougar under a fur licence or a special permit must immediately apply to a wildlife officer for a permit authorizing possession and present the cougar for inspection; the officer may seal or mark it, and the seal or mark must be maintained permanently (s. 31.21). No cougar pelt or part may be sold without that permit (s. 32(1.2)).",
       "county_notes": ""
@@ -384,7 +384,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "A Saskatchewan resident may hunt coyotes with a firearm in the southern fur conservation area without any licence (s. 32(3); see also s. 36(5)). A fur licence is required to trap or snare coyotes anywhere, and to sell coyote pelts. Rural municipalities may run coyote harvest incentive (bounty) programs; check the local RM office for current programs.",
       "county_notes": ""
@@ -423,7 +423,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "Certified body-gripping trap required (The Wildlife Regulations, 1981, s. 24(2)(k)). 'Certified trap' means a body-gripping trap on the Fur Institute of Canada list of quick-kill traps certified under the Agreement on International Humane Trapping Standards (The Wildlife Regulations, 1981, s. 2(h.12)).",
       "county_notes": ""
@@ -462,7 +462,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "Season covers red, silver and cross colour phases (ministry Fur Program summary). No certified body-gripping trap is required for red fox under s. 24(2)(k).",
       "county_notes": ""
@@ -501,7 +501,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "No certified body-gripping trap is required for Arctic fox under s. 24(2)(k).",
       "county_notes": ""
@@ -540,7 +540,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "Certified body-gripping trap required (The Wildlife Regulations, 1981, s. 24(2)(k)). 'Certified trap' means a body-gripping trap on the Fur Institute of Canada list of quick-kill traps certified under the Agreement on International Humane Trapping Standards (The Wildlife Regulations, 1981, s. 2(h.12)). A CITES permit is required to ship lynx pelts or parts across international borders.",
       "county_notes": ""
@@ -579,7 +579,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "Certified body-gripping trap required (The Wildlife Regulations, 1981, s. 24(2)(k)). 'Certified trap' means a body-gripping trap on the Fur Institute of Canada list of quick-kill traps certified under the Agreement on International Humane Trapping Standards (The Wildlife Regulations, 1981, s. 2(h.12)).",
       "county_notes": ""
@@ -618,7 +618,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "No certified body-gripping trap is required for mink under s. 24(2)(k). Foot-hold traps set in water for mink must be set so the animal drowns when caught (s. 24(2)(c)).",
       "county_notes": ""
@@ -657,7 +657,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "Certified body-gripping trap required (The Wildlife Regulations, 1981, s. 24(2)(k)). 'Certified trap' means a body-gripping trap on the Fur Institute of Canada list of quick-kill traps certified under the Agreement on International Humane Trapping Standards (The Wildlife Regulations, 1981, s. 2(h.12)). The Fur Institute of Canada list includes 'any jaw-type killing trap' for muskrat. Foot-hold traps set in water for muskrat must be set so the animal drowns when caught (s. 24(2)(c)).",
       "county_notes": ""
@@ -696,7 +696,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "Certified body-gripping trap required (The Wildlife Regulations, 1981, s. 24(2)(k)). 'Certified trap' means a body-gripping trap on the Fur Institute of Canada list of quick-kill traps certified under the Agreement on International Humane Trapping Standards (The Wildlife Regulations, 1981, s. 2(h.12)). Foot-hold traps set in water for otter must be set so the animal drowns when caught (s. 24(2)(c)). A CITES permit is required to ship otter pelts or parts across international borders.",
       "county_notes": ""
@@ -735,7 +735,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "The regulation says 'squirrel' without qualification; red squirrel is the trapped species. Red squirrels are excluded from the unprotected rodentia in s. 4(1)(e), so they may only be taken in this season. Snares for squirrels (and rabbits) do not require the snare licence (s. 24(1)(a)). No certified body-gripping trap is required for squirrel under s. 24(2)(k).",
       "county_notes": ""
@@ -774,7 +774,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "The seasons regulation says 'weasel'; ermine (short-tailed weasel), least weasel and long-tailed weasel are the three weasels in the province. Certified body-gripping trap required (The Wildlife Regulations, 1981, s. 24(2)(k)). 'Certified trap' means a body-gripping trap on the Fur Institute of Canada list of quick-kill traps certified under the Agreement on International Humane Trapping Standards (The Wildlife Regulations, 1981, s. 2(h.12)).",
       "county_notes": ""
@@ -813,7 +813,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "The seasons regulation says 'weasel'; see Ermine entry. Certified body-gripping trap required (The Wildlife Regulations, 1981, s. 24(2)(k)). 'Certified trap' means a body-gripping trap on the Fur Institute of Canada list of quick-kill traps certified under the Agreement on International Humane Trapping Standards (The Wildlife Regulations, 1981, s. 2(h.12)).",
       "county_notes": ""
@@ -852,7 +852,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "The seasons regulation says 'weasel'; see Ermine entry. Also given as Mustela frenata in older references. Certified body-gripping trap required (The Wildlife Regulations, 1981, s. 24(2)(k)). 'Certified trap' means a body-gripping trap on the Fur Institute of Canada list of quick-kill traps certified under the Agreement on International Humane Trapping Standards (The Wildlife Regulations, 1981, s. 2(h.12)).",
       "county_notes": ""
@@ -891,7 +891,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "Wolf is 'big game' in Saskatchewan (The Wildlife Regulations, 1981, s. 2(d)). This row is the fur-licence trapping season; wolf hunting under a big game Wolf Licence has its own seasons in The Open Seasons Game Regulations, 2009, which are not covered here. A CITES permit is required to ship wolf pelts or parts across international borders. The ministry's Wolf Management Area program lets participating rural municipalities designate residents who may kill wolves without a licence at any time on lands where they have permission (a fur licence is still required to sell the pelts).",
       "county_notes": ""
@@ -930,7 +930,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_licence"
+        "Fur licence"
       ],
       "notes": "No certified body-gripping trap is required for wolverine under s. 24(2)(k); wolverine is not among the species addressed under AIHTS in Saskatchewan (ministry Fur Program summary). COSEWIC lists wolverine as Special Concern.",
       "county_notes": ""
