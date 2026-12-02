@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = 'Reminder only — always verify with your provincial or territorial agency and local ordinances.';
-var APP_VERSION = 'beta 0.1 · build 2026-12-01-ca6';
+var APP_VERSION = 'beta 0.1 · build 2026-12-01-ca7';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -8289,7 +8289,32 @@ function revealFirstMatch(input, row) {
   }
 }
 
+/* ca7 (2026-12-01): every Seasons render starts from a CLEAN stack. ca6
+   shipped New Brunswick's "Deadlines & Permits" card under Nunavut
+   because the no-published-seasons path returned before
+   renderSeasonsDeadlines ran and nothing cleared the previous
+   jurisdiction's boxes. Each renderer below re-fills its own box. */
+function resetSeasonsStack() {
+  var dis = $('seasons-disclaimer');
+  if (dis) dis.innerHTML = '';
+  var w = $('seasons-warden');
+  if (w) { w.hidden = true; w.removeAttribute('href'); w.innerHTML = ''; }
+  var regs = $('seasons-regs');
+  if (regs) { regs.hidden = true; regs.removeAttribute('href'); regs.innerHTML = ''; }
+  var rules = $('seasons-rules');
+  if (rules) { rules.hidden = true; rules.innerHTML = ''; }
+  var gap = $('seasons-gap');
+  if (gap) { gap.hidden = true; gap.innerHTML = ''; }
+  var note = $('seasons-nu-note');
+  if (note) { note.hidden = true; note.innerHTML = ''; }
+  var dl = $('seasons-deadlines');
+  if (dl) { dl.hidden = true; dl.innerHTML = ''; }
+  var list = $('seasons-list');
+  if (list) list.innerHTML = '';
+}
+
 function renderSeasons(filter) {
+  resetSeasonsStack();
   var d = stateData();
   var entry = stateEntry(activeStateCode());
   if (!d) {
@@ -8341,6 +8366,13 @@ function renderSeasonsList(filter) {
     $('seasons-list').innerHTML = '<p class="dim">No season data loaded.</p>';
     return;
   }
+  /* ca7: a jurisdiction with no published seasons (Nunavut) keeps an
+     empty list even when the search box fires this renderer directly. */
+  if (d.seasons_status === 'no_published_trapping_seasons') {
+    $('seasons-list').innerHTML = '';
+    holdListHeight($('seasons-list'), false);
+    return;
+  }
   var q = (filter || '').toLowerCase();
   var list = sortSpeciesAlpha(stateSpecies().filter(function (sp) {
     return !q || sp.common_name.toLowerCase().indexOf(q) !== -1;
@@ -8375,7 +8407,13 @@ function renderSeasonsCompliance(d) {
        Canada conversion (2026-12-01): the directory note rides under the
        label — it carries the report line's phone number, which is the
        point of the button. The button stays a plain external link. */
-    wl.innerHTML = esc(wd.label) + (wd.note ? '<span class="warden-note">' + esc(wd.note) + '</span>' : '');
+    /* ca7 (2026-12-01): the label gets its own span and the button lays
+       out as a column (see #seasons-warden CSS) — as a bare text node
+       beside the block note in a flex row, a long label (Nunavut's
+       department title) rendered as a giant side label. The pack now
+       carries a short report label for NU; this keeps every
+       jurisdiction's card uniform: short label, note as body text. */
+    wl.innerHTML = '<span class="warden-label">' + esc(wd.label) + '</span>' + (wd.note ? '<span class="warden-note">' + esc(wd.note) + '</span>' : '');
   } else {
     wl.hidden = true;
     wl.removeAttribute('href');
@@ -8807,8 +8845,15 @@ function showSpeciesDetail(name) {
     if (s.notes) html += '<div class="dim" style="margin-top:6px">' + esc(s.notes) + '</div>';
     html += '</div>';
   });
-  if ((sp.permit_requirements || []).length) {
-    html += '<p><strong>Permits:</strong> ' + esc(sp.permit_requirements.join('; ')) + '</p>';
+  /* ca7 (2026-12-01): permit_requirements is a plain string in the AB and
+     MB pack entries — .join on a string threw and the detail sheet never
+     opened (Tanner's field test: Alberta rows were dead). The pack now
+     stores arrays everywhere; this normalizes defensively so a string
+     can never kill the sheet again. */
+  var permitReqs = Array.isArray(sp.permit_requirements) ? sp.permit_requirements
+    : (sp.permit_requirements ? [sp.permit_requirements] : []);
+  if (permitReqs.length) {
+    html += '<p><strong>Permits:</strong> ' + esc(permitReqs.join('; ')) + '</p>';
   }
   if (sp.domestic) html += '<p class="dim">' + esc(domesticNotes()) + '</p>';
   else if (sp.notes) html += '<p class="dim">' + esc(sp.notes) + '</p>';
