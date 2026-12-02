@@ -81,7 +81,7 @@
     "non_licence_animals": "Raccoon and skunk are classed as non-licence animals: they may be hunted or trapped during all seasons by the owner or occupant of land, a person authorized by the owner or occupant, or the holder of a licence authorizing the trapping of furbearers (Wildlife Regulation, Schedule 1, s. 7(12)). The open season for hunting non-licence animals is January 1 to December 31, except in Big Game Zone 17, where there is no open season (Schedule 15, s. 12).",
     "permission": "A Resident Fur Management Licence holder trapping on private land they do not own, lease or occupy must carry the licence together with Form WA 19A, the landowner's signed written authorization to hunt fur-bearing animals, and produce both on the request of a Fish and Wildlife Officer. Use of neck snares for wolf, coyote, fox and bobcat on another person's land requires the landowner's additional written authorization (Form WA 19A provides for it).",
     "problem_wildlife": "Without a licence (Wildlife Regulation, Schedule 1, s. 7; Guide, Control of Problem Wildlife): beaver may be hunted and trapped year-round on private land by the owner or occupant or a resident with written permission; badger and red squirrel may be hunted or trapped year-round by a resident on private land with a right of access; muskrat may be hunted year-round on private land (owner/occupant, or resident with written authorization); red fox may be hunted (not trapped) year-round by a resident on private land with a right of access; coyote may be hunted (not trapped) year-round province-wide by residents with a right of access, landowners/occupants and livestock keepers (pelts must be salvaged when hunting under a livestock keeper's written authorization on Green Area lands); wolf may be hunted (not trapped) year-round on private land, and by livestock keepers on public land, extending to land within 8 km (5 mi) of that land; raccoon and skunk may be hunted or trapped year-round by landowners/occupants, their authorized persons, or licensed trappers; bobcat may be hunted (not trapped) by residents from November 1 to the last day of February in WMUs 102, 104, 106, 108, 112, 116, 118, 119 and part of WMU 110; rabbit and hare may be hunted year-round without a licence on land with a right of access, and snared by residents with single-strand wire snares. A Damage Control Licence may be necessary for other species destroying property.",
-    "quotas": "The Alberta season table (Guide p. 15; Wildlife Regulation, Schedule 15, Table 5) sets NO daily, possession or season bag limits for any furbearer. Instead, the Minister may set an open season quota — the maximum number of otter, wolverine, lynx and fisher that may be killed in a Registered Fur Management Area during the open season (Schedule 15, s. 8.7). A quota that is set must immediately be made publicly available on a department website, and when the quota is reached in an RFMA the open season no longer applies there (Schedule 15, s. 9(1)(b)). The 2026-27 Guide does not print quota numbers — guides up to at least 2018-19 printed an RFMA limits table (a basic limit per RFMA plus per-township increments for fisher, lynx, otter and wolverine), which is absent from the 2025-26 and 2026-27 Guides — and current quota values were not located in this pass; they are recorded as a known gap.",
+    "quotas": "The Alberta season table (Guide p. 15; Wildlife Regulation, Schedule 15, Table 5) sets NO daily, possession or season bag limits for any furbearer. Instead, the Minister may set an open season quota — the maximum number of otter, wolverine, lynx and fisher that may be killed in a Registered Fur Management Area during the open season (Schedule 15, s. 8.7). A quota that is set must immediately be made publicly available on a department website, and when the quota is reached in an RFMA the open season no longer applies there (Schedule 15, s. 9(1)(b)). The 2026-27 Guide does not print quota numbers — guides up to at least 2018-19 printed an RFMA limits table (a basic limit per RFMA plus per-township increments for fisher, lynx, otter and wolverine), which is absent from the 2025-26 and 2026-27 Guides — and current quota values are published on the department website when a quota is set.",
     "registration_tagging": "Mandatory registration: fisher, lynx, otter and wolverine killed in an open season must be registered within 30 days of the close of that season (killed outside an open season, within 30 days of the kill), and in all cases before sale, processing or export, by presenting the pelt at a Fish and Wildlife District Office or approved location. All bobcat taken under any authority must be registered before the skin is sold, processed or exported from Alberta, or within 30 days after harvest. Wolverine registration requires the skull with the pelt (tooth and DNA sample). Any cougar harvest, including an accidental capture, must be registered at a district office immediately. A provincial export permit is required to export any furbearer skin or pelt from Alberta (exceptions include beaver castor and oil glands, claws, skulls and teeth of furbearers, processed skins, and lawfully possessed coyote skins), and a CITES permit is required to export wolf, lynx, bobcat, otter or black bear across an international boundary. Raw skins may be sold only to a licensed fur dealer; dealers verify a partner's licence and WA188 card, record lynx, fisher, wolverine and otter on a Furbearers Registration Certificate (Form WA324), report monthly, and retain records for two years. Exception: non-residents within 30 miles of Fort Smith, NWT, trapping on an RFMA wholly north of the north boundary of Township 118 and east of Wood Buffalo National Park are exempt from mandatory registration of fisher, lynx, otter and wolverine and from the provincial export permit for those species.",
     "report_violation": "Report A Poacher: 1-800-642-3800 (24 hours a day, 7 days a week), or online at alberta.ca/report-poacher. Report violations on public land or in provincial parks to 310-LAND; emergencies 9-1-1.",
     "resident_licence": "An Alberta resident aged 14 or older may obtain a Resident Fur Management Licence ($20) to hunt or trap furbearing animals on land they own, lease (other than a lease within an RFMA) or occupy, or on other private land with the owner/occupant's written permission on Form WA 19A, which must be carried with the licence. Resident FML holders may NOT take fisher, otter, lynx or wolverine anywhere in Alberta, and may not take marten in Fur Management Zone 3.",
@@ -95,7 +95,7 @@
       "common_name": "Badger",
       "scientific_name": "Taxidea taxus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -196,7 +196,7 @@
           ]
         }
       ],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "No open season in Fur Management Zones 1 and 2 (Wildlife Regulation, Schedule 15, Table 5). Badger is not an AIHTS Phase 1 certified-trap species in Alberta.",
       "county_notes": ""
     },
@@ -204,7 +204,7 @@
       "common_name": "Beaver",
       "scientific_name": "Castor canadensis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -353,7 +353,7 @@
           ]
         }
       ],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "Under a Resident Fur Management Licence, beaver may be snared only where the snare loop is completely underwater. Beaver castor and beaver oil glands are exempt from the provincial export permit requirement. The sale of unskinned beaver carcasses harvested outside the beaver season is legal.",
       "county_notes": ""
     },
@@ -361,7 +361,7 @@
       "common_name": "Bobcat",
       "scientific_name": "Lynx rufus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -438,7 +438,9 @@
           ]
         }
       ],
-      "permit_requirements": "All bobcat taken under any authority must be registered before the skin is sold, processed or exported from Alberta, or within 30 days after harvest. A CITES permit is required to export bobcat (or any part of one) across an international boundary, and a provincial export permit is required to export the skin or pelt from Alberta.",
+      "permit_requirements": [
+        "All bobcat taken under any authority must be registered before the skin is sold, processed or exported from Alberta, or within 30 days after harvest. A CITES permit is required to export bobcat (or any part of one) across an international boundary, and a provincial export permit is required to export the skin or pelt from Alberta."
+      ],
       "notes": "Closed to trapping in Fur Management Zones 1, 2, 3, 4, 5 and 7 (Wildlife Regulation, Schedule 15, Table 5).",
       "county_notes": ""
     },
@@ -446,7 +448,7 @@
       "common_name": "Coyote",
       "scientific_name": "Canis latrans",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -541,7 +543,9 @@
           ]
         }
       ],
-      "permit_requirements": "Certified foothold restraining traps for coyote (AIHTS Phase 2 list) become mandatory beginning with the 2028/29 trapping season (Alberta Guide to Trapping Regulations 2026-2027, Important Changes).",
+      "permit_requirements": [
+        "Certified foothold restraining traps for coyote (AIHTS Phase 2 list) become mandatory beginning with the 2028/29 trapping season (Alberta Guide to Trapping Regulations 2026-2027, Important Changes)."
+      ],
       "notes": "Coyote skins lawfully possessed are exempt from the provincial export permit requirement. Coyote may not be hunted with dogs except as authorized under the Agricultural Pests Act (Wildlife Regulation, s. 115).",
       "county_notes": ""
     },
@@ -549,14 +553,14 @@
       "common_name": "Fisher",
       "scientific_name": "Pekania pennanti",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide and were not located in this pass (see verification.known_gaps).",
+            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide; any quota set for an RFMA is published on the department website.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -604,7 +608,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide and were not located in this pass (see verification.known_gaps).",
+            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide; any quota set for an RFMA is published on the department website.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -626,7 +630,9 @@
           ]
         }
       ],
-      "permit_requirements": "Open only to holders of a Registered Fur Management Licence, an Indian Fur Management Licence or a Métis Fur Management Licence (Wildlife Regulation, Schedule 15, Table 5, footnote 2). Resident Fur Management Licence holders may not take this species anywhere in Alberta. Mandatory registration: animals of this species killed in an open season must be registered within 30 days of the close of that season (killed outside an open season, within 30 days of the kill), and in all cases before sale, processing or export, by presenting the pelt at a Fish and Wildlife District Office or approved location. Harvest may be limited by a Minister-set open season quota for each Registered Fur Management Area (Wildlife Regulation, Schedule 15, s. 8.7).",
+      "permit_requirements": [
+        "Open only to holders of a Registered Fur Management Licence, an Indian Fur Management Licence or a Métis Fur Management Licence (Wildlife Regulation, Schedule 15, Table 5, footnote 2). Resident Fur Management Licence holders may not take this species anywhere in Alberta. Mandatory registration: animals of this species killed in an open season must be registered within 30 days of the close of that season (killed outside an open season, within 30 days of the kill), and in all cases before sale, processing or export, by presenting the pelt at a Fish and Wildlife District Office or approved location. Harvest may be limited by a Minister-set open season quota for each Registered Fur Management Area (Wildlife Regulation, Schedule 15, s. 8.7)."
+      ],
       "notes": "Closed in Fur Management Zones 6, 7 and 8 (Wildlife Regulation, Schedule 15, Table 5).",
       "county_notes": ""
     },
@@ -634,7 +640,7 @@
       "common_name": "Red fox",
       "scientific_name": "Vulpes vulpes",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -771,7 +777,7 @@
           ]
         }
       ],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "The Wildlife Regulation's Table 5 species is 'Red/Arctic Fox': a single joint season covers red fox and Arctic fox, and the two are not regulated separately in Alberta. Section 107 of the Wildlife Regulation (the leg-hold trap restrictions) does not apply to fox (s. 107(4)). Fox may not be hunted with dogs except as authorized under the Agricultural Pests Act (s. 115).",
       "county_notes": ""
     },
@@ -779,14 +785,14 @@
       "common_name": "Canada lynx",
       "scientific_name": "Lynx canadensis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide and were not located in this pass (see verification.known_gaps).",
+            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide; any quota set for an RFMA is published on the department website.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -838,7 +844,9 @@
           ]
         }
       ],
-      "permit_requirements": "Open only to holders of a Registered Fur Management Licence, an Indian Fur Management Licence or a Métis Fur Management Licence (Wildlife Regulation, Schedule 15, Table 5, footnote 2). Resident Fur Management Licence holders may not take this species anywhere in Alberta. Mandatory registration: animals of this species killed in an open season must be registered within 30 days of the close of that season (killed outside an open season, within 30 days of the kill), and in all cases before sale, processing or export, by presenting the pelt at a Fish and Wildlife District Office or approved location. Harvest may be limited by a Minister-set open season quota for each Registered Fur Management Area (Wildlife Regulation, Schedule 15, s. 8.7). A CITES permit is required to export lynx (or any part of one) across an international boundary.",
+      "permit_requirements": [
+        "Open only to holders of a Registered Fur Management Licence, an Indian Fur Management Licence or a Métis Fur Management Licence (Wildlife Regulation, Schedule 15, Table 5, footnote 2). Resident Fur Management Licence holders may not take this species anywhere in Alberta. Mandatory registration: animals of this species killed in an open season must be registered within 30 days of the close of that season (killed outside an open season, within 30 days of the kill), and in all cases before sale, processing or export, by presenting the pelt at a Fish and Wildlife District Office or approved location. Harvest may be limited by a Minister-set open season quota for each Registered Fur Management Area (Wildlife Regulation, Schedule 15, s. 8.7). A CITES permit is required to export lynx (or any part of one) across an international boundary."
+      ],
       "notes": "Closed in Fur Management Zones 7 and 8 (Wildlife Regulation, Schedule 15, Table 5). Lynx is one of the four species subject to Minister-set per-RFMA open season quotas (Schedule 15, s. 8.7) and to mandatory registration.",
       "county_notes": ""
     },
@@ -846,7 +854,7 @@
       "common_name": "American marten",
       "scientific_name": "Martes americana",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -965,7 +973,9 @@
           ]
         }
       ],
-      "permit_requirements": "In Fur Management Zone 3 this season is open only under a Registered, Indian or Métis Fur Management Licence (Table 5, footnote 2), and Resident Fur Management Licence holders may not take marten in FMZ 3; elsewhere a Resident FML holder may take marten.",
+      "permit_requirements": [
+        "In Fur Management Zone 3 this season is open only under a Registered, Indian or Métis Fur Management Licence (Table 5, footnote 2), and Resident Fur Management Licence holders may not take marten in FMZ 3; elsewhere a Resident FML holder may take marten."
+      ],
       "notes": "Closed in Fur Management Zones 7 and 8 (Wildlife Regulation, Schedule 15, Table 5).",
       "county_notes": ""
     },
@@ -973,7 +983,7 @@
       "common_name": "American mink",
       "scientific_name": "Neogale vison",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -1086,7 +1096,7 @@
           ]
         }
       ],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "Mink is not an AIHTS Phase 1 certified-trap species in Alberta; no certified trap is required for mink under Wildlife Regulation s. 107.1 as published in the 2026-27 Guide.",
       "county_notes": ""
     },
@@ -1094,7 +1104,7 @@
       "common_name": "Muskrat",
       "scientific_name": "Ondatra zibethicus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -1225,7 +1235,7 @@
           ]
         }
       ],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "AIHTS certified-trap rules for muskrat differ by set type: on land, certified killing traps are required; underwater, any jaw-type trap (body-gripping or leghold) set as a submersion set is certified (2026-27 Guide, General Regulations).",
       "county_notes": ""
     },
@@ -1233,14 +1243,14 @@
       "common_name": "North American river otter",
       "scientific_name": "Lontra canadensis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide and were not located in this pass (see verification.known_gaps).",
+            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide; any quota set for an RFMA is published on the department website.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1276,7 +1286,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide and were not located in this pass (see verification.known_gaps).",
+            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide; any quota set for an RFMA is published on the department website.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1298,7 +1308,9 @@
           ]
         }
       ],
-      "permit_requirements": "Open only to holders of a Registered Fur Management Licence (Wildlife Regulation, Schedule 15, Table 5, footnote 1). Resident Fur Management Licence holders may not take this species anywhere in Alberta. Mandatory registration: animals of this species killed in an open season must be registered within 30 days of the close of that season (killed outside an open season, within 30 days of the kill), and in all cases before sale, processing or export, by presenting the pelt at a Fish and Wildlife District Office or approved location. Harvest may be limited by a Minister-set open season quota for each Registered Fur Management Area (Wildlife Regulation, Schedule 15, s. 8.7). A CITES permit is required to export otter (or any part of one) across an international boundary.",
+      "permit_requirements": [
+        "Open only to holders of a Registered Fur Management Licence (Wildlife Regulation, Schedule 15, Table 5, footnote 1). Resident Fur Management Licence holders may not take this species anywhere in Alberta. Mandatory registration: animals of this species killed in an open season must be registered within 30 days of the close of that season (killed outside an open season, within 30 days of the kill), and in all cases before sale, processing or export, by presenting the pelt at a Fish and Wildlife District Office or approved location. Harvest may be limited by a Minister-set open season quota for each Registered Fur Management Area (Wildlife Regulation, Schedule 15, s. 8.7). A CITES permit is required to export otter (or any part of one) across an international boundary."
+      ],
       "notes": "Closed in Fur Management Zones 5, 6, 7 and 8 (Wildlife Regulation, Schedule 15, Table 5).",
       "county_notes": ""
     },
@@ -1306,7 +1318,7 @@
       "common_name": "Red squirrel",
       "scientific_name": "Tamiasciurus hudsonicus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -1401,7 +1413,7 @@
           ]
         }
       ],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "Residents may use neck snares for squirrel under a Resident Fur Management Licence, and single-strand wire snares for squirrel are exempt from the snare locking-device requirement (Wildlife Regulation, s. 109).",
       "county_notes": ""
     },
@@ -1409,7 +1421,7 @@
       "common_name": "Least weasel",
       "scientific_name": "Mustela nivalis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -1498,7 +1510,7 @@
           ]
         }
       ],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "The Wildlife Regulation (Schedule 15, Table 5) sets a single 'Weasel' season covering all weasel species; this entry carries that joint season. Weasel may not be harvested in Ranges 1 to 5 west of the 4th Meridian, from the international boundary north to the north boundary of Township 63, except on Indian Reserves and Métis Settlements (Schedule 15, s. 9(1)(a)). The Guide's production table reports the harvest as 'Weasel (Ermine)'.",
       "county_notes": ""
     },
@@ -1506,7 +1518,7 @@
       "common_name": "Long-tailed weasel",
       "scientific_name": "Neogale frenata",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -1595,7 +1607,7 @@
           ]
         }
       ],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "The Wildlife Regulation (Schedule 15, Table 5) sets a single 'Weasel' season covering all weasel species; this entry carries that joint season. Weasel may not be harvested in Ranges 1 to 5 west of the 4th Meridian, from the international boundary north to the north boundary of Township 63, except on Indian Reserves and Métis Settlements (Schedule 15, s. 9(1)(a)). The Guide's production table reports the harvest as 'Weasel (Ermine)'.",
       "county_notes": ""
     },
@@ -1603,7 +1615,7 @@
       "common_name": "Short-tailed weasel",
       "scientific_name": "Mustela erminea",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -1692,7 +1704,7 @@
           ]
         }
       ],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "The Wildlife Regulation (Schedule 15, Table 5) sets a single 'Weasel' season covering all weasel species; this entry carries that joint season. Weasel may not be harvested in Ranges 1 to 5 west of the 4th Meridian, from the international boundary north to the north boundary of Township 63, except on Indian Reserves and Métis Settlements (Schedule 15, s. 9(1)(a)). The Guide's production table reports the harvest as 'Weasel (Ermine)'.",
       "county_notes": ""
     },
@@ -1700,7 +1712,7 @@
       "common_name": "Gray wolf",
       "scientific_name": "Canis lupus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -1837,7 +1849,9 @@
           ]
         }
       ],
-      "permit_requirements": "A CITES permit is required to export wolf (or any part of one) across an international boundary, and a provincial export permit is required to export the skin or pelt from Alberta.",
+      "permit_requirements": [
+        "A CITES permit is required to export wolf (or any part of one) across an international boundary, and a provincial export permit is required to export the skin or pelt from Alberta."
+      ],
       "notes": "Certified restraining traps are mandatory for wolf (AIHTS Phase 1, Wildlife Regulation s. 107.1). The problem-wildlife hunting authority in the hunting row below does not authorize trapping.",
       "county_notes": ""
     },
@@ -1845,14 +1859,14 @@
       "common_name": "Wolverine",
       "scientific_name": "Gulo gulo",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide and were not located in this pass (see verification.known_gaps).",
+            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide; any quota set for an RFMA is published on the department website.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1906,7 +1920,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide and were not located in this pass (see verification.known_gaps).",
+            "limit_notes": "No daily, possession or season bag limit is set for this species in the 2026-27 Guide season table or in Wildlife Regulation Schedule 15, Table 5. However, the Minister may set an open season quota for this species for each Registered Fur Management Area (Schedule 15, s. 8.7); when the quota is reached, the open season no longer applies in that RFMA (s. 9(1)(b)). Quota values for 2026-27 are not printed in the Guide; any quota set for an RFMA is published on the department website.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1928,7 +1942,9 @@
           ]
         }
       ],
-      "permit_requirements": "Open only to holders of a Registered Fur Management Licence (Wildlife Regulation, Schedule 15, Table 5, footnote 1). Resident Fur Management Licence holders may not take this species anywhere in Alberta. Mandatory registration: animals of this species killed in an open season must be registered within 30 days of the close of that season (killed outside an open season, within 30 days of the kill), and in all cases before sale, processing or export, by presenting the pelt at a Fish and Wildlife District Office or approved location. Harvest may be limited by a Minister-set open season quota for each Registered Fur Management Area (Wildlife Regulation, Schedule 15, s. 8.7). At mandatory registration, the harvester must deliver the skull along with the pelt so that a tooth (the first maxillary premolar, for aging) and a small pelt sample (for DNA profiling) may be obtained; the trapper may instead extract the tooth and pelt sample and present those. The sample envelope must be labelled with the Registration Certificate number, pelt seal number and RFMA number and stapled to the yellow copy of the Registration Certificate.",
+      "permit_requirements": [
+        "Open only to holders of a Registered Fur Management Licence (Wildlife Regulation, Schedule 15, Table 5, footnote 1). Resident Fur Management Licence holders may not take this species anywhere in Alberta. Mandatory registration: animals of this species killed in an open season must be registered within 30 days of the close of that season (killed outside an open season, within 30 days of the kill), and in all cases before sale, processing or export, by presenting the pelt at a Fish and Wildlife District Office or approved location. Harvest may be limited by a Minister-set open season quota for each Registered Fur Management Area (Wildlife Regulation, Schedule 15, s. 8.7). At mandatory registration, the harvester must deliver the skull along with the pelt so that a tooth (the first maxillary premolar, for aging) and a small pelt sample (for DNA profiling) may be obtained; the trapper may instead extract the tooth and pelt sample and present those. The sample envelope must be labelled with the Registration Certificate number, pelt seal number and RFMA number and stapled to the yellow copy of the Registration Certificate."
+      ],
       "notes": "Closed in Fur Management Zones 7 and 8 (Wildlife Regulation, Schedule 15, Table 5). Wolverine has an Alberta general status of 'May Be At Risk' (Alberta Wildlife Status Report series) and is listed as Special Concern under the federal Species at Risk Act, but it is NOT listed as an endangered or threatened animal under Alberta's Wildlife Act or Wildlife Regulation (it does not appear in Schedule 6 of the Regulation), and it has a lawful open season under a Registered Fur Management Licence, subject to mandatory registration and any Minister-set RFMA quota. Do not present wolverine as a closed species in Alberta.",
       "county_notes": ""
     },
@@ -1936,7 +1952,7 @@
       "common_name": "Raccoon",
       "scientific_name": "Procyon lotor",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -1965,7 +1981,9 @@
           ]
         }
       ],
-      "permit_requirements": "No fur management licence is required for the landowner/occupant authorities in the season note. AIHTS Phase 1 certified killing and restraining traps apply to raccoon, and certified cage and box traps became mandatory for raccoon beginning with the 2026/27 season (Guide, Important Changes).",
+      "permit_requirements": [
+        "No fur management licence is required for the landowner/occupant authorities in the season note. AIHTS Phase 1 certified killing and restraining traps apply to raccoon, and certified cage and box traps became mandatory for raccoon beginning with the 2026/27 season (Guide, Important Changes)."
+      ],
       "notes": "Raccoon is classed as a non-licence animal in Alberta (Guide, General Regulations). Harvest is small — 10 pelts reported in the 2025/26 fur production table — as Alberta is the northern edge of the species' range.",
       "county_notes": ""
     },
@@ -1973,7 +1991,7 @@
       "common_name": "Striped skunk",
       "scientific_name": "Mephitis mephitis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -2002,7 +2020,9 @@
           ]
         }
       ],
-      "permit_requirements": "No fur management licence is required for the landowner/occupant authorities in the season note.",
+      "permit_requirements": [
+        "No fur management licence is required for the landowner/occupant authorities in the season note."
+      ],
       "notes": "Skunk is classed as a non-licence animal in Alberta (Guide, General Regulations).",
       "county_notes": ""
     },
@@ -2010,11 +2030,13 @@
       "common_name": "Cougar",
       "scientific_name": "Puma concolor",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
-      "permit_requirements": "No licence authorizes trapping cougar in Alberta.",
+      "permit_requirements": [
+        "No licence authorizes trapping cougar in Alberta."
+      ],
       "notes": "No trapping season exists for cougar in Alberta: 'Cougars are carefully managed as a hunted game animal in Alberta, and no trapping season exists' (Alberta Guide to Trapping Regulations 2026-2027, Furbearer Management). Cougar is hunted as big game under the Alberta Guide to Hunting Regulations. All cougar harvests — including accidental captures, which the Guide notes are increasing, mostly in wolf and coyote snares and in large body-gripping traps set for lynx, bobcat or wolverine — must be registered at a Fish and Wildlife District Office immediately. On private land a cougar may be hunted (not by trapping, and not with dogs) by the owner or occupant, or by a resident authorized by the owner or occupant (Wildlife Regulation, Schedule 1, s. 7(8)).",
       "county_notes": ""
     },
@@ -2022,11 +2044,13 @@
       "common_name": "Black bear",
       "scientific_name": "Ursus americanus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
-      "permit_requirements": "Trapping black bear is prohibited; no fur management licence authorizes it.",
+      "permit_requirements": [
+        "Trapping black bear is prohibited; no fur management licence authorizes it."
+      ],
       "notes": "Black bear is a big game animal, not a furbearer: it may be hunted but NOT trapped in Alberta. Under a Registered Fur Management Licence, up to six black bear may be hunted in each RFMA north of the Red Deer River during the open season for black bear, and RFMA holders permitted to hunt black bear on their RFMA may use bait in WMUs 322, 330-338, 348, 358-360, 500-506, 509, 510, 512-520, 522, 523, 529-536, 539-544 and in portions of WMUs 320, 324, 357, 507, 521, 526 and 528, subject to the Guide's baiting rules (no baiting within 1.6 km of an occupied dwelling without permission, in provincial parks other than wildland parks, in provincial or forest recreation areas, or at specified industrial sites; signed bait sites; baiting only during the open season and the preceding two weeks; meat and meat products only during November). Bear season dates are set in the Alberta Guide to Hunting Regulations and are not recorded here.",
       "county_notes": ""
     },
@@ -2034,11 +2058,13 @@
       "common_name": "Grizzly bear",
       "scientific_name": "Ursus arctos",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
-      "permit_requirements": "No licence authorizes trapping grizzly bear.",
+      "permit_requirements": [
+        "No licence authorizes trapping grizzly bear."
+      ],
       "notes": "Grizzly bear (brown bear) is listed as a Threatened animal in Schedule 6 of the Wildlife Regulation (Alberta Regulation 143/1997), and there is no open season. Despite the threatened listing, hunting of grizzly bear is permitted under s. 53.1 of the Regulation (Schedule 6, footnote 0.1) — that section provides only for Minister-issued grizzly bear management authorizations for specific problem bears, not a general season. The October 1 to November 30 snaring restrictions in Fur Management Zones 4, 5 and 6 exist in part to reduce accidental grizzly bear harvest.",
       "county_notes": ""
     },
@@ -2046,11 +2072,13 @@
       "common_name": "Swift fox",
       "scientific_name": "Vulpes velox",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard taxonomy. Not stated in the Alberta sources consulted in this pass.",
+      "scientific_name_note": "Standard taxonomy.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
-      "permit_requirements": "No licence authorizes taking swift fox.",
+      "permit_requirements": [
+        "No licence authorizes taking swift fox."
+      ],
       "notes": "Swift fox is listed as an Endangered animal under Alberta's Wildlife Act and Wildlife Regulation (Schedule 6, Alberta Regulation 143/1997) and is listed under the federal Species at Risk Act, Schedule 1 (COSEWIC assessed Threatened in 2009, confirmed May 2021). There is no open season. A reintroduced population persists in southern Alberta. The Table 5 'Red/Arctic Fox' season does not apply to swift fox.",
       "county_notes": ""
     }
@@ -2520,7 +2548,7 @@
         "models_transcribed": true
       }
     ],
-    "models_note": "Model counts were counted from the certified-trap lists printed in the Alberta Guide to Trapping Regulations 2026-2027 (General Regulations — Certified Traps), which republishes the Fur Institute of Canada AIHTS implementation list. This pass captured list structure and counts, not the full model-by-model list; full transcription is a follow-on task, as with Ontario. Model lists were transcribed in full on Dec 1, 2026 from the Fur Institute of Canada Certified Traps list (July 22, 2026 edition) and are embedded as `models` arrays on each species entry.",
+    "models_note": "Certified-trap model lists are transcribed in full from the Fur Institute of Canada Certified Traps list (July 22, 2026 edition), which the Alberta Guide to Trapping Regulations 2026-2027 republishes. Certification is not the same as current manufacturing: several certified models are legacy/discontinued, so check retailer availability before relying on a model being sold today.",
     "models_transcribed": true,
     "no_certified_trap_required": [
       "American mink",
@@ -2599,7 +2627,7 @@
     "trap_rules": [
       "Only traps currently listed by name as certified for a species may be used for that species (Wildlife Regulation, s. 107.1(2)); it is unlawful to use traps that do not meet the AIHTS standards for a certified species (Guide, General Regulations).",
       "Traps set for fur-bearing animals must be killing devices, leg snares, or live-container (cage/box) traps (Wildlife Regulation, s. 107(1)).",
-      "Leg-hold traps may be used only as killing devices, except for wolf, coyote, lynx, bobcat and raccoon, where they may also be used as restraining devices if the jaws are laminated (two steel parallel jaws, each at least 9 mm thick), offset, or padded (Wildlife Regulation, s. 107(3)). The 2026-27 Guide's summary of this rule says 8 mm; the Regulation says 9 mm and governs (see verification.known_gaps). Section 107 does not apply to fox (s. 107(4)).",
+      "Leg-hold traps may be used only as killing devices, except for wolf, coyote, lynx, bobcat and raccoon, where they may also be used as restraining devices if the jaws are laminated (two steel parallel jaws, each at least 9 mm thick), offset, or padded (Wildlife Regulation, s. 107(3)). The 2026-27 Guide's summary of this rule says 8 mm; the Regulation says 9 mm and governs. Section 107 does not apply to fox (s. 107(4)).",
       "Foothold traps with toothed jaws, or with an inside jaw spread of 23 cm (9 in.) or more, may not be used to trap furbearing animals (Guide, General Regulations).",
       "A foothold trap that is not set as a killing device may not be set in a tree or on a pole (Wildlife Regulation, s. 108), and foothold traps not set as killing devices may be used only for bobcat, coyote, fox, lynx or wolf; every other furbearer must be taken in a killing device or a live-container trap (Guide, General Regulations).",
       "Neck snares must have a locking device that prevents the snare from loosening once an animal is caught, except snares set underwater and single-strand wire snares for squirrel, rabbit or hare (Wildlife Regulation, s. 109).",
@@ -2615,8 +2643,8 @@
   "french_required": false,
   "canada_only": {
     "aihts": {
-      "canada_wide": "AIHTS in force in Canada since 1 June 1999 (Canada, the EU and Russia are parties; the US is not a party). FIC-certified traps mandatory per Phase 1 lists - killing traps: beaver, Canada lynx & bobcat, fisher, marten, muskrat (on land and underwater), otter, raccoon, weasels/ermine; restraining traps: beaver (cage), bobcat, Canada lynx, raccoon, wolf. Conventional steel-jawed leghold restraining traps on land are effectively banned for AIHTS species. Killing neck snares are NOT AIHTS traps and are not FIC-certified; provinces regulate snares separately. [R1 s.2a]",
-      "jurisdiction_specific": "Certified cage/box traps for raccoon mandatory from 2026-27; certified coyote restraining traps mandatory from 2028-29. Alberta guide: jaw-type leg/foothold restraining traps on land prohibited for badger, beaver, ermine, fisher, marten, muskrat and otter; conventional steel-jawed legholds on land prohibited for bobcat, coyote, lynx, raccoon and wolf - only certified/modified restraining traps for that group. [R1 s.2a]"
+      "canada_wide": "AIHTS in force in Canada since 1 June 1999 (Canada, the EU and Russia are parties; the US is not a party). FIC-certified traps mandatory per Phase 1 lists - killing traps: beaver, Canada lynx & bobcat, fisher, marten, muskrat (on land and underwater), otter, raccoon, weasels/ermine; restraining traps: beaver (cage), bobcat, Canada lynx, raccoon, wolf. Conventional steel-jawed leghold restraining traps on land are effectively banned for AIHTS species. Killing neck snares are NOT AIHTS traps and are not FIC-certified; provinces regulate snares separately.",
+      "jurisdiction_specific": "Certified cage/box traps for raccoon mandatory from 2026-27; certified coyote restraining traps mandatory from 2028-29. Alberta guide: jaw-type leg/foothold restraining traps on land prohibited for badger, beaver, ermine, fisher, marten, muskrat and otter; conventional steel-jawed legholds on land prohibited for bobcat, coyote, lynx, raccoon and wolf - only certified/modified restraining traps for that group."
     },
     "check_interval": {
       "live_holding": "Non-killing devices: 48 hours under a Registered Fur Management Licence; 24 hours under a Resident Fur Management Licence.",
@@ -2625,8 +2653,8 @@
     },
     "tenure": "Registered Fur Management Areas (~1,632 RFMAs; Senior Holder on a 5-year term, licence renewed annually by Sept 30) plus a separate Resident Fur Management Licence for private land and some non-RFMA public land.",
     "trap_id_requirement": "None found - no trap owner-ID marking requirement in the sources searched (follow-up pass, Nov 17); identification runs through licence/tenure and pelt seals instead. Near-miss: black bear bait stations need a sign showing the owner's name or RFMA number - a bait-site sign, not a trap mark.",
-    "royalty": "None found in the current Wildlife Act, Wildlife Regulation AR 143/97, or the 2025-26 Guide to Trapping Regulations. [R2 Item 5]",
-    "nuisance_route": "Paid route exists - Damage Control Licence (Fish and Wildlife Stewardship): lethal control of specified wildlife causing/likely to cause damage or safety threats, typically valid ~1 month; never issued for capture/relocation, general nuisance, or population control. Counties hold DCLs and appoint contract trappers as external designates for problem beaver; some counties employ Problem Wildlife Specialists. [R1 s.4]",
-    "harvest_reporting_and_sealing": "Mandatory registration at a Fish & Wildlife office for fisher, lynx, otter, wolverine and all bobcat (wolverine skull must be delivered with the pelt). Fur Harvest Reports are required for annual licence renewal; Senior RFMA holders are additionally requested (voluntary) to submit logbooks to the Alberta Furbearer Harvest Program. [R1 s.5]"
+    "royalty": "None found in the current Wildlife Act, Wildlife Regulation AR 143/97, or the 2025-26 Guide to Trapping Regulations.",
+    "nuisance_route": "Paid route exists - Damage Control Licence (Fish and Wildlife Stewardship): lethal control of specified wildlife causing/likely to cause damage or safety threats, typically valid ~1 month; never issued for capture/relocation, general nuisance, or population control. Counties hold DCLs and appoint contract trappers as external designates for problem beaver; some counties employ Problem Wildlife Specialists.",
+    "harvest_reporting_and_sealing": "Mandatory registration at a Fish & Wildlife office for fisher, lynx, otter, wolverine and all bobcat (wolverine skull must be delivered with the pelt). Fur Harvest Reports are required for annual licence renewal; Senior RFMA holders are additionally requested (voluntary) to submit logbooks to the Alberta Furbearer Harvest Program."
   }
 }
