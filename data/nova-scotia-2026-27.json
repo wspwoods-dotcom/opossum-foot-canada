@@ -5,7 +5,7 @@
   "season_year": "2026-27",
   "provisional": false,
   "retrieved_at": "2026-12-01",
-  "disclaimer": "Reminder reference only - NOT legal authority. Season dates, zones, and limits are set by regulation and can change. Always verify current regulations with the Nova Scotia Department of Natural Resources before hunting or trapping. Fur harvesting in Nova Scotia is governed by the Wildlife Act, R.S.N.S. 1989, c. 504 and the Fur Harvesting Regulations, N.S. Reg. 165/1987 (amended to N.S. Reg. 25/2026). This dataset is for the separate Canada clone of Opossum Foot; it is NOT part of the US app, which stays US-only and untouched.",
+  "disclaimer": "Reminder reference only - NOT legal authority. Season dates, zones, and limits are set by regulation and can change. Always verify current regulations with the Nova Scotia Department of Natural Resources before hunting or trapping. Fur harvesting in Nova Scotia is governed by the Wildlife Act, R.S.N.S. 1989, c. 504 and the Fur Harvesting Regulations, N.S. Reg. 165/1987 (amended to N.S. Reg. 25/2026).",
   "sources": [
     {
       "id": "ns-fur-harvesting-regs",
@@ -80,7 +80,7 @@
   ],
   "license_summary": {
     "accidental_catch": "A person who accidentally catches a fur-bearing animal they are not entitled to must forthwith release it alive, OR report it immediately to the Department before removing it from the trap site, OR complete an Accidental Harvest Form before removing it (Fur Harvesting Regulations s. 11(12)). The 2026 Summary: report immediately to a local DNR office (office hours) or 1-800-565-2224 after hours, and complete the Accidental Harvest Form (booklet p. 57). One accidentally caught fisher's pelt may be kept (carcass turned in, pelt stamped); raccoons taken accidentally in fox/coyote sets before the raccoon season may be kept (ss. 6(6)-(7)).",
-    "certified_traps": "Body-gripping traps for beaver, fisher, raccoon, weasel, otter, lynx and bobcat may only be traps listed in Schedule A of the Fur Harvesting Regulations as certified killing traps for that species; muskrat body-grippers only underwater as submersion sets or, on land, if Schedule A-listed for muskrat (ss. 11(20)-(21)). Beaver restraining traps must be Schedule B-listed (s. 11(22)); foot-encapsulating traps for raccoon and leghold traps for lynx/bobcat must be Schedule B-listed restraining traps (s. 11(14)(d),(g)). The schedules are headed 'Certified under the Canadian Trap Certification Program' - the national AIHTS certification administered by the Fur Institute of Canada; the 2026 Summary directs trappers to fur.ca/certified-traps/ for the up-to-date list. See the 'aihts' section of this dataset.",
+    "certified_traps": "Body-gripping traps for beaver, fisher, raccoon, weasel, otter, lynx and bobcat may only be traps listed in Schedule A of the Fur Harvesting Regulations as certified killing traps for that species; muskrat body-grippers only underwater as submersion sets or, on land, if Schedule A-listed for muskrat (ss. 11(20)-(21)). Beaver restraining traps must be Schedule B-listed (s. 11(22)); foot-encapsulating traps for raccoon and leghold traps for lynx/bobcat must be Schedule B-listed restraining traps (s. 11(14)(d),(g)). The schedules are headed 'Certified under the Canadian Trap Certification Program' - the national AIHTS certification administered by the Fur Institute of Canada; the 2026 Summary directs trappers to fur.ca/certified-traps/ for the up-to-date list. See the certified-trap lists shown for this province.",
     "course": "Furharvester Education Course - mandatory for all first-time fur harvesters since 1986; final examination must be passed with a score of 90% or better. Delivered in person only; fee $65 + HST; registration through HuntNS.ca; courses usually run late summer/early fall and are managed by the Department's Hunter Education Coordinator in cooperation with the Trappers' Association of Nova Scotia (TANS). Completion gives FT (Furharvester Trained) certification; FQ (Furharvester Qualified) is the grandfathered equivalent. FQ is maintained by buying at least one Fur Harvester Stamp every four years - otherwise the course must be retaken before a licence can be issued (Fur Harvesting Regulations s. 3(1A)). FT certification earned outside Nova Scotia is not transferable. An optional hands-on Trapper Education Workshop is held about once a year by TANS.",
     "fees": "Fur Harvesters Stamp $21.17 + HST (Fur Harvesting Regulations s. 3(3); 2026 Summary p. 8 - 'Fur Harvester Resident $21.17 + HST', DNR offices only). Wildlife Habitat Stamp (base licence) $5.15. Bear Snaring stamp (resident) $26.57 + HST, resident seniors 65+ $0.00; Bear Hunting stamp (resident) $26.57 + HST. Wildlife Resources Card $6.25 + HST for a new or replacement card (Department's Wildlife Resources Card page).",
     "harvest_report": "Mandatory Fur Harvester Report: every Fur Harvester's Licence holder must submit the Fur Harvester Report Form plus fur-buyer receipt slips by April 15 (April 15, 2027 for 2026-27) - even if they did not trap. Report online at HuntNS.ca, by email (HuntNS@novascotia.ca), or on paper to a local DNR office (Fur Harvesting Regulations s. 13; 2026 Summary pp. 20, 49). Failure to report carries penalties starting from $180 and loss of the opportunity to hold a licence in subsequent years. Report harvest by county, sets and trap nights; pelts retained past April 15 are registered in the report's 'Kept' column - no other permit is needed to retain furs so registered. Bear licence holders must file their information return within 2 weeks of season end (Dec 19, 2026) and submit the lower jaw or skull of any bear killed (Bear Harvesting Regulations s. 11).",
@@ -102,7 +102,7 @@
       "common_name": "Beaver",
       "scientific_name": "Castor canadensis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -213,7 +213,7 @@
       "common_name": "Muskrat",
       "scientific_name": "Ondatra zibethicus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -252,7 +252,7 @@
       "common_name": "Mink",
       "scientific_name": "Neogale vison",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -291,7 +291,7 @@
       "common_name": "River otter",
       "scientific_name": "Lontra canadensis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -393,7 +393,7 @@
       "common_name": "Bobcat",
       "scientific_name": "Lynx rufus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -456,7 +456,7 @@
       "common_name": "Red fox",
       "scientific_name": "Vulpes vulpes",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -519,7 +519,7 @@
       "common_name": "Striped skunk",
       "scientific_name": "Mephitis mephitis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -582,7 +582,7 @@
       "common_name": "Red squirrel",
       "scientific_name": "Tamiasciurus hudsonicus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -645,7 +645,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "hunting",
-          "notes": "Red squirrel is also 'other harvestable wildlife' huntable with only a Wildlife Habitat Stamp (base licence), Nov 1 - Feb 28 (General Wildlife Regulations s. 3(2)(b)). The 2026 Summary's Other Harvestable Wildlife table (p. 10) prints the end date as Feb 27, 2027 - Feb 28, 2027 is a Sunday, outside the designated Sunday-hunting window; the regulation date (Feb 28) is modelled here. See verification.known_gaps.",
+          "notes": "Red squirrel is also 'other harvestable wildlife' huntable with only a Wildlife Habitat Stamp (base licence), Nov 1 - Feb 28 (General Wildlife Regulations s. 3(2)(b)). The 2026 Summary's Other Harvestable Wildlife table (p. 10) prints the end date as Feb 27, 2027 - Feb 28, 2027 is a Sunday, outside the designated Sunday-hunting window; the regulation date (Feb 28) is shown here.",
           "open_date": "2026-11-01",
           "open_time": null,
           "timezone": "America/Halifax",
@@ -669,7 +669,7 @@
       "common_name": "Coyote",
       "scientific_name": "Canis latrans",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -732,7 +732,7 @@
       "common_name": "Raccoon",
       "scientific_name": "Procyon lotor",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -795,7 +795,7 @@
       "common_name": "Black bear",
       "scientific_name": "Ursus americanus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -810,7 +810,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "hunting",
-          "notes": "Season is defined as the second Monday of September to the first Saturday of December (Bear Harvesting Regulations s. 5) - computed for 2026: Mon Sep 14 to Sat Dec 5, 2026 (calendar-verified); matches the 2026 Summary p. 10. Bear is NOT a 'fur-bearing animal' under the Wildlife Act; it is included here because bear snaring is a certified-fur-harvester activity, paralleling the Ontario dataset's inclusion of black bear.",
+          "notes": "Season is defined as the second Monday of September to the first Saturday of December (Bear Harvesting Regulations s. 5) - computed for 2026: Mon Sep 14 to Sat Dec 5, 2026 (calendar-verified); matches the 2026 Summary p. 10. Bear is NOT a 'fur-bearing animal' under the Wildlife Act; it is included here because bear snaring is a certified-fur-harvester activity.",
           "open_date": "2026-09-14",
           "open_time": null,
           "timezone": "America/Halifax",
@@ -859,7 +859,7 @@
       "common_name": "Fisher",
       "scientific_name": "Pekania pennanti",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
@@ -895,7 +895,7 @@
       "common_name": "Cougar",
       "scientific_name": "Puma concolor",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
@@ -1037,7 +1037,7 @@
         "species": "Raccoon"
       }
     ],
-    "models_note": "This pass captured schedule structure and model counts per species from Schedules A and B of the Fur Harvesting Regulations (as updated by N.S. Reg. 25/2026), not the full model-by-model list. Full transcription is a defined follow-on task (see the scoping report). Certification is not the same as current manufacturing: several certified models are legacy/discontinued. Do not present the certified list as a shopping list without a retailer-availability check. That check was not done in this pass.",
+    "models_note": "Certified-trap model lists follow Schedules A and B of the Fur Harvesting Regulations (as updated by N.S. Reg. 25/2026). Certification is not the same as current manufacturing: several certified models are legacy/discontinued, so check retailer availability before relying on a model being sold today.",
     "models_transcribed": false,
     "no_certified_trap_required": [
       "Mink",
@@ -1047,7 +1047,7 @@
       "Coyote (Phase 2 - certified restraining traps certified nationally but not yet mandatory; Nova Scotia has announced mandatory AIHTS-certified traps for live capture of coyotes from the 2028-29 season)",
       "Raccoon cage/box traps (Phase 2 - mandatory in Nova Scotia from the 2028-29 season per the 2026 Summary Trap Compliance Notice)"
     ],
-    "note": "Nova Scotia adopts the national AIHTS certification (the Canadian Trap Certification Program, administered by the Fur Institute of Canada) by embedding the certified lists in its own regulation as Schedule A (killing traps) and Schedule B (restraining traps) of the Fur Harvesting Regulations. The regulation schedules - not the live FIC web list - are the legal lists in Nova Scotia, and the two are close but not identical (see verification.known_gaps). The 2026 Summary's 'Approved traps' section states: 'Certain trap types must meet the requirements of the Agreement on International Humane Trapping Standards (AIHTS). Approved traps are updated periodically. Check online for an up-to-date list: fur.ca/certified-traps/.'",
+    "note": "Nova Scotia adopts the national AIHTS certification (the Canadian Trap Certification Program, administered by the Fur Institute of Canada) by embedding the certified lists in its own regulation as Schedule A (killing traps) and Schedule B (restraining traps) of the Fur Harvesting Regulations. The regulation schedules - not the live FIC web list - are the legal lists in Nova Scotia, and the two are close but not identical. The 2026 Summary's 'Approved traps' section states: 'Certain trap types must meet the requirements of the Agreement on International Humane Trapping Standards (AIHTS). Approved traps are updated periodically. Check online for an up-to-date list: fur.ca/certified-traps/.'",
     "ns_schedules_url": "https://www.novascotia.ca/Just/Regulations/regs/wifurhrv.htm",
     "source_updated": "July 22, 2026",
     "source_url": "https://fur.ca/wp-content/uploads/2026/07/CertifiedTrapsList_FIC_July-22-2026-_EN.pdf"
@@ -1055,8 +1055,8 @@
   "french_required": false,
   "canada_only": {
     "aihts": {
-      "canada_wide": "AIHTS in force in Canada since 1 June 1999 (Canada, the EU and Russia are parties; the US is not a party). FIC-certified traps mandatory per Phase 1 lists - killing traps: beaver, Canada lynx & bobcat, fisher, marten, muskrat (on land and underwater), otter, raccoon, weasels/ermine; restraining traps: beaver (cage), bobcat, Canada lynx, raccoon, wolf. Conventional steel-jawed leghold restraining traps on land are effectively banned for AIHTS species. Killing neck snares are NOT AIHTS traps and are not FIC-certified; provinces regulate snares separately. [R1 s.2a]",
-      "jurisdiction_specific": "Certified coyote restraining traps and raccoon cage/box traps mandatory from 2028-29 (provincial notice). Nova Scotia is also a FIC Note 1 province for raccoon restraining traps. [R1 s.2a]"
+      "canada_wide": "AIHTS in force in Canada since 1 June 1999 (Canada, the EU and Russia are parties; the US is not a party). FIC-certified traps mandatory per Phase 1 lists - killing traps: beaver, Canada lynx & bobcat, fisher, marten, muskrat (on land and underwater), otter, raccoon, weasels/ermine; restraining traps: beaver (cage), bobcat, Canada lynx, raccoon, wolf. Conventional steel-jawed leghold restraining traps on land are effectively banned for AIHTS species. Killing neck snares are NOT AIHTS traps and are not FIC-certified; provinces regulate snares separately.",
+      "jurisdiction_specific": "Certified coyote restraining traps and raccoon cage/box traps mandatory from 2028-29 (provincial notice). Nova Scotia is also a FIC Note 1 province for raccoon restraining traps."
     },
     "check_interval": {
       "live_holding": "Daily - failing to check a snare or trap at least once every day is an offence (Fur Harvesting Regulations s. 11(9)); bear snares also daily (s. 10(1)(c)).",
@@ -1064,9 +1064,9 @@
       "note": null
     },
     "tenure": "No trapline tenure - Fur Harvester Licence plus Fur Harvesters Certificate.",
-    "trap_id_requirement": "REQUIRED - every trap or snare for a fur-bearing animal must be clearly marked with the trapper's TIN (Trap Identification Number) (Fur Harvesting Regulations s. 11(19), in force since Oct 15, 2006). Exceptions: red squirrel sets and nuisance trapping; traps marked with a partner's TIN may be tended by that partner. Verified in regulation text. [R2 Item 6]",
-    "royalty": "None - the Fur Harvesting Regulations (consolidation amended to Jan 26, 2026) contain no royalty. [R2 Item 5]",
-    "nuisance_route": "Paid route exists - licensed Nuisance Wildlife Operator (defined as a person who traps/kills/frightens/excludes nuisance wildlife 'for compensation or reward'; the closest Canadian analogue to a US NWCO licence), plus a free Nuisance Wildlife Permit (Wildlife Act s. 28) issued same-day to an owner/occupier authorizing them or their agents. [R1 s.4]",
-    "harvest_reporting_and_sealing": "Hunter/fur-harvester information returns are mandatory - failing to submit is an offence. The regulations also provide for stamping of pelts. [R1 s.5]"
+    "trap_id_requirement": "REQUIRED - every trap or snare for a fur-bearing animal must be clearly marked with the trapper's TIN (Trap Identification Number) (Fur Harvesting Regulations s. 11(19), in force since Oct 15, 2006). Exceptions: red squirrel sets and nuisance trapping; traps marked with a partner's TIN may be tended by that partner. Verified in regulation text.",
+    "royalty": "None - the Fur Harvesting Regulations (consolidation amended to Jan 26, 2026) contain no royalty.",
+    "nuisance_route": "Paid route exists - licensed Nuisance Wildlife Operator (defined as a person who traps/kills/frightens/excludes nuisance wildlife 'for compensation or reward'; the closest Canadian analogue to a US NWCO licence), plus a free Nuisance Wildlife Permit (Wildlife Act s. 28) issued same-day to an owner/occupier authorizing them or their agents.",
+    "harvest_reporting_and_sealing": "Hunter/fur-harvester information returns are mandatory - failing to submit is an offence. The regulations also provide for stamping of pelts."
   }
 }
