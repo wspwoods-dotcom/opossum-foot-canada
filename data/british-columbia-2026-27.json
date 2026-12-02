@@ -262,7 +262,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Certified killing traps and certified restraining (cage) traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75).",
       "county_notes": ""
@@ -349,7 +349,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Black bear is both a fur bearing animal (B.C. Reg. 168/90 s. 16(c)) and big game. No open season on white or blue (Glacier) colour-phase black bear, a black bear under 2 years old, or a black bear accompanying one (B.C. Reg. 338/82 s. 3.07). Black bear may not be trapped by placing bait or by using a dead animal or part of it as bait (Synopsis p. 75). No trapping season is listed for Regions 1 or 2 in the p. 76 table. Black bear is also hunted under regional General Open Seasons (Hunting Regulation); those hunting seasons are not listed here.",
       "county_notes": ""
@@ -460,8 +460,8 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence",
-        "compulsory_reporting"
+        "Trapping licence",
+        "Compulsory reporting"
       ],
       "notes": "Certified killing traps and certified restraining traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). No trapping season listed for Regions 1, 6, 7A or 7B. Hunting seasons for Regions 1, 3, 4, 6, 7A and 7B are not listed here.",
       "county_notes": ""
@@ -692,7 +692,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "No certified trap required for coyote killing traps under the current AIHTS mandate (Synopsis p. 72). B.C. is considering restricting live restraining traps for coyotes to certified traps from 2028-2029. Hunting seasons for Regions 1, 3 and 4 are not listed here.",
       "county_notes": ""
@@ -731,10 +731,10 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence",
-        "compulsory_reporting"
+        "Trapping licence",
+        "Compulsory reporting"
       ],
-      "notes": "Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). The 2026-2028 Synopsis Provincial Trapping Seasons table (p. 76) lists a fisher season ONLY for MUs 6-19 to 6-27 and Region 7B; no open season is listed elsewhere. Fisher trapping seasons are closed across the range of the Columbian population (Central Interior; red-listed, 272-558 mature individuals per the 2025 BC Conservation Data Centre re-assessment). BUT Schedule 3.08 of B.C. Reg. 338/82 carries MU-level 'No open season' entries for fisher in parts of Regions 3 and 5, which implied a broader base season; those entries came from a superseded pre-2021 version of the regulation and were repealed in 2021 (see below). Fisher exclusion boxes are required for listed 120-size box sets on land in MUs 3-30, 3-31, 5-1, 5-2, 5-12, 5-13 and 5-14 (B.C. Reg. 338/82 s. 3.04.1, added 2026). All fishers trapped in an open season must be Compulsory Reported within 15 days of the season end; fishers incidentally trapped where there is no open season must be Compulsory Inspected (carcass and pelt) within 30 days of the kill. The Schedule 3.08 Region 3/Region 5 fisher entries in older versions were from a superseded pre-2021 version; B.C. Reg. 220/2021 closed the Region 3 and Region 5 base seasons and repealed those rows. Current Schedule 3.07 closes Regions 1-5 and 8 at region level; the open season is Nov. 1 – Feb. 15 in MUs 6-19 to 6-27 and the Region 7B (Peace) MUs only, per Schedules 3.07/3.08. Shaman Island (part of MU 6-25) is listed in B.C. Reg. 76/84, Schedule 3, item 67 under s. 4, a no-shooting closure that expressly excepts the trapping of furbearing animals, so the fisher season applies there; the regulation closes trapping only under ss. 2 and 8.1, where no exception appears and Shaman Island is not listed.",
+      "notes": "Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04). The only open fisher season is Nov. 1 – Feb. 15 in MUs 6-19 to 6-27 and the Region 7B (Peace) MUs; there is no open season anywhere else, including the range of the Columbian population (Central Interior; red-listed, 272-558 mature individuals per the 2025 BC Conservation Data Centre re-assessment). Older versions of the regulation suggested base seasons in parts of Regions 3 and 5; those were closed and the entries repealed in 2021 (B.C. Reg. 220/2021), and Regions 1-5 and 8 are closed at region level. Fisher exclusion boxes are required for listed 120-size box sets on land in MUs 3-30, 3-31, 5-1, 5-2, 5-12, 5-13 and 5-14 (B.C. Reg. 338/82 s. 3.04.1, added 2026). All fishers trapped in an open season must be Compulsory Reported within 15 days of the season end; fishers incidentally trapped where there is no open season must be Compulsory Inspected (carcass and pelt) within 30 days of the kill. Shaman Island (part of MU 6-25) sits in a no-shooting closure that expressly excepts trapping, so the fisher season applies there.",
       "county_notes": ""
     },
     {
@@ -795,9 +795,9 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
-      "notes": "No certified trap required for fox under the current AIHTS mandate (Synopsis p. 72). No fox trapping season listed for Region 8. The table's 'Fox' row is read as red fox; Arctic fox, kit fox and grey fox are designated fur bearing animals (B.C. Reg. 168/90 s. 16(h)-(j)) but do not occur in B.C. and have no season rows.",
+      "notes": "No certified trap required for fox under the current AIHTS mandate (Synopsis p. 72). No fox trapping season listed for Region 8. Fox seasons here are for red fox. Arctic fox, kit fox and grey fox are designated furbearing animals (B.C. Reg. 168/90 s. 16(h)-(j)) but do not occur in B.C. and have no season.",
       "county_notes": ""
     },
     {
@@ -978,7 +978,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Certified killing traps and certified restraining traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). No trapping season listed for Regions 1 or 2. Hunting seasons for Regions 1, 2, 3 and 4 are not listed here. No open season in MU 7-1 (Schedule 3.08 Region 7 lynx entry, as substituted by B.C. Reg. 97/2026 App. 6 s. 4(b)).",
       "county_notes": ""
@@ -1065,7 +1065,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). Marten trappers in MUs 3-30, 3-31, 5-1, 5-2, 5-12, 5-13 and 5-14 must house listed 120-size traps in a fisher exclusion box when set on land (B.C. Reg. 338/82 s. 3.04.1).",
       "county_notes": ""
@@ -1176,7 +1176,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "No certified trap required for mink under the current AIHTS mandate (Synopsis p. 72). Regulation name Mustela vison; current accepted taxonomy is Neogale vison.",
       "county_notes": ""
@@ -1311,7 +1311,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Certified killing traps required, including 'any jaw-type killing trap' for muskrat (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). Underwater: any jaw-type trap set as a submersion set that exerts clamping force and keeps the animal underwater.",
       "county_notes": ""
@@ -1446,7 +1446,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). A CITES export permit is required to export river otter out of Canada (Synopsis p. 16). Regulation name Lutra canadensis; current accepted taxonomy is Lontra canadensis.",
       "county_notes": ""
@@ -1629,7 +1629,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). B.C. is considering restricting live box/cage traps for raccoons to AIHTS-certified traps only from the 2028-2029 trapping year (Synopsis p. 72). Raccoon hunting seasons for Regions 3, 4 and 7B are not listed here; no raccoon hunting season appears for Region 7B in the General Open Seasons table.",
       "county_notes": ""
@@ -1716,9 +1716,9 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
-      "notes": "No certified trap required for skunk under the current AIHTS mandate (Synopsis p. 72). The table's 'Skunk' row is read as striped skunk; spotted skunk is a designated fur bearing animal with no separate season row - whether the 'Skunk' season covers it has not been confirmed by the ministry. Skunk hunting seasons for Regions 3, 4, 5, 6, 7A and 7B are not listed here.",
+      "notes": "No certified trap required for skunk under the current AIHTS mandate (Synopsis p. 72). The skunk season is for striped skunk. Spotted skunk is a designated furbearing animal with no season of its own, and whether the skunk season covers it has not been confirmed by the ministry (see Spotted skunk — shown closed). Skunk hunting seasons for Regions 3, 4, 5, 6, 7A and 7B are not listed here.",
       "county_notes": ""
     },
     {
@@ -1803,9 +1803,9 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
-      "notes": "B.C. regulates Douglas, northern flying and red squirrels as one 'SQUIRREL' group in the Provincial Trapping Seasons table (p. 76); the three species are listed as separate entries with identical season rows. No certified trap required for squirrel under the current AIHTS mandate (Synopsis p. 72). Ground squirrels are excluded from the furbearer definition.",
+      "notes": "B.C. sets one squirrel season covering Douglas, northern flying and red squirrels together; the season shown is the same for all three. No certified trap required for squirrel under the current AIHTS mandate (Synopsis p. 72). Ground squirrels are excluded from the furbearer definition.",
       "county_notes": ""
     },
     {
@@ -1890,9 +1890,9 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
-      "notes": "B.C. regulates Douglas, northern flying and red squirrels as one 'SQUIRREL' group in the Provincial Trapping Seasons table (p. 76); the three species are listed as separate entries with identical season rows. No certified trap required for squirrel under the current AIHTS mandate (Synopsis p. 72). Ground squirrels are excluded from the furbearer definition.",
+      "notes": "B.C. sets one squirrel season covering Douglas, northern flying and red squirrels together; the season shown is the same for all three. No certified trap required for squirrel under the current AIHTS mandate (Synopsis p. 72). Ground squirrels are excluded from the furbearer definition.",
       "county_notes": ""
     },
     {
@@ -1977,9 +1977,9 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
-      "notes": "B.C. regulates Douglas, northern flying and red squirrels as one 'SQUIRREL' group in the Provincial Trapping Seasons table (p. 76); the three species are listed as separate entries with identical season rows. No certified trap required for squirrel under the current AIHTS mandate (Synopsis p. 72). Ground squirrels are excluded from the furbearer definition.",
+      "notes": "B.C. sets one squirrel season covering Douglas, northern flying and red squirrels together; the season shown is the same for all three. No certified trap required for squirrel under the current AIHTS mandate (Synopsis p. 72). Ground squirrels are excluded from the furbearer definition.",
       "county_notes": ""
     },
     {
@@ -2040,9 +2040,9 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
-      "notes": "B.C. regulates least, long-tailed and short-tailed weasels as one 'WEASEL' group in the Provincial Trapping Seasons table (p. 76); the three species are listed as separate entries with identical season rows except where noted. Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75).",
+      "notes": "B.C. sets one weasel season covering least, long-tailed and short-tailed weasels together; the season shown is the same for all three except where noted. Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75).",
       "county_notes": ""
     },
     {
@@ -2103,9 +2103,9 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
-      "notes": "B.C. regulates least, long-tailed and short-tailed weasels as one 'WEASEL' group in the Provincial Trapping Seasons table (p. 76); the three species are listed as separate entries with identical season rows except where noted. Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). There is no open season for long-tailed weasel in MUs 2-3, 2-4, 2-6, 2-18 and 2-19 (table footnote, p. 76).",
+      "notes": "B.C. sets one weasel season covering least, long-tailed and short-tailed weasels together; the season shown is the same for all three except where noted. Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). There is no open season for long-tailed weasel in MUs 2-3, 2-4, 2-6, 2-18 and 2-19.",
       "county_notes": ""
     },
     {
@@ -2166,9 +2166,9 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
-      "notes": "B.C. regulates least, long-tailed and short-tailed weasels as one 'WEASEL' group in the Provincial Trapping Seasons table (p. 76); the three species are listed as separate entries with identical season rows except where noted. Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75).",
+      "notes": "B.C. sets one weasel season covering least, long-tailed and short-tailed weasels together; the season shown is the same for all three except where noted. Certified killing traps required (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75).",
       "county_notes": ""
     },
     {
@@ -2613,8 +2613,8 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence",
-        "compulsory_reporting"
+        "Trapping licence",
+        "Compulsory reporting"
       ],
       "notes": "Certified restraining traps required for wolf (AIHTS; B.C. Reg. 338/82 Schedule 3.04; Synopsis pp. 74-75). Killing snares in the Kootenay Region are limited to Dec 1 - Mar 31. A CITES export permit is required to export wolf out of Canada (Synopsis p. 16). Wolf is both a fur bearing animal (B.C. Reg. 168/90 s. 16(b)) and big game (Wildlife Act s. 1). Hunting seasons for Regions 1, 3 and 4 are not listed here.",
       "county_notes": ""
@@ -2749,8 +2749,8 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence",
-        "compulsory_reporting"
+        "Trapping licence",
+        "Compulsory reporting"
       ],
       "notes": "No certified trap required for wolverine under the current AIHTS mandate (Synopsis p. 72). No trapping season listed for Regions 1, 2, 4 or 8. Compulsory Reporting of wolverine in Regions 5, 6, 7A and 7B within 15 days of the season end; the pelt of a wolverine trapped in Region 3 during an open season must be Compulsory Inspected within 15 days after the last day of the continuous season. Hunting seasons for Regions 1, 2, 3, 4, 5 and 8 are not listed here.",
       "county_notes": ""
@@ -2788,7 +2788,7 @@
       "season_status": "closed",
       "seasons": [],
       "permit_requirements": [],
-      "notes": "Designated a fur bearing animal (B.C. Reg. 168/90 s. 16(y)) but no species-specific season row exists in the Provincial Trapping Seasons table (p. 76) or in Schedules 3.07/3.08 of B.C. Reg. 338/82 - the table's 'Skunk' row is read as striped skunk. Whether the 'Skunk' season legally covers spotted skunk has not been confirmed; this entry is shown as closed until the ministry confirms. Do not trap spotted skunk. The current consolidated B.C. Reg. 338/82 contains no spotted-skunk season row and the word \"spotted\" does not appear anywhere in the regulation; the single Schedule 3.07 \"Skunk\" row is the only skunk season and s. 3.01 does not define \"skunk\", so whether that row covers spotted skunk requires a ministry ruling. It is shown as closed here.",
+      "notes": "Spotted skunk is a designated furbearing animal (B.C. Reg. 168/90 s. 16(y)), but B.C. sets no season for it: the regulation's single skunk season is read as striped skunk, and the regulation does not say whether it covers spotted skunk. Shown as closed until the ministry confirms. Do not trap spotted skunk.",
       "county_notes": ""
     }
   ],
