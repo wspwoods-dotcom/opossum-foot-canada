@@ -242,7 +242,7 @@
             "possession_limit": null,
             "limit_notes": "No quota stated in Schedule A - unlimited (M.R. 245/90 s. 3(2))."
           },
-          "notes": "M.R. 245/90 Schedule A: all other areas, October 1 to May 31. Same dates as the open trapping area row; Schedule A lists the two area groups separately, so both rows are kept."
+          "notes": "M.R. 245/90 Schedule A: all other areas, October 1 to May 31."
         }
       ],
       "permit_requirements": [
@@ -1142,7 +1142,7 @@
             "possession_limit": null,
             "limit_notes": "No quota stated in Schedule A - unlimited (M.R. 245/90 s. 3(2))."
           },
-          "notes": "M.R. 245/90 Schedule A: Gypsumville, Camperduck A, and Camperduck B Registered Trapline Sections, March 1 to April 30. Note the drafting overlap: Schedule A also places the Interlake district (which contains Gypsumville) in the October 14 to May 31 group, while naming Gypsumville separately here with a spring-only season. Both rows are shown exactly as written in Schedule A; the specific spring-only row governs Gypsumville."
+          "notes": "M.R. 245/90 Schedule A: Gypsumville, Camperduck A, and Camperduck B Registered Trapline Sections, March 1 to April 30. Note the overlap: Schedule A also places the Interlake district (which contains Gypsumville) in the October 14 to May 31 group, while naming Gypsumville separately here with a spring-only season — the specific spring-only season governs Gypsumville."
         },
         {
           "method": "trapping",
