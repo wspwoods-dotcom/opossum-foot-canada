@@ -170,8 +170,8 @@
         }
       ],
       "permit_requirements": [
-        "trapper_beaver_licence",
-        "beaver_trapline_licence"
+        "Trapper beaver licence",
+        "Beaver trapline licence"
       ],
       "notes": "Beaver is managed separately from the other furbearers: a Trapper's Beaver Licence or, on the Island, a Beaver Trapline Licence is required — the General Trapper's Licence does not cover beaver (Wild Life Regulations, CNLR 1156/96, s. 10(1)). Island trapline system: a Beaver Trapline Licence covers an assigned trapline in a Beaver Management Area, and a person may not hold both a Trapper's Beaver Licence and a Beaver Trapline Licence (s. 27(7)). Beaver pelts must be pelted and stamped within 14 days after the close of the season (s. 28).",
       "county_notes": ""
@@ -258,7 +258,7 @@
         }
       ],
       "permit_requirements": [
-        "general_trapper_licence"
+        "General trapper licence"
       ],
       "notes": "Certified killing traps required (AIHTS): on land, a trap listed in Schedule C of NLR 71/18; underwater, any jaw-type trap set as a submersion set is permitted. Foothold traps for muskrat must be set as submersion sets (NLR 71/18, s. 5(1)).",
       "county_notes": ""
@@ -345,7 +345,7 @@
         }
       ],
       "permit_requirements": [
-        "general_trapper_licence"
+        "General trapper licence"
       ],
       "notes": "Certified killing traps required (AIHTS; Schedule C of NLR 71/18). Foothold traps for otter must be set as submersion sets (NLR 71/18, s. 5(1)).",
       "county_notes": ""
@@ -432,7 +432,7 @@
         }
       ],
       "permit_requirements": [
-        "general_trapper_licence"
+        "General trapper licence"
       ],
       "notes": "American mink. The AIHTS does not apply to mink in Newfoundland and Labrador — no certified trap is required (2026-27 Hunting and Trapping Guide). Foothold traps for mink must be set as submersion sets (NLR 71/18, s. 5(1)).",
       "county_notes": ""
@@ -519,7 +519,7 @@
         }
       ],
       "permit_requirements": [
-        "general_trapper_licence"
+        "General trapper licence"
       ],
       "notes": "Listed as 'Ermine, weasel' in the Open Seasons Order, 2026-2027. Certified killing traps required (AIHTS; Schedule C of NLR 71/18).",
       "county_notes": ""
@@ -702,8 +702,8 @@
         }
       ],
       "permit_requirements": [
-        "general_trapper_licence",
-        "small_game_licence"
+        "General trapper licence",
+        "Small game licence"
       ],
       "notes": "Red squirrel is both a furbearer (trapping, under a General Trapper's Licence) and a small game species (shooting, under a small game licence) — it is named in the definition of small game in the Wild Life Regulations, s. 2. The AIHTS does not apply to squirrel. Small game snaring is restricted to 22-gauge brass wire or six-strand braided picture cord (guide).",
       "county_notes": ""
@@ -790,7 +790,7 @@
         }
       ],
       "permit_requirements": [
-        "general_trapper_licence"
+        "General trapper licence"
       ],
       "notes": "'Fox, coloured' in the Open Seasons Order — the red fox in all colour phases (red, cross, silver and black). The AIHTS does not apply to fox in Newfoundland and Labrador. On the Island, a trapper may also shoot fox during the open trapping season with a centre-fire rifle not greater than .225 calibre or a shotgun using shot size 2 or larger (Wild Life Regulations, s. 14(4)(b)); in Labrador, holders of a general trapper's licence may use firearms to harvest furbearers during the trapping season.",
       "county_notes": ""
@@ -877,7 +877,7 @@
         }
       ],
       "permit_requirements": [
-        "general_trapper_licence"
+        "General trapper licence"
       ],
       "notes": "'Fox, white' in the Open Seasons Order. The AIHTS does not apply to fox in Newfoundland and Labrador.",
       "county_notes": ""
@@ -988,7 +988,7 @@
         }
       ],
       "permit_requirements": [
-        "general_trapper_licence"
+        "General trapper licence"
       ],
       "notes": "Certified traps required (AIHTS): Schedule C killing traps or certified restraining traps (NLR 71/18); in Labrador only certified killing traps or snares may be used for lynx (NLR 71/18, s. 9(1)). Island lynx must be registered and the pelt stamped on or before February 9, 2027 (Open Seasons Order, s. 5(5)); a lynx taken accidentally on the Island must be surrendered to the minister within seven days (NLR 71/18, s. 9(2)). On the Island, a trapper may also shoot lynx during the open trapping season with a centre-fire rifle not greater than .225 calibre or a shotgun using shot size 2 or larger (Wild Life Regulations, s. 14(4)(b)).",
       "county_notes": ""
@@ -1147,8 +1147,8 @@
         }
       ],
       "permit_requirements": [
-        "general_trapper_licence",
-        "wolf_shooting_licence"
+        "General trapper licence",
+        "Wolf shooting licence"
       ],
       "notes": "Trapping is under a General Trapper's Licence; shooting is under the combined small game/coyote/wolf licence, which authorizes one wolf by shooting (Wild Life Regulations, s. 15) — the holder of a trapper's licence is not limited to one wolf. The skull or the lower jawbone of each wolf taken must be surrendered to the minister on or before May 14, 2027 (Open Seasons Order, ss. 4(4) and 5(7)). Certified restraining traps for wolf are listed in Schedule C of NLR 71/18; killing neck snares remain permitted (locking device required, and on the Island a breakaway device releasing at 340 kg or less). Wolves are not established on the Island of Newfoundland; the Order nevertheless sets Island wolf seasons, and coyote-wolf hybrids are documented there.",
       "county_notes": ""
@@ -1259,8 +1259,8 @@
         }
       ],
       "permit_requirements": [
-        "general_trapper_licence",
-        "coyote_shooting_licence"
+        "General trapper licence",
+        "Coyote shooting licence"
       ],
       "notes": "Trapping is under a General Trapper's Licence; a separate province-wide shooting season runs under the combined small game/coyote/wolf licence with no bag limit. Certified restraining traps for coyote become mandatory in the 2029-30 season (Fur Institute of Canada implementation schedule, September 2025; 22 models are listed in the 2026-27 guide); until then currently permitted traps and killing neck snares remain legal, and on the Island a neck snare must carry a breakaway device releasing at 340 kg or less (NLR 71/18, s. 4). On the Island, a trapper may also shoot coyote during the open trapping season with a centre-fire rifle not greater than .225 calibre or a shotgun using shot size 2 or larger (Wild Life Regulations, s. 14(4)(b)); in Labrador, general trappers may use firearms to harvest furbearers during the trapping season.",
       "county_notes": ""
@@ -1323,7 +1323,7 @@
         }
       ],
       "permit_requirements": [
-        "general_trapper_licence"
+        "General trapper licence"
       ],
       "notes": "Open in Labrador only — there is NO open season on the Island of Newfoundland (see the separate Newfoundland marten entry: the Island population is protected). Certified killing traps required (AIHTS; Schedule C of NLR 71/18). In Labrador marten-recovery areas, restraining neck snares used for fox, coyote and lynx must meet the marten-protection specifications in NLR 71/18, s. 3(3)-(4).",
       "county_notes": ""
@@ -1434,10 +1434,10 @@
         }
       ],
       "permit_requirements": [
-        "black_bear_licence",
-        "general_trapper_licence"
+        "Black bear licence",
+        "General trapper licence"
       ],
-      "notes": "The same seasons govern trapping and shooting (Open Seasons Order, 2026-2027, s. 7); rows are shown as trapping seasons, with the shooting and bow seasons in the row notes. A black bear licence authorizes two bears. Bear trapping requires a trapper's licence to take black bear by trapping, issued to a black bear licence holder (Wild Life Regulations, Part IV). Bear may be trapped only with an Aldrich foot snare in a covered cubby set, checked daily, with a warning sign posted at the site; cubs under one year of age and females accompanied by cubs under one year may not be taken (guide).",
+      "notes": "The same seasons govern trapping and shooting (Open Seasons Order, 2026-2027, s. 7); the shooting and bow seasons are noted with each season. A black bear licence authorizes two bears. Bear trapping requires a trapper's licence to take black bear by trapping, issued to a black bear licence holder (Wild Life Regulations, Part IV). Bear may be trapped only with an Aldrich foot snare in a covered cubby set, checked daily, with a warning sign posted at the site; cubs under one year of age and females accompanied by cubs under one year may not be taken.",
       "county_notes": ""
     },
     {
