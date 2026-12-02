@@ -100,7 +100,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -108,7 +108,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Rights-based harvest (GNWT Summary 'AH' column): this row records Aboriginal harvest rights - it is NOT a territorial season open to all trappers.",
+          "notes": "Rights-based harvest: this season records Aboriginal harvest rights — it is NOT a territorial season open to all trappers.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -154,7 +154,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -178,7 +178,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -208,7 +208,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -249,11 +249,11 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
-      "notes": "Trapping seasons are the Trapping Regulations seasons as published in the GNWT Summary's Fur Trappers table (GHL rows). Beaver pelts may be discarded where the animal was harvested for meat (wastage exception).",
+      "notes": "Beaver pelts may be discarded where the animal was harvested for meat (wastage exception).",
       "county_notes": ""
     },
     {
@@ -267,7 +267,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -275,7 +275,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Rights-based harvest (GNWT Summary 'AH' column): this row records Aboriginal harvest rights - it is NOT a territorial season open to all trappers.",
+          "notes": "Rights-based harvest: this season records Aboriginal harvest rights — it is NOT a territorial season open to all trappers.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -321,7 +321,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -329,7 +329,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "No GHL trapping row is published for Zones G or I in the Summary's fur-trapper table.",
+          "notes": "No General Hunting Licence (GHL) trapping season is published for Zones G or I.",
           "open_date": "2026-11-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -362,9 +362,9 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
       "notes": "Coyote is a furbearer in the NWT table (unlike Ontario, where it is small game). No CITES permit is required for coyote.",
       "county_notes": ""
@@ -380,7 +380,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -388,7 +388,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Rights-based harvest (GNWT Summary 'AH' column): this row records Aboriginal harvest rights - it is NOT a territorial season open to all trappers.",
+          "notes": "Rights-based harvest: this season records Aboriginal harvest rights — it is NOT a territorial season open to all trappers.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -434,7 +434,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -458,7 +458,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -511,11 +511,11 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
-      "notes": "Listed as 'Ermine' (stoat) in the Wildlife Act wastage list and the Summary table. See Least weasel (closed entry): the table does not state whether the ermine rows extend to least weasel.",
+      "notes": "Ermine (stoat) is named in the Wildlife Act wastage list. Whether these seasons extend to least weasel is not stated in territorial sources — least weasel is shown as closed (see Least weasel).",
       "county_notes": ""
     },
     {
@@ -529,7 +529,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -537,7 +537,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Rights-based harvest (GNWT Summary 'AH' column): this row records Aboriginal harvest rights - it is NOT a territorial season open to all trappers.",
+          "notes": "Rights-based harvest: this season records Aboriginal harvest rights — it is NOT a territorial season open to all trappers.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -583,7 +583,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -636,9 +636,9 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
       "notes": "",
       "county_notes": ""
@@ -654,7 +654,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -662,7 +662,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Rights-based harvest (GNWT Summary 'AH' column): this row records Aboriginal harvest rights - it is NOT a territorial season open to all trappers.",
+          "notes": "Rights-based harvest: this season records Aboriginal harvest rights — it is NOT a territorial season open to all trappers.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -708,7 +708,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -732,7 +732,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -774,7 +774,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -803,11 +803,11 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
-      "notes": "The Summary's table says only 'Fox' and does not distinguish red fox from Arctic fox; the Summary does not say whether both species are covered by these rows. Scientific name given is red fox, the species these seasons principally concern.",
+      "notes": "The territory lists fox seasons under 'Fox' generally; these dates are published against red fox. Check with the regional office whether Arctic fox is covered the same way.",
       "county_notes": ""
     },
     {
@@ -821,7 +821,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -829,7 +829,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Exception to the year-round rights-based pattern: for lynx, the Summary publishes an AH season only in area I/LX/01 (Nov 15 - Apr 15). No AH lynx row is published for any other zone.",
+          "notes": "Unlike the year-round rights-based pattern for other species, the AH lynx season applies only in area I/LX/01 (Nov 15 - Apr 15); no AH lynx season is published for any other zone.",
           "open_date": "2026-11-15",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -845,7 +845,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -869,7 +869,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -911,7 +911,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -940,9 +940,9 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
       "notes": "Canada lynx. CITES-listed: a federal CITES export permit is required to export lynx pelts from Canada.",
       "county_notes": ""
@@ -958,7 +958,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -966,7 +966,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Rights-based harvest (GNWT Summary 'AH' column): this row records Aboriginal harvest rights - it is NOT a territorial season open to all trappers.",
+          "notes": "Rights-based harvest: this season records Aboriginal harvest rights — it is NOT a territorial season open to all trappers.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -1012,7 +1012,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1036,7 +1036,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1060,7 +1060,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1084,7 +1084,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1125,9 +1125,9 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
       "notes": "American marten — the backbone species of the Mackenzie Valley fur trade and the Genuine Mackenzie Valley Fur program.",
       "county_notes": ""
@@ -1143,7 +1143,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1151,7 +1151,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Rights-based harvest (GNWT Summary 'AH' column): this row records Aboriginal harvest rights - it is NOT a territorial season open to all trappers.",
+          "notes": "Rights-based harvest: this season records Aboriginal harvest rights — it is NOT a territorial season open to all trappers.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -1197,7 +1197,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1221,7 +1221,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1274,9 +1274,9 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
       "notes": "American mink (formerly Mustela vison / Neovison vison).",
       "county_notes": ""
@@ -1292,7 +1292,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1300,7 +1300,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Rights-based harvest (GNWT Summary 'AH' column): this row records Aboriginal harvest rights - it is NOT a territorial season open to all trappers.",
+          "notes": "Rights-based harvest: this season records Aboriginal harvest rights — it is NOT a territorial season open to all trappers.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -1346,7 +1346,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1370,7 +1370,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1406,7 +1406,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1430,7 +1430,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1459,9 +1459,9 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
       "notes": "Spring muskrat trapping runs into June — the longest furbearer seasons in the territory. Muskrat pelts may be discarded where the animal was harvested for meat (wastage exception).",
       "county_notes": ""
@@ -1477,7 +1477,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1485,7 +1485,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Rights-based harvest (GNWT Summary 'AH' column): this row records Aboriginal harvest rights - it is NOT a territorial season open to all trappers.",
+          "notes": "Rights-based harvest: this season records Aboriginal harvest rights — it is NOT a territorial season open to all trappers.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -1531,7 +1531,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1555,7 +1555,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1608,9 +1608,9 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
       "notes": "North American river otter. CITES-listed: a federal CITES export permit is required to export otter pelts from Canada.",
       "county_notes": ""
@@ -1626,7 +1626,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1634,7 +1634,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Rights-based harvest (GNWT Summary 'AH' column): this row records Aboriginal harvest rights - it is NOT a territorial season open to all trappers.",
+          "notes": "Rights-based harvest: this season records Aboriginal harvest rights — it is NOT a territorial season open to all trappers.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -1680,7 +1680,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1739,9 +1739,9 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
       "notes": "Gray wolf. Dual status: furbearer for trappers, big game ('Carnivores') for hunters. A federal CITES export permit is required to export wolf pelts/hides from Canada.",
       "county_notes": ""
@@ -1757,7 +1757,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No territorial bag limit. This row is the GNWT Summary's span for Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
+            "limit_notes": "No territorial bag limit. This season covers Aboriginal harvesters in their traditional area: rights-based harvest under s. 17 of the Wildlife Act and the land claims is not subject to set territorial seasons or bag limits. It is NOT a territorial open season.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1765,7 +1765,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Rights-based harvest (GNWT Summary 'AH' column): this row records Aboriginal harvest rights - it is NOT a territorial season open to all trappers.",
+          "notes": "Rights-based harvest: this season records Aboriginal harvest rights — it is NOT a territorial season open to all trappers.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -1811,7 +1811,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1835,7 +1835,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Unlimited. The GNWT Summary's fur-trapper tables list the bag limit as 'Unlimited' for every furbearer trapping row; no licence quota is published for NWT trapping (contrast Ontario's licence quotas).",
+            "limit_notes": "Unlimited. No licence quota is published for NWT trapping.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1888,9 +1888,9 @@
         }
       ],
       "permit_requirements": [
-        "general_hunting_licence",
-        "aboriginal_or_treaty_right",
-        "registered_group_trapping_area"
+        "General hunting licence",
+        "Aboriginal or treaty right",
+        "Registered group trapping area"
       ],
       "notes": "Dual status: furbearer for trappers, big game for hunters. Species-at-risk nuance: assessed Not At Risk by the NWT Species at Risk Committee (2014) and NOT listed under the Species at Risk (NWT) Act; federally, COSEWIC assessed the western population Special Concern (2014) and it is listed Special Concern on Schedule 1 of the federal Species at Risk Act (2018). The open trapping season continues. Latin name as stated in GNWT's Species at Risk in the NWT guide.",
       "county_notes": ""
@@ -1940,7 +1940,7 @@
       "season_status": "closed",
       "seasons": [],
       "permit_requirements": [],
-      "notes": "Striped skunk is named in the Wildlife Act pelt-wastage list, so harvest plainly occurs, but NO skunk season table appears in the GNWT Summary's fur-trapper section and no trapping season appears in published territorial sources. Shown as closed.",
+      "notes": "Striped skunk is named in the Wildlife Act pelt-wastage list, so harvest plainly occurs, but the territory publishes no trapping season for skunk. Shown as closed.",
       "county_notes": ""
     },
     {
@@ -1952,7 +1952,7 @@
       "season_status": "closed",
       "seasons": [],
       "permit_requirements": [],
-      "notes": "Named separately from ermine in the Wildlife Act pelt-wastage list, but the Summary's fur-trapper table publishes only 'Ermine' rows. Whether the ermine seasons extend to least weasel is not stated in territorial sources — shown as closed here.",
+      "notes": "Named separately from ermine in the Wildlife Act pelt-wastage list, but the territory publishes seasons only under 'Ermine' and does not say whether they extend to least weasel — shown as closed.",
       "county_notes": ""
     },
     {
@@ -1974,7 +1974,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "General Hunting Licence (GHL) season, Trapping Regulations (R-023-92), Schedule A item 61.1: “Squirrel, Red” open July 1 – June 30 in Zones D, G, I, R (except area R/TC/01), S and U. From the consolidated regulation text (office consolidation to R-092-2019); squirrels do not appear in the GNWT Summary's fur-trapper tables.",
+          "notes": "General Hunting Licence (GHL) season, Trapping Regulations (R-023-92), Schedule A item 61.1: “Squirrel, Red” open July 1 – June 30 in Zones D, G, I, R (except area R/TC/01), S and U.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -2019,7 +2019,7 @@
         }
       ],
       "permit_requirements": [],
-      "notes": "No trapping season is published for this species in the GNWT Summary. Small game HUNTING seasons exist (see note). Licensed trappers also face land-claim exclusivity: see license_summary.land_claims. Small game hunting (Summary p. 50-52): resident unlimited; non-resident / non-resident alien daily bag 5, possession 10; Jul 1 - Jun 30. A licensed trapper may not harvest red squirrel in the Inuvialuit Settlement Region, Gwich'in Settlement Area or Sahtu Settlement Area, or on Tłı̨chǫ lands, without the land-claim organization's permission (ECC). Whether a GHL trapping season exists outside settlement lands is not published. The Trapping Regulations (R-023-92), Schedule A item 61.1, DO set a General Hunting Licence season for red squirrel (July 1 – June 30; Zones D, G, I, R except R/TC/01, S, U) — see the season row. The opening statement above describes the GNWT Summary only.",
+      "notes": "The Trapping Regulations (R-023-92), Schedule A item 61.1, set a General Hunting Licence season for red squirrel (July 1 – June 30; Zones D, G, I, R except R/TC/01, S, U) — see the season below; the territory's summary for trappers publishes no red squirrel season of its own. Small game hunting: resident unlimited; non-resident / non-resident alien daily bag 5, possession 10; Jul 1 - Jun 30. A licensed trapper may not harvest red squirrel in the Inuvialuit Settlement Region, Gwich'in Settlement Area or Sahtu Settlement Area, or on Tłı̨chǫ lands, without the land-claim organization's permission (ECC). Licensed trappers also face land-claim exclusivity (see this territory's licence summary).",
       "county_notes": ""
     },
     {
@@ -2031,7 +2031,7 @@
       "season_status": "closed",
       "seasons": [],
       "permit_requirements": [],
-      "notes": "No trapping season is published for this species in the GNWT Summary. Small game HUNTING seasons exist (see note). Licensed trappers also face land-claim exclusivity: see license_summary.land_claims. Small game hunting: resident unlimited; non-resident / non-resident alien daily bag 5, possession 10; Jul 1 - Jun 30; Zones D, R, U only. A licensed trapper may not harvest marmot in the Inuvialuit Settlement Region, Gwich'in Settlement Area or Sahtu Settlement Area without the land-claim organization's permission (ECC). The Summary says only 'Marmots'; the NWT species is the hoary marmot.",
+      "notes": "The territory publishes no trapping season for marmot. Small game HUNTING seasons exist. Licensed trappers also face land-claim exclusivity (see this territory's licence summary). Small game hunting: resident unlimited; non-resident / non-resident alien daily bag 5, possession 10; Jul 1 - Jun 30; Zones D, R, U only. A licensed trapper may not harvest marmot in the Inuvialuit Settlement Region, Gwich'in Settlement Area or Sahtu Settlement Area without the land-claim organization's permission (ECC). The territory lists 'Marmots' generally; the NWT species is the hoary marmot.",
       "county_notes": ""
     },
     {
@@ -2043,7 +2043,7 @@
       "season_status": "closed",
       "seasons": [],
       "permit_requirements": [],
-      "notes": "No trapping season is published for this species in the GNWT Summary. Small game HUNTING seasons exist (see note). Licensed trappers also face land-claim exclusivity: see license_summary.land_claims. Small game hunting ('Hare, all species'): resident unlimited; non-resident / non-resident alien daily bag 5, possession 10; Jul 1 - Jun 30; Zones D, G, R, S, U (no Zone I row). A licensed trapper may not harvest hare in the Inuvialuit Settlement Region without the land-claim organization's permission (ECC). Snowshoe hare is the principal trapped hare historically; Arctic hare occurs in Zone I, where no small game hare row is published.",
+      "notes": "The territory publishes no trapping season for hare. Small game hunting ('Hare, all species'): resident unlimited; non-resident / non-resident alien daily bag 5, possession 10; Jul 1 - Jun 30; Zones D, G, R, S, U (no Zone I season). A licensed trapper may not harvest hare in the Inuvialuit Settlement Region without the land-claim organization's permission (ECC). Snowshoe hare is the principal trapped hare historically; Arctic hare occurs in Zone I, where no small game hare season is published. Licensed trappers also face land-claim exclusivity (see this territory's licence summary).",
       "county_notes": ""
     },
     {
@@ -2055,7 +2055,7 @@
       "season_status": "closed",
       "seasons": [],
       "permit_requirements": [],
-      "notes": "No trapping season is published for this species in the GNWT Summary. Small game HUNTING seasons exist (see note). Licensed trappers also face land-claim exclusivity: see license_summary.land_claims. Small game hunting ('Groundhog'): resident unlimited; non-resident / non-resident alien daily bag 5, possession 10; Jul 1 - Jun 30; Zones D, G, I, R, S, U. A licensed trapper may not harvest woodchuck on Tłı̨chǫ lands without permission (ECC).",
+      "notes": "The territory publishes no trapping season for woodchuck. Small game hunting ('Groundhog'): resident unlimited; non-resident / non-resident alien daily bag 5, possession 10; Jul 1 - Jun 30; Zones D, G, I, R, S, U. A licensed trapper may not harvest woodchuck on Tłı̨chǫ lands without permission (ECC). Licensed trappers also face land-claim exclusivity (see this territory's licence summary).",
       "county_notes": ""
     },
     {
@@ -2077,7 +2077,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "General Hunting Licence (GHL) season, Trapping Regulations (R-023-92), Schedule A item 61: “Squirrel (all species other than red)” open July 1 – June 30 in Zones D, G, I, R, S and U. From the consolidated regulation text (office consolidation to R-092-2019); squirrels do not appear in the GNWT Summary's fur-trapper tables.",
+          "notes": "General Hunting Licence (GHL) season, Trapping Regulations (R-023-92), Schedule A item 61: “Squirrel (all species other than red)” open July 1 – June 30 in Zones D, G, I, R, S and U.",
           "open_date": "2026-07-01",
           "open_time": null,
           "timezone": "America/Yellowknife",
@@ -2122,7 +2122,7 @@
         }
       ],
       "permit_requirements": [],
-      "notes": "No trapping season is published for this species in the GNWT Summary. Small game HUNTING seasons exist (see note). Licensed trappers also face land-claim exclusivity: see license_summary.land_claims. Small game hunting: resident unlimited; non-resident / non-resident alien daily bag 5, possession 10; Jul 1 - Jun 30; Zones D, R, S, U. A licensed trapper may not harvest ground squirrel in the Inuvialuit Settlement Region or the Gwich'in Settlement Area without the land-claim organization's permission (ECC). The NWT species is the Arctic ground squirrel. The Trapping Regulations (R-023-92), Schedule A item 61, DO set a General Hunting Licence season for squirrels other than red squirrel — the class that carries this species (July 1 – June 30; Zones D, G, I, R, S, U) — see the season row. The opening statement above describes the GNWT Summary only.",
+      "notes": "The Trapping Regulations (R-023-92), Schedule A item 61, set a General Hunting Licence season for squirrels other than red squirrel — the class that carries this species (July 1 – June 30; Zones D, G, I, R, S, U) — see the season below. Small game hunting: resident unlimited; non-resident / non-resident alien daily bag 5, possession 10; Jul 1 - Jun 30; Zones D, R, S, U. A licensed trapper may not harvest ground squirrel in the Inuvialuit Settlement Region or the Gwich'in Settlement Area without the land-claim organization's permission (ECC). The NWT species is the Arctic ground squirrel. Licensed trappers also face land-claim exclusivity (see this territory's licence summary).",
       "county_notes": ""
     }
   ],
