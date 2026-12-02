@@ -5,7 +5,7 @@
   "season_year": "2026-27",
   "provisional": false,
   "retrieved_at": "2026-12-01",
-  "disclaimer": "Reminder reference only - NOT legal authority. Season dates, zones, and limits are set annually and can change. Always verify current regulations with the Saskatchewan Ministry of Environment before hunting or trapping. Trapping in Saskatchewan is governed by The Wildlife Act, 1998, The Wildlife Regulations, 1981 (W-13.1 Reg 1) and The Fur Animals Open Seasons Regulations (W-13.12 Reg 4). This dataset is for the separate Canada clone of Opossum Foot; it is NOT part of the US app, which stays US-only and untouched.",
+  "disclaimer": "Reminder reference only - NOT legal authority. Season dates, zones, and limits are set annually and can change. Always verify current regulations with the Saskatchewan Ministry of Environment before hunting or trapping. Trapping in Saskatchewan is governed by The Wildlife Act, 1998, The Wildlife Regulations, 1981 (W-13.1 Reg 1) and The Fur Animals Open Seasons Regulations (W-13.12 Reg 4).",
   "sources": [
     {
       "id": "sk-fur-seasons-regs",
@@ -65,7 +65,7 @@
     }
   ],
   "license_summary": {
-    "certified_traps": "Saskatchewan adopts the Fur Institute of Canada certified-trap lists by reference: 'certified trap' and 'certified restraining trap' are defined as traps on the FIC lists certified under AIHTS (The Wildlife Regulations, 1981, s. 2(h.11) and (h.12)). See the 'aihts' section of this dataset.",
+    "certified_traps": "Saskatchewan adopts the Fur Institute of Canada certified-trap lists by reference: 'certified trap' and 'certified restraining trap' are defined as traps on the FIC lists certified under AIHTS (The Wildlife Regulations, 1981, s. 2(h.11) and (h.12)). See the certified-trap lists shown for this province.",
     "course": "First-time trappers must satisfy s. 33(1)(a): be a Saskatchewan resident, hold a firearm safety/hunter education certificate, and either obtain a mark set by the minister on a minister-approved trapping examination, have previously held a lawful trapping licence in Saskatchewan or elsewhere, or have completed a minister-approved trapping course. In practice: a recognized humane trapper education course or an equivalency test at a Ministry of Environment office (pass mark 75%). Courses are delivered by the Saskatchewan Trappers Association in the south and the Northern Saskatchewan Trappers Association in the north. Persons born after January 1, 1971 must graduate from a firearm safety/hunter education course to hold a fur licence. Youth aged 12 to 15 must be accompanied by a parent or guardian when using a firearm while trapping; youth under 16 may not use a firearm while trapping.",
     "fees": "Southern Fur Conservation Area Fur Licence $45; Northern Fur Conservation Area Fur Licence $25; Saskatchewan Resident Youth Fur Licence no fee; Saskatchewan Treaty Indian Fur Licence no fee (The Wildlife Regulations, 1981, Table 3, includes GST; confirmed on saskatchewan.ca). Saskatchewan Wildlife Habitat Licence $20 including GST (s. 37.1); Veteran Wildlife Habitat Licence $0 (s. 37.11). Resident Fur Dealer Licence $65 plus an agent fee (maximum 3 agents); Non-resident Fur Dealer Licence $480 (Table 3).",
     "fur_conservation_areas": "The province is split into two fur conservation areas (The Wildlife Regulations, 1981, s. 55): the Northern Fur Conservation Area (NFCA) - non-leased provincial land north of the Highway 3 / Highway 35 / Highway 49 line to the Manitoba border, plus the North Saskatchewan River / Township 44 block and Duck Mountain Provincial Park - and the Southern Fur Conservation Area (SFCA), the rest of the province. The NFCA is divided into trapping blocks (88 in 1946, per the ministry Fur Program summary), each run by its members through a Representative Council of up to 5 members (s. 56) with a certificate of registration and map (s. 57). A trapper must be voted in by block members to trap there; a licence holder inactive for two years relinquishes block privileges (s. 58). Unallocated vacant Crown land north of the block line is treated as NFCA special areas, open without block membership (ministry Fur Program summary).",
@@ -86,7 +86,7 @@
       "common_name": "Badger",
       "scientific_name": "Taxidea taxus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -125,7 +125,7 @@
       "common_name": "Black bear",
       "scientific_name": "Ursus americanus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -171,7 +171,7 @@
           "zones": [
             {
               "area_type": "wmz_group",
-              "note": "The Open Seasons Game Regulations, 2009 specify which SFCA wildlife management zones are open for black bear hunting; the ministry's 2019 Fur Program summary listed WMZs 30, 34-50, 52-55 and 68N. The current list was not verified in this pass - see known gaps.",
+              "note": "The Open Seasons Game Regulations, 2009 specify which SFCA wildlife management zones are open for black bear hunting; the ministry's 2019 Fur Program summary listed WMZs 30, 34-50, 52-55 and 68N. Check the current regulations for the current list.",
               "zone_id": "SFCA-WMZ-BEAR",
               "zone_name": "Southern Fur Conservation Area wildlife management zones open for black bear"
             }
@@ -205,14 +205,14 @@
       "permit_requirements": [
         "fur_licence"
       ],
-      "notes": "Black bear is 'big game' in Saskatchewan (The Wildlife Regulations, 1981, s. 2(d)). The rows above are the fur-licence trapping seasons; black bear hunting under a big game licence has its own seasons in The Open Seasons Game Regulations, 2009, which are not modelled here. A CITES permit is required to ship bear pelts or parts across international borders.",
+      "notes": "Black bear is 'big game' in Saskatchewan (The Wildlife Regulations, 1981, s. 2(d)). The rows above are the fur-licence trapping seasons; black bear hunting under a big game licence has its own seasons in The Open Seasons Game Regulations, 2009, which are not covered here. A CITES permit is required to ship bear pelts or parts across international borders.",
       "county_notes": ""
     },
     {
       "common_name": "Beaver",
       "scientific_name": "Castor canadensis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -251,7 +251,7 @@
       "common_name": "Bobcat",
       "scientific_name": "Lynx rufus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -290,7 +290,7 @@
       "common_name": "Cougar",
       "scientific_name": "Puma concolor",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -330,7 +330,7 @@
       "common_name": "Coyote",
       "scientific_name": "Canis latrans",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -369,7 +369,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Southern fur conservation area, 'throughout the year' (s. 4(e)(ii)). Modelled as continuous_open with the full season-year span; confirm against the app's season logic before launch.",
+          "notes": "Southern fur conservation area, 'throughout the year' (s. 4(e)(ii)). Shown as open all year.",
           "open_date": "2026-01-01",
           "open_time": null,
           "timezone": "America/Regina",
@@ -393,7 +393,7 @@
       "common_name": "Fisher",
       "scientific_name": "Pekania pennanti",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -432,7 +432,7 @@
       "common_name": "Red fox",
       "scientific_name": "Vulpes vulpes",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -471,7 +471,7 @@
       "common_name": "Arctic fox",
       "scientific_name": "Vulpes lagopus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -510,7 +510,7 @@
       "common_name": "Canada lynx",
       "scientific_name": "Lynx canadensis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -549,7 +549,7 @@
       "common_name": "American marten",
       "scientific_name": "Martes americana",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -588,7 +588,7 @@
       "common_name": "Mink",
       "scientific_name": "Neogale vison",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -627,7 +627,7 @@
       "common_name": "Muskrat",
       "scientific_name": "Ondatra zibethicus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -666,7 +666,7 @@
       "common_name": "River otter",
       "scientific_name": "Lontra canadensis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -705,7 +705,7 @@
       "common_name": "Squirrel",
       "scientific_name": "Tamiasciurus hudsonicus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -744,7 +744,7 @@
       "common_name": "Ermine",
       "scientific_name": "Mustela erminea",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -783,7 +783,7 @@
       "common_name": "Least weasel",
       "scientific_name": "Mustela nivalis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -822,7 +822,7 @@
       "common_name": "Long-tailed weasel",
       "scientific_name": "Neogale frenata",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -861,7 +861,7 @@
       "common_name": "Wolf",
       "scientific_name": "Canis lupus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -893,14 +893,14 @@
       "permit_requirements": [
         "fur_licence"
       ],
-      "notes": "Wolf is 'big game' in Saskatchewan (The Wildlife Regulations, 1981, s. 2(d)). This row is the fur-licence trapping season; wolf hunting under a big game Wolf Licence has its own seasons in The Open Seasons Game Regulations, 2009, which are not modelled here - see known gaps. A CITES permit is required to ship wolf pelts or parts across international borders. The ministry's Wolf Management Area program lets participating rural municipalities designate residents who may kill wolves without a licence at any time on lands where they have permission (a fur licence is still required to sell the pelts).",
+      "notes": "Wolf is 'big game' in Saskatchewan (The Wildlife Regulations, 1981, s. 2(d)). This row is the fur-licence trapping season; wolf hunting under a big game Wolf Licence has its own seasons in The Open Seasons Game Regulations, 2009, which are not covered here. A CITES permit is required to ship wolf pelts or parts across international borders. The ministry's Wolf Management Area program lets participating rural municipalities designate residents who may kill wolves without a licence at any time on lands where they have permission (a fur licence is still required to sell the pelts).",
       "county_notes": ""
     },
     {
       "common_name": "Wolverine",
       "scientific_name": "Gulo gulo",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -939,7 +939,7 @@
       "common_name": "Raccoon",
       "scientific_name": "Procyon lotor",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -954,7 +954,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "No season is set for raccoon in The Fur Animals Open Seasons Regulations; the ministry's Fur Program summary lists 'Open Season'. A fur licence is required to trap raccoon and to sell raccoon pelts (ministry Fur Program reading of ss. 32(1) and 32(1.1)) - see known gaps.",
+          "notes": "No season is set for raccoon in The Fur Animals Open Seasons Regulations; the ministry's Fur Program summary lists 'Open Season'. A fur licence is required to trap raccoon and to sell raccoon pelts (ministry Fur Program reading of ss. 32(1) and 32(1.1)).",
           "open_date": "2026-01-01",
           "open_time": null,
           "timezone": "America/Regina",
@@ -978,7 +978,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "hunting",
-          "notes": "Any person may hunt raccoons without a licence outside game preserves, refuges, parks and other special areas (s. 4(1)(g)). The ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only - see known gaps.",
+          "notes": "Any person may hunt raccoons without a licence outside game preserves, refuges, parks and other special areas (s. 4(1)(g)). The ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only.",
           "open_date": "2026-01-01",
           "open_time": null,
           "timezone": "America/Regina",
@@ -993,14 +993,14 @@
         }
       ],
       "permit_requirements": [],
-      "notes": "Raccoon has no season in The Fur Animals Open Seasons Regulations and is unprotected wildlife (The Wildlife Regulations, 1981, s. 4(1)(g)): it may be hunted without a licence, year-round, outside special areas. The ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only, with a fur licence required to trap raccoon and to sell pelts. The dataset follows the ministry reading; confirm with the ministry before launch. Species-level permit_requirements is left empty because the hunting row needs no licence; the trapping row's licence requirement is in its notes.",
+      "notes": "Raccoon has no season in The Fur Animals Open Seasons Regulations and is unprotected wildlife (The Wildlife Regulations, 1981, s. 4(1)(g)): it may be hunted without a licence, year-round, outside special areas. The ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only, with a fur licence required to trap raccoon and to sell pelts. Shown following the ministry reading; confirm with the ministry. Species-level permit_requirements is left empty because the hunting row needs no licence; the trapping row's licence requirement is in its notes.",
       "county_notes": ""
     },
     {
       "common_name": "Striped skunk",
       "scientific_name": "Mephitis mephitis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -1015,7 +1015,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "No season is set for skunk in The Fur Animals Open Seasons Regulations; the ministry's Fur Program summary lists 'Open Season'. A fur licence is required to trap skunk and to sell skunk pelts (ministry Fur Program reading of ss. 32(1) and 32(1.1)) - see known gaps.",
+          "notes": "No season is set for skunk in The Fur Animals Open Seasons Regulations; the ministry's Fur Program summary lists 'Open Season'. A fur licence is required to trap skunk and to sell skunk pelts (ministry Fur Program reading of ss. 32(1) and 32(1.1)).",
           "open_date": "2026-01-01",
           "open_time": null,
           "timezone": "America/Regina",
@@ -1039,7 +1039,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "hunting",
-          "notes": "Any person may hunt skunks without a licence outside game preserves, refuges, parks and other special areas (s. 4(1)(f)). The ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only - see known gaps.",
+          "notes": "Any person may hunt skunks without a licence outside game preserves, refuges, parks and other special areas (s. 4(1)(f)). The ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only.",
           "open_date": "2026-01-01",
           "open_time": null,
           "timezone": "America/Regina",
@@ -1054,14 +1054,14 @@
         }
       ],
       "permit_requirements": [],
-      "notes": "Striped skunk has no season in The Fur Animals Open Seasons Regulations and is unprotected wildlife (The Wildlife Regulations, 1981, s. 4(1)(f)): it may be hunted without a licence, year-round, outside special areas. Same licence ambiguity as raccoon - see that entry and known gaps. Species-level permit_requirements is left empty because the hunting row needs no licence; the trapping row's licence requirement is in its notes.",
+      "notes": "Striped skunk has no season in The Fur Animals Open Seasons Regulations and is unprotected wildlife (The Wildlife Regulations, 1981, s. 4(1)(f)): it may be hunted without a licence, year-round, outside special areas. Same licence question as raccoon - see that entry. The hunting row needs no licence; the trapping row's licence requirement is in its notes.",
       "county_notes": ""
     },
     {
       "common_name": "Swift fox",
       "scientific_name": "Vulpes velox",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
@@ -1073,12 +1073,12 @@
       "common_name": "Black-footed ferret",
       "scientific_name": "Mustela nigripes",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
       "permit_requirements": [],
-      "notes": "No open season. Listed as extirpated in The Wild Species at Risk Regulations and reintroduced in southwest Saskatchewan (ministry Fur Program summary); it is expressly excepted from the landowner property-defence killing right (The Wildlife Regulations, 1981, s. 6.2(4)). Its current listing was not re-verified against the current W-13.11 Reg 1 in this pass - see known gaps. Do not trap.",
+      "notes": "No open season. Listed as extirpated in The Wild Species at Risk Regulations and reintroduced in southwest Saskatchewan (ministry Fur Program summary); it is expressly excepted from the landowner property-defence killing right (The Wildlife Regulations, 1981, s. 6.2(4)). Do not trap.",
       "county_notes": ""
     }
   ],
@@ -1540,7 +1540,7 @@
         "models_transcribed": true
       }
     ],
-    "models_note": "Counts are approximate, read from the two-page Fur Institute of Canada table (updated July 22, 2026), not hand-counted line by line. Full model-by-model transcription is a defined follow-on task (see the scoping report). Certification is not the same as current manufacturing: several certified models are legacy/discontinued. Do not present the certified list as a shopping list without a retailer-availability check. Model lists were transcribed in full on Dec 1, 2026 from the Fur Institute of Canada Certified Traps list (July 22, 2026 edition) and are embedded as `models` arrays on each species entry.",
+    "models_note": "Certified-trap model lists are transcribed in full from the Fur Institute of Canada Certified Traps list (July 22, 2026 edition). Certification is not the same as current manufacturing: several certified models are legacy/discontinued, so check retailer availability before relying on a model being sold today.",
     "models_transcribed": true,
     "no_certified_trap_required": [
       "Badger",
@@ -1640,7 +1640,7 @@
   "french_required": false,
   "canada_only": {
     "aihts": {
-      "canada_wide": "AIHTS in force in Canada since 1 June 1999 (Canada, the EU and Russia are parties; the US is not a party). FIC-certified traps mandatory per Phase 1 lists - killing traps: beaver, Canada lynx & bobcat, fisher, marten, muskrat (on land and underwater), otter, raccoon, weasels/ermine; restraining traps: beaver (cage), bobcat, Canada lynx, raccoon, wolf. Conventional steel-jawed leghold restraining traps on land are effectively banned for AIHTS species. Killing neck snares are NOT AIHTS traps and are not FIC-certified; provinces regulate snares separately. [R1 s.2a]",
+      "canada_wide": "AIHTS in force in Canada since 1 June 1999 (Canada, the EU and Russia are parties; the US is not a party). FIC-certified traps mandatory per Phase 1 lists - killing traps: beaver, Canada lynx & bobcat, fisher, marten, muskrat (on land and underwater), otter, raccoon, weasels/ermine; restraining traps: beaver (cage), bobcat, Canada lynx, raccoon, wolf. Conventional steel-jawed leghold restraining traps on land are effectively banned for AIHTS species. Killing neck snares are NOT AIHTS traps and are not FIC-certified; provinces regulate snares separately.",
       "jurisdiction_specific": null
     },
     "check_interval": {
@@ -1650,8 +1650,8 @@
     },
     "tenure": "Two macro-zones: the Northern Fur Conservation Area (fur-block membership - a fur licence can only be bought by members of an existing northern fur block) vs the Southern Fur Conservation Area (open to licensed residents, private-land/permission based). Fur licences are Saskatchewan-resident-only.",
     "trap_id_requirement": "None found - no trap owner-ID marking requirement in the sources searched (follow-up pass, Nov 17); identification runs through licence/tenure and pelt seals instead. A HAL identification number may identify hunting baits and stands on Crown land - not traps.",
-    "royalty": "No royalty currently charged - the per-pelt royalty was removed for 2011/12 (ministerial answer tabled in the Legislative Assembly, March 28, 2011). [R2 Item 5]",
-    "nuisance_route": "Paid route exists, producer/RM-driven - under the SARM/RM Beaver Control Program, trapping a nuisance beaver requires the RM or First Nation band to contract a trapper holding a valid trapping licence; SCIC hires predation specialists where livestock predation persists. Coyotes may be shot year-round in the SFCA without a licence, but trapping them requires a fur licence plus landowner permission. [R1 s.4]",
+    "royalty": "No royalty currently charged - the per-pelt royalty was removed for 2011/12 (ministerial answer tabled in the Legislative Assembly, March 28, 2011).",
+    "nuisance_route": "Paid route exists, producer/RM-driven - under the SARM/RM Beaver Control Program, trapping a nuisance beaver requires the RM or First Nation band to contract a trapper holding a valid trapping licence; SCIC hires predation specialists where livestock predation persists. Coyotes may be shot year-round in the SFCA without a licence, but trapping them requires a fur licence plus landowner permission.",
     "harvest_reporting_and_sealing": "No season-end harvest report is filed by individual trappers, and no pelt sealing exists. Harvest statistics flow from Fur Dealer Returns: resident fur dealers must forward a monthly return to the director on or before the fifth day of each month (s. 41), and raw pelts leaving the province require a Fur Export Permit. The minister may impose a hunter harvest survey as a licence condition (s. 31.4); the Annual Status of Furbearers Survey runs March 1–April 30. NFCA trappers must give the director, on request, any information the director requires (s. 59(2)). One sealing-adjacent regime: a cougar taken under a fur licence requires an immediate possession-permit application, presentation for inspection, and the officer may seal/mark it permanently (s. 31.21)."
   }
 }
