@@ -4,7 +4,7 @@
  * No user data ever passes through here — sets/catches live in
  * localStorage/IndexedDB on the device only.
  */
-var SHELL_CACHE = 'opossum-foot-ca-shell-v6';
+var SHELL_CACHE = 'opossum-foot-ca-shell-v7';
 var TILE_CACHE = 'opossum-foot-ca-tiles-v1';
 var TILE_META_CACHE = 'opossum-foot-tile-meta-v1';
 var MAX_TILES = 2000;
@@ -34,6 +34,8 @@ var SHELL = [
   './manifest.json',
   './version.txt',
   './assets/logo-primary.png',
+  './assets/canada-flag.png',
+  './assets/fonts/cormorant-canada.woff2',
   './assets/icon-mark.png',
   './assets/pin-track.svg',
   './assets/pin-track-ol.png',
