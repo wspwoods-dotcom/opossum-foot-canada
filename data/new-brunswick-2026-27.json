@@ -200,7 +200,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "Certified traps required: Only killing traps prescribed in Schedule A of Reg. 84-124 for this species may be used, under the conditions prescribed in Schedule A (s. 4(4.01)(a)). Live holding traps for beaver must be prescribed in Schedule A.3 (s. 4(4.02)). Leg-hold traps for beaver may only be used as drowning sets with a jaw spread of 22 cm or less (s. 4(4)(f.1)(ii)).",
       "county_notes": ""
@@ -307,7 +307,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "Certified traps required: Only killing traps prescribed in Schedule A of Reg. 84-124 for this species may be used, under the conditions prescribed in Schedule A (s. 4(4.01)(a)). The entire skinned carcass of every otter taken (including head and organs) must be delivered to a district ranger office not later than five days after the last day of the otter season, and the receipt obtained is required before an export permit will be issued for the pelt (s. 4.2). A CITES export permit is required to export otter pelts from Canada (Hunt & Trap guide). Leg-hold traps for otter may only be used as drowning sets with a jaw spread of 22 cm or less (s. 4(4)(f.1)(ii)).",
       "county_notes": ""
@@ -368,7 +368,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "No certified trap is prescribed for mink. A mink trap must be set on the ground not more than three metres from the water's edge, or be a water-base set or a drowning set (s. 4(4)(f.2)). Leg-hold traps for mink may only be used as drowning sets with a jaw spread of 22 cm or less (s. 4(4)(f.1)(ii)).",
       "county_notes": ""
@@ -452,7 +452,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "Certified traps required: Only killing traps prescribed in Schedule A of Reg. 84-124 for this species may be used, under the conditions prescribed in Schedule A (s. 4(4.01)(a)). Schedule A lists separate muskrat models for land use; underwater, any jaw-type trap (body-gripping or leg-hold) set as a submersion set qualifies. No trap or snare may be set inside a muskrat house (s. 4(4)(b)). Leg-hold traps for muskrat may only be used as drowning sets with a jaw spread of 22 cm or less (s. 4(4)(f.1)(ii)).",
       "county_notes": ""
@@ -536,7 +536,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "Certified traps required: Only killing traps prescribed in Schedule A of Reg. 84-124 for this species may be used, under the conditions prescribed in Schedule A (s. 4(4.01)(a)). Early-season (Oct. 1-30) raccoon trapping is restraining-trap only (Schedule A.1, s. 4(4)(f.4)).",
       "county_notes": ""
@@ -622,7 +622,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "No certified trap is prescribed for skunk. Note the split season structure: skunk hunting runs October 1 - December 31 province-wide, but skunk trapping is open only inside the short November-December fisher/marten window.",
       "county_notes": ""
@@ -683,7 +683,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "The regulation's 'squirrel' is the red squirrel, the only squirrel species with a season in New Brunswick. No certified trap is prescribed for squirrel.",
       "county_notes": ""
@@ -721,7 +721,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "Certified traps required: Only killing traps prescribed in Schedule A of Reg. 84-124 for this species may be used, under the conditions prescribed in Schedule A (s. 4(4.01)(a)). The regulation's single 'weasel' entry covers the three weasel species found in New Brunswick (short-tailed weasel / ermine, long-tailed weasel, least weasel); Schedule A's weasel list is a single combined list.",
       "county_notes": ""
@@ -853,7 +853,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "No open season of any kind for coyote in WMZ 27 (s. 4(1.1)(d)). A special coyote control permit (s. 4.1) allows the Minister to authorize out-of-season coyote hunting, trapping or snaring for predation control for a specific 30-day period in a specific location; permit numbers must be affixed to all traps and snares used, and a report is due within 14 days after the permit expires. Coyote may also be hunted under a Bear Licence during bear seasons (guide).",
       "county_notes": ""
@@ -962,7 +962,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "No open season of any kind for fox in WMZ 27 (s. 4(1.1)(d)). The regulation's 'fox' is the red fox, the only fox species established in New Brunswick.",
       "county_notes": ""
@@ -1071,9 +1071,9 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence",
-        "bobcat_authorization",
-        "lock_seal_bobcat_tag"
+        "Fur harvester's licence",
+        "Bobcat authorization",
+        "Lock-seal bobcat tag"
       ],
       "notes": "Tagging is mandatory and immediate: on killing or taking possession of a bobcat, the hunter/trapper must affix an unused lock seal bobcat tag through the eye hole and the mouth of the pelt and fully engage the lock (s. 4.02). Possession of an untagged bobcat pelt is prohibited. The entire skinned carcass (including head and organs) must be delivered to a district ranger office not later than five days after the last day of the bobcat season, and the receipt is required before an export permit will be issued for the pelt (s. 4.2). A CITES export permit is required to export bobcat pelts from Canada (Hunt & Trap guide). No bobcat season in WMZs 26 or 27 (s. 4(1.1)(b)).",
       "county_notes": ""
@@ -1136,7 +1136,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "Certified traps required: Only killing traps prescribed in Schedule A of Reg. 84-124 for this species may be used, under the conditions prescribed in Schedule A (s. 4(4.01)(a)). The entire skinned carcass of every fisher taken (including head and organs) must be delivered to a district ranger office not later than five days after the last day of the fisher season, and the receipt obtained is required before an export permit will be issued for the pelt (s. 4.2). The fisher/marten/skunk trapping season is the shortest in the province: two or three weeks depending on zone group.",
       "county_notes": ""
@@ -1175,7 +1175,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence"
+        "Fur harvester's licence"
       ],
       "notes": "Certified traps required: Only killing traps prescribed in Schedule A of Reg. 84-124 for this species may be used, under the conditions prescribed in Schedule A (s. 4(4.01)(a)). Marten trapping is open ONLY in WMZs 1-13, 15-17 and 20; the licence does not entitle the holder to trap marten in WMZs 14, 18, 19 or 21-27 (s. 4(1.1)(c)). The entire skinned carcass of every marten taken (including head and organs) must be delivered to a district ranger office not later than five days after the last day of the marten season, and the receipt obtained is required before an export permit will be issued for the pelt (s. 4.2).",
       "county_notes": ""
@@ -1236,7 +1236,7 @@
         }
       ],
       "permit_requirements": [
-        "fur_harvesters_licence_or_rabbit_licence"
+        "Fur harvester's licence or rabbit licence"
       ],
       "notes": "The regulation's 'rabbit (varying hare)' is the snowshoe/varying hare. A dedicated rabbit licence ($8 plus the $5 conservation fee) covers hunting and snaring hare only; a fur harvester's licence covers hare as well. Rabbit licences are not issued to non-residents (guide).",
       "county_notes": ""
