@@ -140,7 +140,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Schedule A item 1: October 1 to May 31, both north and south of the Arctic Circle (one territory-wide season). AIHTS-certified killing traps and certified restraining (cage) traps required (Trapping Regulations s. 4(1)(e)-(f); model lists in the 2026-2027 Summary, pp. 13 and 18). Leghold traps with a jaw spread under 25 cm may be used in drowning (submersion) sets (s. 4(1)(a)). A licensed trapper must not damage or interfere with a beaver dam unless authorized.",
       "county_notes": ""
@@ -203,7 +203,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Schedule A item 13: November 1 to March 10. Coyote is dual-classified: a furbearing animal (Schedule F, Part 2) and a big game animal (Schedule F, Part 1), so it may also be hunted under a big game hunting licence under the hunting regime (seasons in the Yukon Hunting Regulations Summary; not covered here). Modified leghold traps (jaw spread under 25 cm) may be used for coyote (s. 4(1)(c)). No certified-trap requirement applies to coyote in the Trapping Regulations, and no pelt sealing is required.",
       "county_notes": ""
@@ -266,7 +266,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Schedule A item 2: November 1 to the last day of February (February 28, 2027; 2027 is not a leap year). AIHTS-certified killing traps required (s. 4(1)(e); model list in the 2026-2027 Summary, p. 14).",
       "county_notes": ""
@@ -329,7 +329,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Schedule A item 3: 'Fox (coloured)', November 1 to March 10 - covers the red, cross and silver colour phases of the red fox (2026-2027 Summary, p. 21). Modified leghold traps (jaw spread under 25 cm) may be used for fox (s. 4(1)(c)). No certified-trap requirement.",
       "county_notes": ""
@@ -392,7 +392,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Schedule A item 4: November 1 to March 31. No certified-trap requirement (2026-2027 Summary, p. 20 device chart).",
       "county_notes": ""
@@ -455,8 +455,8 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence",
-        "pelt_sealing"
+        "Trapping licence",
+        "Pelt sealing"
       ],
       "notes": "Schedule A item 5: November 1 to March 10. AIHTS-certified killing traps and certified restraining traps required (s. 4(1)(e)-(f); model lists in the 2026-2027 Summary, pp. 14 and 18). Pelt must be sealed by a conservation officer or designate within 15 days of the close of the season or before sale or transfer, whichever comes first (s. 20). A CITES permit is required to export a lynx pelt from Canada. For 2026-2027 the Department of Environment is asking selected trappers in the Watson Lake, Mayo, Faro, Whitehorse and Kluane Lake areas to submit a limited number of lynx carcasses for population monitoring ($50 per carcass; by invitation only).",
       "county_notes": ""
@@ -519,7 +519,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Schedule A item 6: November 1 to the last day of February (February 28, 2027). AIHTS-certified killing traps required (s. 4(1)(e); model list in the 2026-2027 Summary, p. 15). Quotas apply on most concessions in the Marten Conservation Area in southern Yukon - see bag_limits.limit_notes.",
       "county_notes": ""
@@ -582,7 +582,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Schedule A item 7: November 1 to March 31. No certified-trap requirement (2026-2027 Summary, p. 20 device chart). Leghold traps with a jaw spread under 25 cm may be used in drowning (submersion) sets (s. 4(1)(a)).",
       "county_notes": ""
@@ -693,7 +693,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Schedule A item 8: north of the Arctic Circle, October 1 to June 30; south of the Arctic Circle, October 1 to May 31. The only Yukon furbearer season split by a geographic line. AIHTS-certified killing traps required on land (s. 4(1)(e); model list in the 2026-2027 Summary, pp. 15-16); underwater, any jaw-type trap set as a submersion set is permitted. Leghold traps with a jaw spread under 25 cm may be used in drowning sets (s. 4(1)(a)). A licensed trapper may open a muskrat push-up to set traps if careful to prevent it freezing.",
       "county_notes": ""
@@ -756,7 +756,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Schedule A item 9: November 1 to March 31. AIHTS-certified killing traps required (s. 4(1)(e); model list in the 2026-2027 Summary, p. 17). Leghold traps with a jaw spread under 25 cm may be used in drowning (submersion) sets (s. 4(1)(a)). A CITES permit is required to export an otter pelt from Canada.",
       "county_notes": ""
@@ -819,7 +819,7 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
       "notes": "Schedule A item 10: November 1 to March 31. Red squirrel is a furbearing animal in Yukon (Schedule F, Part 2), not small game. It is the only furbearing animal that may be trapped with a non-locking snare (s. 4(4)). No certified-trap requirement.",
       "county_notes": ""
@@ -882,9 +882,9 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
-      "notes": "Schedule A item 15: November 1 to March 31. AIHTS-certified killing traps required (s. 4(1)(e) lists ermine expressly; the 2026-2027 Summary's certified model list is headed 'Weasel/Ermine', pp. 17-18). The Summary's season table (p. 21) lists this species simply as 'Weasel'.",
+      "notes": "Schedule A item 15: November 1 to March 31. AIHTS-certified killing traps required (s. 4(1)(e) lists ermine expressly). The territory's season table lists this species simply as 'Weasel'.",
       "county_notes": ""
     },
     {
@@ -945,9 +945,9 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence"
+        "Trapping licence"
       ],
-      "notes": "Schedule A item 16: November 1 to March 31. AIHTS-certified killing traps required (s. 4(1)(e) lists least weasel expressly). The Summary's season table (p. 21) folds least weasel into 'Weasel'.",
+      "notes": "Schedule A item 16: November 1 to March 31. AIHTS-certified killing traps required (s. 4(1)(e) lists least weasel expressly). In the territory's season table, least weasel is folded into 'Weasel'.",
       "county_notes": ""
     },
     {
@@ -1032,8 +1032,8 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence",
-        "pelt_sealing"
+        "Trapping licence",
+        "Pelt sealing"
       ],
       "notes": "AIHTS-certified restraining traps required (s. 4(1)(f); model list in the 2026-2027 Summary, p. 19). Pelt must be sealed by a conservation officer or designate within 15 days of the close of the season or before sale or transfer, whichever comes first (s. 20). A CITES permit is required to export a wolf pelt from Canada. Wolf is dual-classified: a furbearing animal (Schedule F, Part 2) and a big game animal (Schedule F, Part 1), so it may also be hunted under a big game hunting licence under the hunting regime (not covered here). Wolf study: trappers in Game Management Zone 7 (west of Whitehorse) are asked to provide a 2 cm x 2 cm sample of wolf hide when submitting wolf pelts for sealing at the Whitehorse office (radio-collared wolves in the Southern Lakes region).",
       "county_notes": ""
@@ -1096,8 +1096,8 @@
         }
       ],
       "permit_requirements": [
-        "trapping_licence",
-        "pelt_sealing"
+        "Trapping licence",
+        "Pelt sealing"
       ],
       "notes": "Schedule A item 14: November 1 to February 28. Pelt must be sealed by a conservation officer or designate within 15 days of the close of the season or before sale or transfer, whichever comes first (s. 20). Wolverine is dual-classified: a furbearing animal (Schedule F, Part 2) and a big game animal (Schedule F, Part 1). No certified-trap requirement (2026-2027 Summary, p. 20 device chart). The Department of Environment invites all trappers to submit whole wolverine carcasses (including heads) for population monitoring ($50 per carcass).",
       "county_notes": ""
