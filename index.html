@@ -378,6 +378,15 @@
           <option value="metric">Metric (km, metres)</option>
           <option value="imperial">Imperial (miles, feet)</option>
         </select>
+        <!-- ca9: language — the label names all three languages so a reader
+             in any of them can find the switch. -->
+        <label class="field" for="settings-lang" style="margin-top:12px">Language / Langue / Idioma</label>
+        <select id="settings-lang">
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <option value="es">Español</option>
+        </select>
+        <p class="dim" style="margin-top:8px">The app follows this language — interface, guide, and legal notices. Quebec season data also reads in French.</p>
         <p class="dim" id="settings-home-status" style="margin:12px 0 8px">Not set — the map opens on your trapping province or territory.</p>
         <button class="btn-secondary" id="btn-change-home" type="button">Change home location</button>
       </div>
@@ -1087,6 +1096,7 @@
 <div id="toast"></div>
 
 <script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/i18n.js"></script>
 <script src="js/season-data.js"></script>
 <script src="js/canada-data.js"></script>
 <script src="js/guide-content.js"></script>
