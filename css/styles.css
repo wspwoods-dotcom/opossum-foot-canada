@@ -90,6 +90,17 @@ html.of-standalone .view { height: 100vh; }
 #view-splash p { color: var(--muted); margin: 4px 0; }
 #view-splash .loading { margin-top: 26px; color: var(--faint); font-size: 15px; }
 
+/* Canada start screen (approved by Tanner 2026-12-01 on the store tree;
+   ported to the beta tree in ca7, byte-for-byte the same treatment):
+   the real Canadian flag feathered into the background, CANADA in
+   letterspaced brand serif under the unaltered logo, thin red rule. */
+@font-face { font-family: 'Cormorant Canada'; src: url('../assets/fonts/cormorant-canada.woff2') format('woff2'); font-display: swap; }
+#view-splash { position: relative; overflow: hidden; }
+#view-splash > img, #view-splash .splash-canada, #view-splash .splash-canada-line, #view-splash p { position: relative; z-index: 1; }
+.splash-flag { position: absolute; left: 50%; top: 50%; width: min(94vw, 560px); aspect-ratio: 2 / 1; transform: translate(-50%, -54%); background: url('../assets/canada-flag.png') center / contain no-repeat; opacity: .20; -webkit-mask-image: radial-gradient(ellipse at center, #000 52%, transparent 76%); mask-image: radial-gradient(ellipse at center, #000 52%, transparent 76%); }
+.splash-canada { font-family: 'Cormorant Canada', 'Cormorant Garamond', Georgia, serif; font-size: min(9vw, 40px); letter-spacing: .34em; margin-top: 24px; color: var(--ink); transform: translateX(.17em); }
+.splash-canada-line { width: min(51vw, 230px); height: 2px; background: #D80621; margin-top: 13px; }
+
 /* ---------- splash sponsors (Presented by) ---------- */
 .splash-sponsors { margin-top: 30px; }
 .splash-presented { font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
@@ -172,7 +183,14 @@ button, .btn {
 /* Canada conversion (2026-12-01): the report button carries the
    province's report line + phone number under its label (the pack's
    warden_directory.note) — readable case, not the button's all-caps. */
-#seasons-warden .warden-note { display: block; text-transform: none; font-weight: 400; font-size: 14px; line-height: 1.35; margin-top: 4px; }
+/* ca7 (2026-12-01): column layout — the label stands as the button face
+   and the note reads as body text beneath it, uniformly for all 13
+   jurisdictions. As a flex row, Nunavut's long label rendered as a
+   giant side label beside a wall of directory text (Tanner's field
+   test). Phone numbers stay whole; nothing is truncated. */
+#seasons-warden { flex-direction: column; align-items: stretch; }
+#seasons-warden .warden-label { text-align: center; }
+#seasons-warden .warden-note { display: block; text-transform: none; font-weight: 400; font-size: 14px; line-height: 1.35; margin-top: 4px; text-align: left; }
 .btn-danger { background: #3a1f1b; color: #f0a49c; border: 1px solid #6e2f28; }
 .btn-small { min-height: 44px; font-size: 15px; padding: 8px 14px; width: auto; }
 button:disabled { opacity: .45; }
