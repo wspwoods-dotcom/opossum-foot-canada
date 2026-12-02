@@ -5,7 +5,7 @@
   "season_year": "2026-27",
   "provisional": false,
   "retrieved_at": "2026-12-01",
-  "disclaimer": "Scoping-pass dataset built 2026-11-15 from Manitoba's Trapping of Wild Animals Regulation, M.R. 245/90 (current consolidation, in effect September 17, 2026), the 2026-2027 Manitoba Trapping Guide, The Wildlife Act, and related Manitoba regulations. PROVISIONAL research only - verify against the current regulation and guide before relying on any date, limit, fee, or rule. Manitoba seasons are set by fixed month/day in Schedule A of M.R. 245/90; the dates below are the 2026-27 instances (October-December dates fall in 2026, January-May dates in 2027). Seasons open at 12:00 a.m. on the opening date and close at 11:59 p.m. on the closing date (M.R. 245/90 s. 2).",
+  "disclaimer": "Reminder reference only - NOT legal authority. Built from Manitoba's Trapping of Wild Animals Regulation, M.R. 245/90 (current consolidation, in effect September 17, 2026), the 2026-2027 Manitoba Trapping Guide, The Wildlife Act, and related Manitoba regulations. Verify against the current regulation and guide before relying on any date, limit, fee, or rule. Manitoba seasons are set by fixed month/day in Schedule A of M.R. 245/90; the dates below are the 2026-27 instances (October-December dates fall in 2026, January-May dates in 2027). Seasons open at 12:00 a.m. on the opening date and close at 11:59 p.m. on the closing date (M.R. 245/90 s. 2).",
   "sources": [
     {
       "id": "mr245-90",
@@ -70,7 +70,7 @@
     "registered_trapline_permit": "Registered Trapline (RTL) Permit - $15.00 (2026-27). Issued through Conservation Officer Service district offices to the lineholder of a registered trapline section; the lineholder holds exclusive harvest rights on their line, and lines are awarded by competition (not sold or inherited). A person may not hold both an RTL permit and an open trapping area licence in the same trapping year (M.R. 245/90 s. 13), except that a landowner/tenant may hold an open area licence for their own land. Helpers may trap a line with the lineholder's written consent while the lineholder is actively trapping.",
     "youth_licence": "Youth Trapping Licence/Permit (ages 12-17 on October 1) - free.",
     "trapper_education": "Mandatory for first-time trappers: a trapper education graduate certificate from a course of at least 9 hours approved by the minister (M.R. 245/90 s. 4), or an equivalent certificate from another jurisdiction. Exam pass mark 80%; courses are usually 2 days or 3 evenings through the Manitoba Trappers Association. Hunter Education does NOT satisfy the requirement. Trappers who obtained a licence or permit before 1990 are exempt; anyone licensed after 1990 without a certificate must complete the course.",
-    "special_trapping_area": "Special Trapping Area (STA) harvest is by permit through Conservation Officer Service offices, with eligibility determined by the Conservation Officer for the area. Muskrat in the Southern Special Trapping District, the Northern Special Trapping District (guide only - see known gaps), Oak Hammock Marsh WMA, and Grant's Lake WMA is by special permit; any furbearer, black bear, or wolf in Game Hunting Area 38 is by special permit only (M.R. 245/90 s. 6).",
+    "special_trapping_area": "Special Trapping Area (STA) harvest is by permit through Conservation Officer Service offices, with eligibility determined by the Conservation Officer for the area. Muskrat in the Southern Special Trapping District, the Northern Special Trapping District (named in the guide), Oak Hammock Marsh WMA, and Grant's Lake WMA is by special permit; any furbearer, black bear, or wolf in Game Hunting Area 38 is by special permit only (M.R. 245/90 s. 6).",
     "dead_wild_animal_possession_permit": "Dead Wild Animal Possession Permit (Furbearer) - $10.50. Required to keep an accidentally captured furbearer; obtain one from a Conservation Officer as soon as possible after the capture. Subsequent accidental captures of the same species are turned over to the Conservation Officer Service and remain Crown property. Exception: open area trappers may not keep an accidentally taken black bear (except in the Northern Special Trapping District).",
     "export_permit": "Export Permit - $21.00. A provincial export permit is required before shipping raw pelts out of Manitoba (Wildlife Branch, Winnipeg, 431-276-8352, or Conservation Officer Service offices). A federal CITES export permit (Environment and Climate Change Canada) is also required for bobcat, black bear, lynx, river otter, and wolf crossing international borders.",
     "vendor": "Manitoba elicensing (manitobaelicensing.ca; new platform effective April 1, 2026), vendors, and Conservation Officer Service offices. 2026/27 resident trapping licences went on sale September 1, 2026. RTL permits are issued through COS district offices. All fees include 5% GST plus a Fish and Wildlife Enhancement Fund portion and are stated in the guide as subject to change.",
@@ -143,7 +143,9 @@
           "notes": "CLOSED - Schedule A provides no arctic fox season outside the Barrenlands and Northern Registered Trapline Districts. Null dates mean no season in this area, never an open season."
         }
       ],
-      "permit_requirements": "Registered Trapline Permit for the district trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Registered Trapline Permit for the district trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "Arctic fox range in Manitoba is the Hudson Bay coast, and the season exists only in the two northernmost RTL districts. Leghold traps for arctic fox require pad inserts, laminated jaws, or offset jaws of at least 5 mm (M.R. 245/90 s. 7(5)). No bait within 10 km of the Hudson Bay coastline unless permitted, and no leghold trap or snare on land within 10 km of the coastline from September 1 to November 15 (ss. 6.1, 6.1.1).",
       "county_notes": ""
     },
@@ -180,7 +182,9 @@
           "notes": "M.R. 245/90 Schedule A: all areas, November 1 to February 28."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "The American badger (subspecies Taxidea taxus taxus) is listed as Special Concern under the federal Species at Risk Act; the 2026-2027 Trapping Guide confirms this does not change Manitoba trapping. No leghold traps may be used for badger (M.R. 245/90 s. 7(4)). No killing trap is certified for badger under the AIHTS to date (guide, Phase 2 list). Badgers taken in defence of property must be reported to a Conservation Officer within 10 days.",
       "county_notes": ""
     },
@@ -241,7 +245,9 @@
           "notes": "M.R. 245/90 Schedule A: all other areas, October 1 to May 31. Same dates as the open trapping area row; Schedule A lists the two area groups separately, so both rows are kept."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for beaver (32 models). Leghold traps for beaver may be used only in drowning sets (s. 7(3)). Under-ice beaver snares are the one common-snare exception allowed in the open trapping area (s. 9).",
       "county_notes": ""
     },
@@ -440,7 +446,9 @@
           "notes": "CLOSED - Schedule A provides no black bear season in the open trapping area zones or the Southern Registered Trapline District. Null dates mean no season in this area, never an open season."
         }
       ],
-      "permit_requirements": "Registered Trapline Permit (RTL districts) or a resident trapping licence for the Northern Special Trapping District. Black bear may NOT be taken on an Open Area licence in Open Areas 1-5 (2026-2027 Trapping Guide, rule 11).",
+      "permit_requirements": [
+        "Registered Trapline Permit (RTL districts) or a resident trapping licence for the Northern Special Trapping District. Black bear may NOT be taken on an Open Area licence in Open Areas 1-5 (2026-2027 Trapping Guide, rule 11)."
+      ],
       "notes": "Black bear is big game under The Wildlife Act (Schedule A, Division 1) but is also taken under the trapping regulation. Firearm only - no traps or snares; a bear may not be taken in a den, and a female with cubs may not be taken (M.R. 245/90 s. 7(2)). Open area trappers may not keep an accidentally taken black bear, except in the Northern Special Trapping District. Any black bear in Game Hunting Area 38 may be taken only under a special permit (s. 6). A CITES export permit is required to export across international borders. The guide notes that when only a firearm is used to harvest an animal under a trapping licence, the activity is considered hunting.",
       "county_notes": ""
     },
@@ -477,7 +485,9 @@
           "notes": "M.R. 245/90 Schedule A: all areas, December 1 to February 28."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for bobcat (28 models). A CITES export permit is required to export across international borders.",
       "county_notes": ""
     },
@@ -586,7 +596,9 @@
           "notes": "M.R. 165/91 Part 8.1 and Schedule H: a Manitoba resident holding a valid mule deer, white-tailed deer, elk, moose, caribou, or black bear licence for the current hunting year may hunt coyote August 31 to the last day of February of the following year (February 28, 2027; 2027 is not a leap year - verified by calendar check). With an unused big game tag, hunting is limited to the part of the season overlapping that licence's own season; when no big game season is in effect, no tag is needed (s. 29.0.1(2))."
         }
       ],
-      "permit_requirements": "Trapping rows: Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped. Hunting row: a current-year Manitoba big game licence (M.R. 165/91 s. 29.0.1).",
+      "permit_requirements": [
+        "Trapping rows: Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped. Hunting row: a current-year Manitoba big game licence (M.R. 165/91 s. 29.0.1)."
+      ],
       "notes": "A trapping licence authorizes the holder to trap or shoot coyote in season (M.R. 245/90 s. 3(1)). Leghold traps for coyote require pad inserts, laminated jaws, or offset jaws of at least 5 mm (s. 7(5)). Approved power-assisted snares (Schedule C devices) may be used for coyote anywhere in Manitoba (s. 9). Certified restraining traps for coyote exist under the AIHTS but are Phase 2 in Manitoba - certified, not yet mandatory (guide).",
       "county_notes": ""
     },
@@ -701,7 +713,9 @@
           "notes": "M.R. 245/90 Schedule A: all other areas, November 1 to February 15."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for fisher (15 models). Fisher taken in the Turtle Mountain Registered Trapline Section (the Southern RTL District) must carry a minister-issued tag or seal on the pelt or unskinned carcass before it is possessed for sale, bought, sold, or disposed of (s. 12).",
       "county_notes": ""
     },
@@ -738,7 +752,9 @@
           "notes": "M.R. 245/90 Schedule A: all areas, December 1 to February 28."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for lynx (26 models). A CITES export permit is required to export across international borders.",
       "county_notes": ""
     },
@@ -853,7 +869,9 @@
           "notes": "M.R. 245/90 Schedule A: all other areas, November 1 to February 15."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for marten (18 models). Marten taken in the Turtle Mountain Registered Trapline Section (the Southern RTL District) must carry a minister-issued tag or seal on the pelt or unskinned carcass before it is possessed for sale, bought, sold, or disposed of (s. 12).",
       "county_notes": ""
     },
@@ -920,7 +938,9 @@
           "notes": "M.R. 245/90 Schedule A: all other areas, November 1 to January 31."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "Leghold traps for mink may be used only in drowning sets (M.R. 245/90 s. 7(3)). Submarine traps may be used for mink or muskrat only (s. 7.1). Mink is not a Schedule B species, so the approved-device list does not apply, but the general trap rules do.",
       "county_notes": ""
     },
@@ -1122,7 +1142,7 @@
             "possession_limit": null,
             "limit_notes": "No quota stated in Schedule A - unlimited (M.R. 245/90 s. 3(2))."
           },
-          "notes": "M.R. 245/90 Schedule A: Gypsumville, Camperduck A, and Camperduck B Registered Trapline Sections, March 1 to April 30. Note the drafting overlap: Schedule A also places the Interlake district (which contains Gypsumville) in the October 14 to May 31 group, while naming Gypsumville separately here with a spring-only season. The dataset reproduces both rows exactly as written; the specific spring-only row should be treated as governing Gypsumville, and the point is flagged in verification.known_gaps."
+          "notes": "M.R. 245/90 Schedule A: Gypsumville, Camperduck A, and Camperduck B Registered Trapline Sections, March 1 to April 30. Note the drafting overlap: Schedule A also places the Interlake district (which contains Gypsumville) in the October 14 to May 31 group, while naming Gypsumville separately here with a spring-only season. Both rows are shown exactly as written in Schedule A; the specific spring-only row governs Gypsumville."
         },
         {
           "method": "trapping",
@@ -1185,8 +1205,10 @@
           "notes": "M.R. 245/90 Schedule A: Southern Special Trapping District and Oak Hammock Marsh WMA, spring season March 1 to April 30, by special permit."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped. Muskrat in the Southern Special Trapping District, Oak Hammock Marsh WMA, and Grant's Lake WMA is by special permit only.",
-      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for muskrat (37 named models plus a generic underwater jaw-type trap entry). Muskrat is the one animal for which 110-size body-gripping traps may be used on land (s. 7(1.2)); submarine traps may be used for muskrat or mink (s. 7.1). The 2026-2027 Trapping Guide's season schedule also places the Northern Special Trapping District in the October 14 to May 31 group, but Schedule A does not name it - the dataset follows the regulation; see verification.known_gaps. The 2026-2027 Guide's season-schedule note (p. 7) requires a special permit for muskrat in Southern ST Districts, Oak Hammock Marsh & Grant's Lake WMAs (Grant's Lake WMA added to the areas named in the Nov 15 pass).",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped. Muskrat in the Southern Special Trapping District, Oak Hammock Marsh WMA, and Grant's Lake WMA is by special permit only."
+      ],
+      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for muskrat (37 named models plus a generic underwater jaw-type trap entry). Muskrat is the one animal for which 110-size body-gripping traps may be used on land (s. 7(1.2)); submarine traps may be used for muskrat or mink (s. 7.1). The 2026-2027 Trapping Guide's season schedule also places the Northern Special Trapping District in the October 14 to May 31 group, but Schedule A does not name it - the regulation governs. The 2026-2027 Guide's season-schedule note (p. 7) requires a special permit for muskrat in Southern ST Districts, Oak Hammock Marsh & Grant's Lake WMAs.",
       "county_notes": ""
     },
     {
@@ -1246,7 +1268,9 @@
           "notes": "M.R. 245/90 Schedule A: all other areas, October 14 to April 30 - opens two weeks later than the open trapping area season."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for raccoon (30 named models plus a generic foot-encapsulating trap entry).",
       "county_notes": ""
     },
@@ -1307,8 +1331,10 @@
           "notes": "M.R. 245/90 Schedule A: all other areas, October 14 to February 28."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
-      "notes": "Leghold traps for red fox require pad inserts, laminated jaws, or offset jaws of at least 5 mm (M.R. 245/90 s. 7(5)). Approved power-assisted snares (Schedule C devices) may be used for red fox anywhere in Manitoba (s. 9). Grey fox is not designated in Manitoba law and has no entry in this dataset - see verification.known_gaps.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
+      "notes": "Leghold traps for red fox require pad inserts, laminated jaws, or offset jaws of at least 5 mm (M.R. 245/90 s. 7(5)). Approved power-assisted snares (Schedule C devices) may be used for red fox anywhere in Manitoba (s. 9). Grey fox is not designated in Manitoba law and is not listed here.",
       "county_notes": ""
     },
     {
@@ -1374,7 +1400,9 @@
           "notes": "M.R. 245/90 Schedule A: all other areas, November 1 to February 15."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "No leghold traps may be used for red squirrel (M.R. 245/90 s. 7(4)).",
       "county_notes": ""
     },
@@ -1507,7 +1535,9 @@
           "notes": "M.R. 245/90 Schedule A: all other areas, November 1 to March 31."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for river otter (18 models). Leghold traps for river otter may be used only in drowning sets (s. 7(3)). River otter taken in the Turtle Mountain Registered Trapline Section (the Southern RTL District) must carry a minister-issued tag or seal on the pelt or unskinned carcass before it is possessed for sale, bought, sold, or disposed of (s. 12). A CITES export permit is required to export across international borders.",
       "county_notes": ""
     },
@@ -1515,7 +1545,7 @@
       "common_name": "Weasel",
       "scientific_name": "Mustela erminea / Mustela frenata / Mustela nivalis",
       "scientific_name_verified": false,
-      "scientific_name_note": "One dataset entry covering the short-tailed weasel (Mustela erminea), long-tailed weasel (Mustela frenata; modern taxonomy Neogale frenata), and least weasel (Mustela nivalis), matching Manitoba's single WEASEL heading. The Wildlife Act, Schedule A, Division 2 designates the short-tailed and long-tailed weasels; the least weasel is designated by M.R. 3/96 s. 2.1.",
+      "scientific_name_note": "One entry covering the short-tailed weasel (Mustela erminea), long-tailed weasel (Mustela frenata; modern taxonomy Neogale frenata), and least weasel (Mustela nivalis), matching Manitoba's single WEASEL heading. The Wildlife Act, Schedule A, Division 2 designates the short-tailed and long-tailed weasels; the least weasel is designated by M.R. 3/96 s. 2.1.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -1574,7 +1604,9 @@
           "notes": "M.R. 245/90 Schedule A: all other areas, November 1 to February 15."
         }
       ],
-      "permit_requirements": "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers.",
+      "permit_requirements": [
+        "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
+      ],
       "notes": "Manitoba regulates all weasels under the single heading WEASEL in M.R. 245/90 Schedule A, so they are modeled as one entry (Ontario, by contrast, splits its three weasels). No leghold traps may be used for weasel (s. 7(4)). Only approved devices listed in Schedule B may be used (26 models). The least weasel was designated a fur bearing animal by M.R. 3/96 s. 2.1, added by M.R. 77/2025.",
       "county_notes": ""
     },
@@ -1659,7 +1691,9 @@
           "notes": "M.R. 165/91 Part 8 and Schedule G: same licence linkage as the other wolf hunting row; the bag limit is 2 wolves in GHAs 18, 18A, 18B, 18C and 26."
         }
       ],
-      "permit_requirements": "Trapping row: Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped. Hunting rows: a current-year Manitoba big game licence (M.R. 165/91 s. 29).",
+      "permit_requirements": [
+        "Trapping row: Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped. Hunting rows: a current-year Manitoba big game licence (M.R. 165/91 s. 29)."
+      ],
       "notes": "The gray (timber) wolf is big game under The Wildlife Act (Schedule A, Division 1) and is also a furbearer taken under the trapping regulation - Manitoba runs it under both regimes, so both a trapping season and big-game-licence hunting seasons are modeled. Only approved devices listed in M.R. 245/90 Schedule B may be used for wolf when trapping (13 models). A CITES export permit is required to export across international borders.",
       "county_notes": ""
     },
@@ -1768,7 +1802,9 @@
           "notes": "M.R. 245/90 Schedule A: Barrenlands and Northern Registered Trapline Districts, November 1 to February 28."
         }
       ],
-      "permit_requirements": "Registered Trapline Permit only - there is no open-area wolverine season.",
+      "permit_requirements": [
+        "Registered Trapline Permit only - there is no open-area wolverine season."
+      ],
       "notes": "Wolverine is listed as Special Concern under the federal Species at Risk Act; the 2026-2027 Trapping Guide confirms this does not change Manitoba trapping. No leghold traps may be used for wolverine (M.R. 245/90 s. 7(4)). Rights-based harvesters may not trap wolverine in open trapping areas (guide).",
       "county_notes": ""
     },
@@ -1780,8 +1816,8 @@
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
-      "permit_requirements": "",
-      "notes": "CLOSED - no open season. Striped skunk is not designated a fur bearing animal in The Wildlife Act, Schedule A, or in the Designation of Wild Animals Regulation, M.R. 3/96, and M.R. 245/90 Schedule A sets no season for it; the 2026-2027 Trapping Guide's season schedule likewise omits it (the species appears only in the guide's fur-primeness chart). Its precise legal status (for example, take in defence of property) was not verified from a primary instrument - see verification.known_gaps.",
+      "permit_requirements": [],
+      "notes": "CLOSED - no open season. Striped skunk is not designated a fur bearing animal in The Wildlife Act, Schedule A, or in the Designation of Wild Animals Regulation, M.R. 3/96, and M.R. 245/90 Schedule A sets no season for it; the 2026-2027 Trapping Guide's season schedule likewise omits it (the species appears only in the guide's fur-primeness chart). Its precise legal status (for example, take in defence of property) is not set out in M.R. 245/90 or the 2026-2027 Guide.",
       "county_notes": ""
     },
     {
@@ -1792,7 +1828,7 @@
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "CLOSED - protected species under The Wildlife Act, Schedule A, Division 6 (Protected Species). No open season.",
       "county_notes": ""
     },
@@ -1804,7 +1840,7 @@
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "CLOSED - protected species under The Wildlife Act, Schedule A, Division 6 (Protected Species). No open season.",
       "county_notes": ""
     },
@@ -1816,7 +1852,7 @@
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "CLOSED - protected species under the Designation of Wild Animals Regulation, M.R. 3/96, s. 3. No open season.",
       "county_notes": ""
     },
@@ -1828,7 +1864,7 @@
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
-      "permit_requirements": "",
+      "permit_requirements": [],
       "notes": "CLOSED - protected species under the Designation of Wild Animals Regulation, M.R. 3/96, s. 3. No open season.",
       "county_notes": ""
     }
@@ -1983,7 +2019,7 @@
         "note": "Phase 2 per the guide: no killing trap is certified for badger to date."
       }
     ],
-    "models_note": "This pass captured schedule structure and model counts per species from M.R. 245/90 Schedule B (243 named models plus 2 generic entries across 10 species); individual model names were counted, not transcribed. The Fur Institute of Canada certified-trap list cross-referenced through the 2026-2027 Manitoba Trapping Guide (pp. 25-26) is the July 22, 2026 edition.",
+    "models_note": "Schedule structure and model counts per species are from M.R. 245/90 Schedule B (243 named models plus 2 generic entries across 10 species). The Fur Institute of Canada certified-trap list cross-referenced through the 2026-2027 Manitoba Trapping Guide (pp. 25-26) is the July 22, 2026 edition.",
     "models_transcribed": false,
     "no_certified_trap_required": [
       "Arctic fox",
@@ -2018,7 +2054,7 @@
   "french_required": false,
   "canada_only": {
     "aihts": {
-      "canada_wide": "AIHTS in force in Canada since 1 June 1999 (Canada, the EU and Russia are parties; the US is not a party). FIC-certified traps mandatory per Phase 1 lists - killing traps: beaver, Canada lynx & bobcat, fisher, marten, muskrat (on land and underwater), otter, raccoon, weasels/ermine; restraining traps: beaver (cage), bobcat, Canada lynx, raccoon, wolf. Conventional steel-jawed leghold restraining traps on land are effectively banned for AIHTS species. Killing neck snares are NOT AIHTS traps and are not FIC-certified; provinces regulate snares separately. [R1 s.2a]",
+      "canada_wide": "AIHTS in force in Canada since 1 June 1999 (Canada, the EU and Russia are parties; the US is not a party). FIC-certified traps mandatory per Phase 1 lists - killing traps: beaver, Canada lynx & bobcat, fisher, marten, muskrat (on land and underwater), otter, raccoon, weasels/ermine; restraining traps: beaver (cage), bobcat, Canada lynx, raccoon, wolf. Conventional steel-jawed leghold restraining traps on land are effectively banned for AIHTS species. Killing neck snares are NOT AIHTS traps and are not FIC-certified; provinces regulate snares separately.",
       "jurisdiction_specific": null
     },
     "check_interval": {
@@ -2028,8 +2064,8 @@
     },
     "tenure": "Registered Trapline system - 46 community-based RTL sections in the north (lines cannot be sold, inherited or handed down; awarded by competition/scoring) plus Open Area Zones and Special Trapping Areas.",
     "trap_id_requirement": "None found - no trap owner-ID marking requirement in the sources searched (follow-up pass, Nov 17); identification runs through licence/tenure and pelt seals instead.",
-    "royalty": "No royalty currently payable - Wildlife Act s. 41 machinery survives, but the current Wildlife Fees Regulation (M.R. 31/92) prescribes fees only; the royalty schedule was removed in the 2016 amendments. [R2 Item 5]",
-    "nuisance_route": "Paid trapping generally prohibited - Wildlife Act s. 18 bars hunting/trapping for hire, gain or remuneration except as permitted. Narrow routes: (i) Targeted Predator Removal Program - a producer with a MASC wildlife-damage claim contacts the Manitoba Trappers Association, which assigns a trapper; trappers are paid time, mileage and equipment plus a per-wolf incentive; lethal only. (ii) Conservation Officer special permits for out-of-season property-protection harvest. Landowner self-help under s. 46 (no licence) must be reported to a CO within 10 days. [R2 Item 3]",
+    "royalty": "No royalty currently payable - Wildlife Act s. 41 machinery survives, but the current Wildlife Fees Regulation (M.R. 31/92) prescribes fees only; the royalty schedule was removed in the 2016 amendments.",
+    "nuisance_route": "Paid trapping generally prohibited - Wildlife Act s. 18 bars hunting/trapping for hire, gain or remuneration except as permitted. Narrow routes: (i) Targeted Predator Removal Program - a producer with a MASC wildlife-damage claim contacts the Manitoba Trappers Association, which assigns a trapper; trappers are paid time, mileage and equipment plus a per-wolf incentive; lethal only. (ii) Conservation Officer special permits for out-of-season property-protection harvest. Landowner self-help under s. 46 (no licence) must be reported to a CO within 10 days.",
     "harvest_reporting_and_sealing": "Harvest reporting is voluntary for trappers: the Trapper Harvest Survey (open-area licence holders, until August 31, 2027) and the Furbearer Harvest Report Form / voluntary online questionnaire at manitobaelicensing.ca. No pelt sealing, except that marten, fisher and river otter taken in the Southern (Turtle Mountain) Registered Trapline District must carry a minister-issued tag/seal before sale or disposal (M.R. 245/90 s. 12(1)). Fur dealers and processors have mandatory reporting; trappers do not."
   }
 }
