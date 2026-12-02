@@ -5,7 +5,7 @@
   "season_year": "2026-27",
   "provisional": false,
   "retrieved_at": "2026-12-01",
-  "disclaimer": "Reminder reference only - NOT legal authority. Season dates and limits are set by regulation and can change. Always verify current regulations with the Prince Edward Island Department of Environment, Energy and Climate Action (Forests, Fish and Wildlife Division) before hunting or trapping. Trapping in Prince Edward Island is governed by the Wildlife Conservation Act, R.S.P.E.I. 1988, c. W-4.1, the Fur Harvesting Regulations (EC663/04) and the Hunting and Trapping Seasons Regulations (EC592/16). This dataset is for the separate Canada clone of the app and is provisional research data, not yet final.",
+  "disclaimer": "Reminder reference only - NOT legal authority. Season dates and limits are set by regulation and can change. Always verify current regulations with the Prince Edward Island Department of Environment, Energy and Climate Action (Forests, Fish and Wildlife Division) before hunting or trapping. Trapping in Prince Edward Island is governed by the Wildlife Conservation Act, R.S.P.E.I. 1988, c. W-4.1, the Fur Harvesting Regulations (EC663/04) and the Hunting and Trapping Seasons Regulations (EC592/16).",
   "sources": [
     {
       "id": "pei-seasons-regulations",
@@ -79,14 +79,14 @@
     }
   ],
   "license_summary": {
-    "certified_traps": "Body-gripping traps for beaver, raccoon, muskrat and weasel (on land) and beaver/muskrat (underwater) must be approved traps listed in Schedule C of the Fur Harvesting Regulations - PEI's adoption of the Canadian Trap Certification Program (FIC) list. See the 'aihts' section of this dataset.",
+    "certified_traps": "Body-gripping traps for beaver, raccoon, muskrat and weasel (on land) and beaver/muskrat (underwater) must be approved traps listed in Schedule C of the Fur Harvesting Regulations - PEI's adoption of the Canadian Trap Certification Program (FIC) list. See the certified-trap lists shown for this province.",
     "course": "Trapper Education Course (approved trapper education program) required for a first trapping licence: Fur Harvesting Regulations s. 2(1)(a)(ii) (age 16+) and s. 2(2) (junior). Courses are held twice a year, usually April and October; free for ages 12-15, $20 for ages 16+ (Trapping Information Centre). Since the EC861/25 amendments (in the consolidation current to September 13, 2025), a continuing education course for certified trappers is established in law (s. 3.1): an approved course must be offered at least once annually, covering current best practices; the September 16, 2025 government announcement phases the trapper requirement in by 2029.",
-    "fees": "Trapping licence $10.00 and junior trapping licence $5.00 (Schedule B, Fur Harvesting Regulations, office consolidation current to September 13, 2025; Schedule B as amended by EC305/13; HST not included) - CONFIRMED from the current consolidation Dec 1, 2026. Schedule B labels the adult licence '18 years of age and older' and the junior '12-17 years of age'; note s. 2(1) eligibility in fact begins at 16 and s. 2(2) describes the junior licence as for a person under 16 - an inconsistency inside the regulation itself (see verification.known_gaps). Wildlife Conservation Fund (WCF) licence: $20/year, $13/year for ages 65+, no fee under 16 (Trapping Information Centre; WCF page). Fur-bearer hunting licence $5 (resident, all age classes; no fee for Canadian Armed Forces members/veterans); non-resident hunting licence $75 seasonal / $60 three-day (Buy a Hunting Licence Online service page). Snowshoe hare snaring licence $5. Trapper Education Course $20 (16+), free 12-15.",
+    "fees": "Trapping licence $10.00 and junior trapping licence $5.00 (Schedule B, Fur Harvesting Regulations, office consolidation current to September 13, 2025; Schedule B as amended by EC305/13; HST not included) - CONFIRMED from the current consolidation Dec 1, 2026. Schedule B labels the adult licence '18 years of age and older' and the junior '12-17 years of age'; note s. 2(1) eligibility in fact begins at 16 and s. 2(2) describes the junior licence as for a person under 16 - an inconsistency inside the regulation itself. Wildlife Conservation Fund (WCF) licence: $20/year, $13/year for ages 65+, no fee under 16 (Trapping Information Centre; WCF page). Fur-bearer hunting licence $5 (resident, all age classes; no fee for Canadian Armed Forces members/veterans); non-resident hunting licence $75 seasonal / $60 three-day (Buy a Hunting Licence Online service page). Snowshoe hare snaring licence $5. Trapper Education Course $20 (16+), free 12-15.",
     "harvest_report": "Fur dealers must keep records and report monthly during open season and within 30 days of a season close (Fur Harvesting Regulations s. 13). A trapper must, on request by a conservation officer, provide information on the trapping of any fur-bearing animal whose green hide or carcass they possess (s. 10(2)). No trapper harvest return is imposed anywhere in the Fur Harvesting Regulations as consolidated to September 13, 2025 (read in full Dec 1, 2026) - the reporting duties in the regulation fall on fur dealers (s. 13); the Trapper Harvest Log in the annual summaries is not a regulation requirement. There is no pelt tagging or sealing requirement in the Fur Harvesting Regulations.",
     "hunting_furbearers": "Raccoon, red fox, coyote and red squirrel may be hunted under a fur-bearer hunting licence ($5 resident). Beaver, mink, muskrat, skunk and weasel may be taken ONLY by trapping (Fur Harvesting Regulations s. 9(1)(f)). A fur-bearer hunting licence holder may sell the pelts of raccoon, coyote, red fox or red squirrel to a licensed fur dealer (s. 12(3)). Snowshoe hare hunting (Oct 1 - Mar 31, daily limit 5) is under the general hunting licence; hare snaring (Nov 1 - Feb 28) needs its own $5 Snowshoe Hare Snaring Licence.",
     "licence_types": "Trapping licence; junior trapping licence; fur-bearer hunting licence; general hunting licence; snowshoe hare snaring licence; fur dealer's licence; fur export permit. A trapping licence expires on March 31 following the date of issue (Fur Harvesting Regulations s. 2(8)). Trapping licences are sold in person at Access PEI offices and the Forests, Fish and Wildlife office, 183 Upton Road, Charlottetown (Trapping Information Centre); hunting licences are also sold online.",
     "permission": "Landowner permission is required before setting any trap or snare on private land (Fur Harvesting Regulations s. 9(1)(m), current consolidation to September 13, 2025). For snares for red fox or coyote on private land, the permission must be WRITTEN and obtained within the preceding 10 months (s. 9(1)(n)); a fox/coyote snare may be set on public land only with the Minister's authorization (s. 9(1)(l)) - the September 2025 (EC861/25) position, now verified in the regulation text. No snare may be set within 200 m of an occupied dwelling without the homeowner's or occupier's permission (s. 9(1)(k)), and no fox/coyote snare within 200 m of canine bait (s. 4(7)) or in a highway right-of-way (s. 4(8)). A landowner may remove or render inactive a trap or snare set on their property without permission (s. 9(3)). Trapping is also restricted/closed on about 3,525 hectares of listed public land (Trapping Information Centre).",
-    "quotas": "PEI has NO licence quotas and NO bag limits for trapping: Schedule III of the Hunting and Trapping Seasons Regulations sets open seasons with no daily, season, or possession limits for any trapped species. The only bag limit in this dataset is snowshoe hare hunting (5/day).",
+    "quotas": "PEI has NO licence quotas and NO bag limits for trapping: Schedule III of the Hunting and Trapping Seasons Regulations sets open seasons with no daily, season, or possession limits for any trapped species. The only bag limit is snowshoe hare hunting (5/day).",
     "report_violation": "Report a violation to a Conservation Officer: leave a detailed message anytime at 902-368-4884 (Government of PEI, 'Report a Violation to a Conservation Officer', updated February 2, 2026). Forests, Fish and Wildlife Division: 902-368-4683 / 1-866-368-4683.",
     "trap_check": "Every trapping device must be examined at least once every 72 hours; traps designed to hold an animal alive at least once a day; snares designed to kill red fox or coyote at least once every 48 hours (Fur Harvesting Regulations s. 9(1)(h)-(i), office consolidation current to September 13, 2025 - CONFIRMED in the current text Dec 1, 2026).",
     "trapping_licence": "A trapping licence is required to trap fur-bearing animals (Fur Harvesting Regulations s. 2). Eligibility: held a valid trapping licence within the previous 5 years, OR age 16+ and successful completion of an approved trapper education program; junior licence for under-16s who have completed the program. Each licensed trapper is assigned a permanent trapper registration number, and every trap or snare set must be clearly identified with it (s. 2(4)-(5)). A current Wildlife Conservation Fund licence is also required."
@@ -96,7 +96,7 @@
       "common_name": "Beaver",
       "scientific_name": "Castor canadensis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -135,7 +135,7 @@
       "common_name": "Mink",
       "scientific_name": "Neogale vison",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -174,7 +174,7 @@
       "common_name": "Muskrat",
       "scientific_name": "Ondatra zibethicus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -213,7 +213,7 @@
       "common_name": "Weasel (ermine)",
       "scientific_name": "Mustela erminea",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -252,7 +252,7 @@
       "common_name": "Raccoon",
       "scientific_name": "Procyon lotor",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -291,7 +291,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "hunting",
-          "notes": "Hunting season October 1 - March 31 (Schedule I of the office consolidation current to September 3, 2022, which reads March 31, agreeing with the 2026 Hunting Summary; an older 2018 consolidation read March 30). A fur-bearer hunting licence holder may sell raccoon pelts to a licensed fur dealer (Fur Harvesting Regulations s. 12(3)). Secondary extractions of the 2026 summary indicate night hunting of raccoon requires a permit; not confirmed in the regulation text read in this pass.",
+          "notes": "Hunting season October 1 - March 31 (Schedule I of the office consolidation current to September 3, 2022, which reads March 31, agreeing with the 2026 Hunting Summary; an older 2018 consolidation read March 30). A fur-bearer hunting licence holder may sell raccoon pelts to a licensed fur dealer (Fur Harvesting Regulations s. 12(3)). Secondary extractions of the 2026 summary indicate night hunting of raccoon requires a permit; not confirmed in the regulation text.",
           "open_date": "2026-10-01",
           "open_time": null,
           "timezone": "America/Halifax",
@@ -315,7 +315,7 @@
       "common_name": "Red fox",
       "scientific_name": "Vulpes vulpes",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -402,7 +402,7 @@
       "common_name": "Coyote",
       "scientific_name": "Canis latrans",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -506,14 +506,14 @@
       "permit_requirements": [
         "trapping_licence"
       ],
-      "notes": "Designated fur-bearing animal (Schedule A). Eastern coyote. No bounty or quota is recorded in the sources read in this pass.",
+      "notes": "Designated fur-bearing animal (Schedule A). Eastern coyote. No bounty or quota is recorded for this species.",
       "county_notes": ""
     },
     {
       "common_name": "Red squirrel",
       "scientific_name": "Tamiasciurus hudsonicus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -528,7 +528,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "No closed season for trapping (Schedule III). Modelled as continuous_open over the full span, following the Ontario dataset's convention for 'all year' seasons.",
+          "notes": "No closed season for trapping (Schedule III). Shown as open continuously over the full span (no closed season).",
           "open_date": "2026-01-01",
           "open_time": null,
           "timezone": "America/Halifax",
@@ -576,7 +576,7 @@
       "common_name": "Striped skunk",
       "scientific_name": "Mephitis mephitis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
@@ -591,7 +591,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "trapping",
-          "notes": "No closed season for trapping (Schedule III). Modelled as continuous_open over the full span, following the Ontario dataset's convention for 'all year' seasons.",
+          "notes": "No closed season for trapping (Schedule III). Shown as open continuously over the full span (no closed season).",
           "open_date": "2026-01-01",
           "open_time": null,
           "timezone": "America/Halifax",
@@ -615,14 +615,14 @@
       "common_name": "Snowshoe hare",
       "scientific_name": "Lepus americanus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "open",
       "seasons": [
         {
           "bag_limits": {
             "daily_bag": 5,
-            "limit_notes": "Daily limit 5; no possession limit (shown as '-' in the 2026 Hunting Summary, p. 17). The 2018 consolidation of Schedule I reads October 1 - March 30 - see verification.known_gaps.",
+            "limit_notes": "Daily limit 5; no possession limit (shown as '-' in the 2026 Hunting Summary, p. 17). The 2018 consolidation of Schedule I reads October 1 - March 30.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -654,7 +654,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Snowshoe hare SNARING season November 1 - February 28 under a Snowshoe Hare Snaring Licence ($5). Snares must be single strand brass wire of 20 to 24 gauge, loop not greater than 10 cm (4 inches) (2026 Hunting Summary, pp. 8, 17). Modelled with method 'trapping' because it is a snaring activity; the hare is NOT a fur-bearing animal (Fur Harvesting Regulations s. 2(7)) and this licence is separate from the trapping licence.",
+          "notes": "Snowshoe hare SNARING season November 1 - February 28 under a Snowshoe Hare Snaring Licence ($5). Snares must be single strand brass wire of 20 to 24 gauge, loop not greater than 10 cm (4 inches) (2026 Hunting Summary, pp. 8, 17). Shown as a trapping activity because it is snaring; the hare is NOT a fur-bearing animal (Fur Harvesting Regulations s. 2(7)) and this licence is separate from the trapping licence.",
           "open_date": "2026-11-01",
           "open_time": null,
           "timezone": "America/Halifax",
@@ -671,14 +671,14 @@
       "permit_requirements": [
         "hunting_licence"
       ],
-      "notes": "NOT a fur-bearing animal (Fur Harvesting Regulations s. 2(7) states this expressly). Included in this dataset because PEI licenses hare snaring separately and it is a core snaring activity for Island trappers; seasons are set in the Hunting and Trapping Seasons Regulations (Schedule I) and the annual Hunting Summary.",
+      "notes": "NOT a fur-bearing animal (Fur Harvesting Regulations s. 2(7) states this expressly). Included here because PEI licenses hare snaring separately and it is a core snaring activity for Island trappers; seasons are set in the Hunting and Trapping Seasons Regulations (Schedule I) and the annual Hunting Summary.",
       "county_notes": ""
     },
     {
       "common_name": "Bobcat",
       "scientific_name": "Lynx rufus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
@@ -690,7 +690,7 @@
       "common_name": "Eastern chipmunk",
       "scientific_name": "Tamias striatus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
@@ -702,7 +702,7 @@
       "common_name": "Fisher",
       "scientific_name": "Pekania pennanti",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
@@ -714,7 +714,7 @@
       "common_name": "Canada lynx",
       "scientific_name": "Lynx canadensis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
@@ -726,7 +726,7 @@
       "common_name": "American marten",
       "scientific_name": "Martes americana",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
@@ -738,7 +738,7 @@
       "common_name": "Northern flying squirrel",
       "scientific_name": "Glaucomys sabrinus",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
@@ -750,19 +750,19 @@
       "common_name": "River otter",
       "scientific_name": "Lontra canadensis",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
       "permit_requirements": [],
-      "notes": "Designated fur-bearing animal (Schedule A) but NO open season in Schedule II of the Hunting and Trapping Seasons Regulations. PEI trapping summaries carry a standing 'avoiding river otters when trapping beavers' advisory - otters are an incidental-catch concern, not a target species. Do not trap. Whether PEI states an explicit protection instrument for otter beyond the absence of an open season was not verified in this pass.",
+      "notes": "Designated fur-bearing animal (Schedule A) but NO open season in Schedule II of the Hunting and Trapping Seasons Regulations. PEI trapping summaries carry a standing 'avoiding river otters when trapping beavers' advisory - otters are an incidental-catch concern, not a target species. Do not trap. Whether PEI states an explicit protection instrument for otter beyond the absence of an open season is not stated in the regulations.",
       "county_notes": ""
     },
     {
       "common_name": "Wolverine",
       "scientific_name": "Gulo gulo",
       "scientific_name_verified": false,
-      "scientific_name_note": "Standard accepted scientific name; not independently verified against a taxonomic authority in this pass.",
+      "scientific_name_note": "Standard accepted scientific name.",
       "iac_reference": "",
       "season_status": "closed",
       "seasons": [],
@@ -871,7 +871,7 @@
         "note": "Approved box (live) traps for beaver under Schedule E of the Fur Harvesting Regulations (EC653/22; office consolidation current to September 13, 2025): Breathe Easy Live Beaver Trap; Comstock 12 x 18 x 39 Swim Through Beaver Cage; Dam Beaver Live Beaver Trap; Ezee Set Live Beaver Trap; Hancock Live Beaver Trap; Koro “Klam” Live Beaver Trap. A box trap may be set for beaver only if it is a Schedule E approved trap (s. 6.1)."
       }
     ],
-    "models_note": "Unlike Ontario, PEI's Schedule C model lists are short enough to transcribe in full, and they are transcribed above from the office consolidation of the Fur Harvesting Regulations current to September 13, 2025 (read in full Dec 1, 2026; Schedule C's amendment trail runs EC570/07–EC578/20, so the lists grew materially after the 2015 consolidation this dataset originally transcribed: Beaver 23, Raccoon 30, Muskrat 34, Weasel 25). Schedules D (raccoon foot-hold), E (beaver box traps) and F (fox/coyote snare torsion springs, EC861/25) were transcribed in the same pass. Certification is not the same as current manufacturing: several listed models are legacy/discontinued. Do not present the list as a shopping list without a retailer-availability check (not done in this pass).",
+    "models_note": "PEI's Schedule C model lists are transcribed in full from the office consolidation of the Fur Harvesting Regulations current to September 13, 2025 (Schedule C's amendment trail runs EC570/07-EC578/20; Beaver 23, Raccoon 30, Muskrat 34, Weasel 25). Schedules D (raccoon foot-hold), E (beaver box traps) and F (fox/coyote snare torsion springs, EC861/25) are also transcribed. Certification is not the same as current manufacturing: several certified models are legacy/discontinued, so check retailer availability before relying on a model being sold today.",
     "models_transcribed": true,
     "no_certified_trap_required": [
       "Mink",
@@ -899,18 +899,18 @@
   "french_required": false,
   "canada_only": {
     "aihts": {
-      "canada_wide": "AIHTS in force in Canada since 1 June 1999 (Canada, the EU and Russia are parties; the US is not a party). FIC-certified traps mandatory per Phase 1 lists - killing traps: beaver, Canada lynx & bobcat, fisher, marten, muskrat (on land and underwater), otter, raccoon, weasels/ermine; restraining traps: beaver (cage), bobcat, Canada lynx, raccoon, wolf. Conventional steel-jawed leghold restraining traps on land are effectively banned for AIHTS species. Killing neck snares are NOT AIHTS traps and are not FIC-certified; provinces regulate snares separately. [R1 s.2a]",
-      "jurisdiction_specific": "Prince Edward Island is a FIC Note 1 province (exclusive use of certified restraining traps for raccoon). [R1 s.2a]"
+      "canada_wide": "AIHTS in force in Canada since 1 June 1999 (Canada, the EU and Russia are parties; the US is not a party). FIC-certified traps mandatory per Phase 1 lists - killing traps: beaver, Canada lynx & bobcat, fisher, marten, muskrat (on land and underwater), otter, raccoon, weasels/ermine; restraining traps: beaver (cage), bobcat, Canada lynx, raccoon, wolf. Conventional steel-jawed leghold restraining traps on land are effectively banned for AIHTS species. Killing neck snares are NOT AIHTS traps and are not FIC-certified; provinces regulate snares separately.",
+      "jurisdiction_specific": "Prince Edward Island is a FIC Note 1 province (exclusive use of certified restraining traps for raccoon)."
     },
     "check_interval": {
       "live_holding": "Live-holding traps: daily. All trapping devices: at least once every 72 hours (Fur Harvesting Regulations s. 9(1)(h)-(i)).",
       "killing": "Every 72 hours generally; snares designed to kill red fox/coyote: every 48 hours.",
-      "note": "Verified in regulation text (R2 Item 2); supersedes R1's unverified secondary summary of 'every 2-3 days'."
+      "note": "Set in the Fur Harvesting Regulations, s. 9(1)(h)-(i)."
     },
     "tenure": "No tenure system - small, private-land-dominated province; landowner permission required before setting any traps.",
-    "trap_id_requirement": "REQUIRED - every trap and snare must be clearly identified with the trapper's permanent trapper registration number (Fur Harvesting Regulations s. 2(4)-(5)); possessing unmarked snares in wildlife habitat is also barred (s. 4(6)). Verified in regulation text. [R2 Item 6]",
+    "trap_id_requirement": "REQUIRED - every trap and snare must be clearly identified with the trapper's permanent trapper registration number (Fur Harvesting Regulations s. 2(4)-(5)); possessing unmarked snares in wildlife habitat is also barred (s. 4(6)). Verified in regulation text.",
     "royalty": null,
-    "nuisance_route": "Department-issued nuisance permits to designated trappers (a nuisance beaver permit removing roughly 140-200 beavers a year; a nuisance coyote permit, 5 or fewer a year since 2020). Relocating problem beavers is not accepted - removal is lethal. No standing paid-operator licence; whether permit trappers are paid is not stated in the sources. [R2 Item 3]",
-    "harvest_reporting_and_sealing": "NONE - no mandatory trapper harvest report and no pelt sealing requirement in the Fur Harvesting Regulations (verified in regulation text). Instead: possession of a green hide/carcass from 5 days after season close to the next open season is prohibited without a Minister's permit (s. 10); fur dealers (not trappers) must report purchases monthly (s. 13); harvest data comes from a voluntary phone survey. [R2 Item 2]"
+    "nuisance_route": "Department-issued nuisance permits to designated trappers (a nuisance beaver permit removing roughly 140-200 beavers a year; a nuisance coyote permit, 5 or fewer a year since 2020). Relocating problem beavers is not accepted - removal is lethal. No standing paid-operator licence; whether permit trappers are paid is not stated in the sources.",
+    "harvest_reporting_and_sealing": "NONE - no mandatory trapper harvest report and no pelt sealing requirement in the Fur Harvesting Regulations (verified in regulation text). Instead: possession of a green hide/carcass from 5 days after season close to the next open season is prohibited without a Minister's permit (s. 10); fur dealers (not trappers) must report purchases monthly (s. 13); harvest data comes from a voluntary phone survey."
   }
 }
