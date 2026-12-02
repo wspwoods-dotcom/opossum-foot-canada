@@ -3064,5 +3064,902 @@
     "royalty": "5% of the Quebec average value per species (Bulletin Fourrure Quebec), owed by licensed fur traders for each raw pelt bought or obtained from a hunter or trapper (Regulation respecting fees relating to wildlife, C-61.1 r. 32, s. 13); traders keep a royalty register and remit monthly. Verified in regulation text.",
     "nuisance_route": "No NWCO-style licence found. C-61.1 s. 67: a person, or anyone lending him assistance, may capture, move or kill an animal attacking him or damaging his property if it cannot be frightened off (duties under s. 68: release unharmed live animals, declare wounded/dead animals). Whether PAID assistance under s. 67 is expressly sanctioned is not stated in the sources - unconfirmed. SEG permits (scientific/educational/management) are the ministerial authorization route.",
     "harvest_reporting_and_sealing": "Black bear must be registered within 15 days of leaving the trapping ground, with a transportation coupon attached before the animal is moved; sale of a raw bear pelt requires proof of registration. Polar bear export needs registration proof plus tag number."
+  },
+  "fr": {
+    "disclaimer": "Référence à titre de rappel seulement — ne constitue PAS une autorité légale. Les dates des périodes, les zones et les limites sont fixées par règlement et peuvent changer. Vérifiez toujours la réglementation en vigueur auprès du Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (MELCCFP) avant de chasser ou de piéger. Le piégeage au Québec est régi par la Loi sur la conservation et la mise en valeur de la faune (chapitre C-61.1), le Règlement sur le piégeage et le commerce des fourrures (C-61.1, r. 21) et le Règlement sur les activités de piégeage et le commerce des fourrures (C-61.1, r. 3). Les textes faisant autorité sont publiés en FRANÇAIS; le texte français prévaut.",
+    "license_summary": {
+      "certified_traps": "Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce visées à la note 2 de l'annexe II de C-61.1, r. 21; le Ministère publie les listes des pièges certifiés (« Listes des pièges certifiés »). Voir les listes des pièges certifiés présentées pour cette province.",
+      "course": "Le certificat du chasseur ou du piégeur portant le code « P » (certificat du piégeur) est obligatoire pour qu'un RÉSIDENT du Québec obtienne un permis de piégeage professionnel (C-61.1, r. 21, art. 4, par. 2). Pour l'obtenir : être âgé d'au moins 12 ans, suivre la formation sur le piégeage et la gestion des animaux à fourrure offerte par les associations affiliées à la Fédération des trappeurs gestionnaires du Québec (FTGQ) et réussir l'examen. Le certificat est permanent et porte le code P (quebec.ca, « Obtenir un certificat du piégeur », mise à jour du 4 août 2026).",
+      "exclusive_rights_leases": "Sur les territoires où des droits exclusifs de piégeage ont été accordés (territoires réservés aux seules fins de piégeage, zones d'exploitation contrôlée (zecs), réserves fauniques, territoires de pourvoirie), le piégeur doit détenir un bail de droits exclusifs de piégeage ou avoir sur lui l'autorisation écrite du titulaire du bail en vertu de l'art. 96 de la Loi (C-61.1, r. 21, art. 10.2). Les baux sont attribués par tirage au sort aux résidents âgés de 18 ans et plus titulaires du certificat du piégeur; leur durée est de 9 ans et ils sont renouvelables automatiquement (C-61.1, r. 3, art. 14-15); le loyer est de 2,22 $/km2 par année (indexé; minimum de 22,20 $) (r. 3, art. 16, montants tels qu'indexés). Le titulaire d'un bail doit vendre chaque année à un commerçant de fourrures titulaire d'un permis au moins 15 peaux non apprêtées d'au moins 5 espèces d'animaux à fourrure provenant du territoire loué (10 peaux / 3 espèces si le territoire fait 20 km2 ou moins) (r. 3, art. 17).",
+      "fees": "PRIX DE VENTE 2026-2027 (quebec.ca, « Acheter et partager un permis de piégeage », mise à jour du 19 août 2026; taxes et contribution à la Fondation pour la biodiversité et la faune du Québec incluses) : permis de piégeage professionnel — résident 37,40 $, non-résident 470,48 $; permis de remplacement 7,15 $. Les droits sous-jacents prévus au Règlement sur la tarification reliée à l'exploitation de la faune (C-61.1, r. 32, art. 4, indexés le 1er avril 2025) sont de 29,38 $ pour un résident et de 399,03 $ pour un non-résident. Les droits pour le certificat du piégeur étaient de 2,48 $ en vertu de r. 32, art. 1.1 (indexés le 1er avril 2025); un projet de modification publié dans la Gazette officielle (24 décembre 2025) proposait d'abolir les droits pour le certificat à compter du 1er avril 2026 — l'adoption n'est pas confirmée.",
+      "fur_trade_and_reporting": "Lors de la vente d'une peau non apprêtée d'un animal à fourrure chassé ou piégé, le titulaire du permis professionnel doit déclarer le numéro de l'UGAF d'où provient la fourrure (C-61.1, r. 21, art. 10.3). Les commerçants de fourrures titulaires d'un permis (permis de commerçant de fourrures) doivent tenir le registre d'achat numéroté du ministre et y inscrire, pour chaque achat : la date, le nombre de peaux par espèce, ainsi que le nom, l'adresse et la date de naissance du piégeur, son numéro de certificat du chasseur ou du piégeur et l'UGAF (ou la zone de chasse) d'origine; des copies du registre sont transmises au ministre au plus tard le 10 septembre de chaque année (r. 21, art. 19.2). Aucun rapport général de récolte de fin de saison à produire par le piégeur n'a été relevé dans r. 21 ni dans r. 3 — le système de registre relève des commerçants (contrairement au rapport de récolte de fin de saison produit par le piégeur en Ontario).",
+      "harvest_limits": "Art. 17 actuel de r. 21 : maximum de 4 ours noirs par année, répartis 2/3/4 selon les groupes d'UGAF, et un nombre illimité de lynx du Canada, expressément; aucune limite pour le lynx roux n'y figure. Les anciens plafonds pour le lynx et le lynx roux figurant dans les versions antérieures à 2012 ne s'appliquent pas.",
+      "indigenous_exclusivity_and_north": "Les piégeurs autochtones détiennent des droits exclusifs de piégeage dans les UGAF 6, 7 (sauf la réserve faunique La Vérendrye), 29, 31, 32, 50, 56 et 87-96 (MFFP). Dans le nord du Québec, les réserves de castor (Règlement sur les réserves de castor, C-61.1, r. 28) sont divisées en lots familiaux détenus en vertu de droits exclusifs collectifs de piégeage autochtone, et le territoire visé par la Convention de la Baie James et du Nord québécois (Loi sur les droits de chasse et de pêche dans les territoires de la baie James et du Nouveau-Québec, chapitre D-13.1, art. 23) se superpose aux terres de catégories I, II et III et aux terrains de piégeage enregistrés. Le régime du permis professionnel et des UGAF ne régit pas la récolte autochtone effectuée en vertu des conventions.",
+      "licence_sharing": "Le permis professionnel peut être partagé : le conjoint, les enfants de moins de 18 ans et les étudiants âgés de 18 à 24 ans peuvent piéger en utilisant le permis du titulaire, aux conditions prévues à C-61.1, r. 3, art. 5-7 (les moins de 18 ans doivent être accompagnés du titulaire ou de son conjoint pour l'utilisation du permis en vertu de l'art. 5; ceux d'entre eux qui sont résidents doivent détenir et avoir sur eux leur propre certificat portant le code P; les animaux qu'ils capturent comptent dans le permis et les limites du titulaire). Le permis doit être porté en tout temps pendant le piégeage (quebec.ca).",
+      "licence_types": "Permis de piégeage professionnel, pour résident ou pour non-résident (C-61.1, r. 21, art. 3). Une personne ne peut détenir qu'un seul permis de piégeage professionnel (art. 7). Le permis est valide de sa date de délivrance jusqu'au 1er juillet suivant et comprend 4 coupons de transport portant le numéro du permis (art. 3). Un résident du Québec est une personne domiciliée au Québec depuis au moins 183 jours au cours de l'année précédant l'activité ou la demande de certificat (quebec.ca).",
+      "nonresident": "Le titulaire d'un permis pour non-résident ne peut piéger QUE sur sa propre terre privée, ou sur le territoire décrit dans le bail de droits exclusifs de piégeage d'un titulaire de permis de pourvoirie ou d'un titulaire de permis de piégeage professionnel (C-61.1, r. 21, art. 10.1). Les demandeurs non-résidents doivent être âgés d'au moins 12 ans (art. 4, par. 3); l'exigence du certificat portant le code P prévue à l'art. 4, par. 2, s'applique aux résidents.",
+      "permission": "Ne piégez que là où vous y êtes autorisé : sur les terres publiques en zone libre et sur les terres privées, tel que permis, et sur les territoires à droits exclusifs, seulement avec un bail ou le document d'autorisation du titulaire du bail, porté sur soi (art. 10.2). Le piégeage est interdit de façon absolue dans les petits territoires illustrés aux annexes IV-XIII et XV de r. 21, ainsi que dans le territoire du canal de Beauharnois (annexe XIV) du troisième samedi de septembre (19 septembre 2026) au 26 décembre.",
+      "registration_black_bear": "Un ours noir pris au piège doit être identifié AVANT d'être déplacé, au moyen d'un coupon de transport délivré avec le permis : le numéro unique du coupon est inscrit de façon indélébile sur l'animal ou sur un support qui y est fixé, et l'animal doit demeurer identifié jusqu'à l'écorchement (et jusqu'à l'apprêtage si la peau est destinée à être apprêtée) (C-61.1, r. 3, art. 11, tel que modifié par D. 561-2026). L'ours doit ensuite être ENREGISTRÉ auprès du ministre ou d'un agent d'enregistrement autorisé, au moyen du formulaire du ministre, dans les 15 jours suivant son départ du lieu de piégeage (r. 3, art. 13). La vente d'une peau non apprêtée d'ours noir piégé exige désormais la présentation d'une preuve d'enregistrement (« lors de la vente d'une fourrure non apprêtée d'ours noir piégé, une preuve d'enregistrement devra être présentée ») (Nouveautés, 26 octobre 2026).",
+      "report_violation": "SOS Braconnage - Urgence faune sauvage : 1-800-463-2191 (24 heures sur 24, 365 jours par année); courriel centralesos@environnement.gouv.qc.ca; formulaire de signalement en ligne sur quebec.ca. Ligne d'information sur la réglementation : 1-877-346-6763; renseignements.faune@environnement.gouv.qc.ca.",
+      "trap_check": "Aucun intervalle général de visite des pièges pour le piégeage professionnel n'est prescrit dans C-61.1, r. 21, ni dans C-61.1, r. 3 (les anciens articles d'obligation de r. 3, art. 9, 10 et 12, sont abrogés).",
+      "trapping_licence": "Un permis de piégeage professionnel est requis pour piéger tout animal à fourrure au Québec (C-61.1, r. 21, art. 3). Il n'existe aucun permis de piégeage général ou amateur : le piégeage au Québec relève d'un régime de permis professionnel. L'achat du permis se fait par « Mon dossier chasse et pêche » ou auprès d'un agent de vente de permis (quebec.ca)."
+    },
+    "trap_snare_rules": {
+      "title": "Règles sur les pièges et les collets",
+      "intro": "La version courte des règles du Québec sur les pièges et les collets. À titre de rappel seulement — vérifiez auprès du Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs avant de piéger.",
+      "sections": [
+        {
+          "heading": "Comment le Québec classe les pièges",
+          "items": [
+            "Le Québec réglemente les pièges par type, et non par modèle. Seuls les types d'engins énumérés pour une espèce peuvent être utilisés pour cette espèce. Les types sont les suivants : type 1, piège à ressort à prise rapide dont les mâchoires ne sont pas dentées; type 2, collet à enclenchement au cou (à prise rapide); type 3, piège à ressort à patte, de rétention vivante; type 4, piège à patte ou collet aménagé pour la noyade; type 5, collet à patte muni d'un dispositif d'enclenchement; type 6, piège à patte muni d'un dispositif empêchant l'automutilation, aménagé pour la noyade; type 7, cage sous-marine; type 8, piège à patte de rétention vivante dont les mâchoires sont rembourrées, décalées ou laminées (au moins 9 mm); type 9, cage ou boîte de capture vivante (d'au plus 122 cm x 46 cm).",
+            "Les collets tueurs au cou ne sont pas des pièges certifiés conformes à l'ANIPSC — le Québec réglemente les collets comme un type d'engin distinct."
+          ]
+        },
+        {
+          "heading": "Pièges certifiés",
+          "items": [
+            "Les engins suivants doivent être certifiés conformes à l'ANIPSC : le type 1 pour la belette à longue queue, la belette pygmée, l'hermine, le castor du Canada, la loutre de rivière, le lynx du Canada, le lynx roux, la martre d'Amérique, le pékan, le rat musqué et le raton laveur; le type 3 pour le raton laveur, le lynx du Canada et le lynx roux; le type 4 pour le rat musqué; le type 5 pour le lynx du Canada, le lynx roux et le loup gris; le type 8 pour le loup gris; et le type 9 pour le castor du Canada.",
+            "Les pièges certifiés sont désormais obligatoires pour la capture vivante du raton laveur dans des cages et des boîtes — cette exigence est en vigueur, et non à venir.",
+            "Aucun engin certifié n'est actuellement requis pour le coyote, le renard roux, le renard arctique, l'écureuil roux, l'écureuil gris ou la moufette rayée. Les pièges certifiés deviendront obligatoires pour la capture vivante du coyote au cours de la période de piégeage 2028-2029, et les collets tueurs au cou pour le coyote devront être conformes aux modèles approuvés à compter de 2027-2028."
+          ]
+        },
+        {
+          "heading": "Pièges et collets",
+          "items": [
+            "Le règlement sur le piégeage du Québec ne fixe aucun intervalle général de visite des pièges. Visitez vos engins régulièrement.",
+            "Les engins de types 2, 3, 5 et 8 doivent être installés de façon qu'un animal pris ne puisse jamais demeurer suspendu sans support.",
+            "Le rat musqué et le vison d'Amérique peuvent également être capturés dans une cage sous-marine de type 7, de la date d'ouverture propre à l'espèce dans chaque UGAF jusqu'au 31 décembre; le type 7 est interdit du 1er janvier au 15 mai. À l'intérieur d'une hutte de rat musqué, seuls les engins de types 1 et 6 peuvent être installés.",
+            "Ours noir : un collet à patte de type 5 seulement, plus un collet de type 2, sauf du 15 mai au 30 juin. L'appâtage de l'ours noir avec de la nourriture est interdit du 1er juillet au 15 août dans les UGAF 6, 38-40, 50 et 56-66, et du 1er juillet au 31 août dans les UGAF 1-5, 7-37, 41-49, 51-55 et 70-86.",
+            "Avant de déplacer un ours noir pris au piège, identifiez-le au moyen d'un coupon de transport de votre permis — inscrivez de façon indélébile le numéro unique du coupon sur l'animal ou sur un support qui y est fixé, gardez-le identifié jusqu'à l'écorchement, et enregistrez l'ours dans les 15 jours suivant son départ du lieu de piégeage.",
+            "Le titulaire d'un permis peut utiliser une arme à feu pour mettre à mort un ours noir, un lynx, un loup, un renard, un raton laveur, un coyote, un castor ou une moufette rayée pris au piège. Le piégeage de nuit est permis.",
+            "Aucune exigence d'étiqueter les pièges avec votre nom ou votre numéro de permis n'a été relevée dans les sources utilisées pour ce résumé.",
+            "Sur les territoires à droits exclusifs de piégeage, vous ne piégez qu'avec un bail de droits exclusifs ou l'autorisation écrite du titulaire du bail, portée sur vous."
+          ]
+        }
+      ]
+    },
+    "warden_directory": {
+      "label": "Signaler un acte de braconnage (SOS Braconnage - Urgence faune sauvage)",
+      "note": "SOS Braconnage - Urgence faune sauvage : 1-800-463-2191 (24 heures sur 24, 365 jours par année); courriel centralesos@environnement.gouv.qc.ca; formulaire de signalement en ligne sur quebec.ca. Information sur la réglementation : 1-877-346-6763, renseignements.faune@environnement.gouv.qc.ca."
+    },
+    "canada_only": {
+      "check_interval": {
+        "live_holding": "Aucun intervalle maximal de visite n'est exigé par la loi — le Règlement sur le piégeage et le commerce des fourrures (C-61.1, r. 21) ne contient aucune disposition sur la visite des pièges; les documents du Ministère indiquent seulement de « visiter régulièrement ».",
+        "killing": "Identique — aucun intervalle dans le règlement (r. 21 et r. 3).",
+        "note": "Aucun intervalle de visite n'est prescrit par la loi pour le Québec — visitez vos pièges régulièrement."
+      },
+      "tenure": "Baux conférant des droits exclusifs de piégeage sur des territoires désignés (assortis d'une récolte minimale annuelle), en plus du piégeage libre par unité de gestion des animaux à fourrure (UGAF).",
+      "trap_id_requirement": "Aucune relevée — aucune exigence d'identification du propriétaire sur les pièges dans les sources consultées (passage de suivi, 17 novembre); l'identification passe plutôt par le permis, le régime de tenure et les scellés de peaux.",
+      "royalty": "5 % de la valeur moyenne au Québec par espèce (Bulletin Fourrure Québec), dus par les commerçants de fourrures titulaires d'un permis pour chaque peau brute achetée ou obtenue d'un chasseur ou d'un piégeur (Règlement sur la tarification reliée à l'exploitation de la faune, C-61.1, r. 32, art. 13); les commerçants tiennent un registre des redevances et les remettent mensuellement. Vérifié dans le texte du règlement.",
+      "nuisance_route": "Aucun permis de type NWCO n'a été relevé. C-61.1, art. 67 : une personne, ou quiconque lui prête assistance, peut capturer, déplacer ou tuer un animal qui l'attaque ou qui endommage ses biens, s'il ne peut être effarouché (obligations prévues à l'art. 68 : remettre en liberté, sans blessure, les animaux vivants, et déclarer les animaux blessés ou morts). Les sources ne précisent pas si l'assistance RÉMUNÉRÉE en vertu de l'art. 67 est expressément autorisée — non confirmé. Les permis SEG (à des fins scientifiques, éducatives ou de gestion) constituent la voie d'autorisation ministérielle.",
+      "harvest_reporting_and_sealing": "L'ours noir doit être enregistré dans les 15 jours suivant son départ du terrain de piégeage, un coupon de transport étant fixé avant que l'animal soit déplacé; la vente d'une peau brute d'ours exige une preuve d'enregistrement. L'exportation de l'ours blanc exige une preuve d'enregistrement ainsi que le numéro d'étiquette.",
+      "aihts": {
+        "canada_wide": "L'ANIPSC (AIHTS) est en vigueur au Canada depuis le 1er juin 1999 (le Canada, l'UE et la Russie en sont parties; les États-Unis n'en sont pas partie). Les pièges certifiés par l'Institut de la fourrure du Canada (IFC/FIC) sont obligatoires selon les listes de la phase 1 — pièges tueurs : castor, lynx du Canada et lynx roux, pékan, martre, rat musqué (sur terre et sous l'eau), loutre, raton laveur, belettes et hermine; pièges de rétention : castor (cage), lynx roux, lynx du Canada, raton laveur, loup. Les pièges de rétention à patte à mâchoires d'acier classiques sont, dans les faits, interdits sur terre pour les espèces visées par l'ANIPSC. Les collets tueurs au cou ne sont PAS des pièges visés par l'ANIPSC et ne sont pas certifiés par l'IFC; les provinces réglementent les collets séparément.",
+        "jurisdiction_specific": "Des pièges visés par l'ANIPSC sont désormais requis pour la capture vivante du raton laveur dans des cages ou des boîtes; les pièges certifiés pour la capture vivante (rétention) du coyote seront obligatoires à compter des périodes de piégeage 2028-2029. Le Québec est également une province visée par la note 1 de l'IFC pour les pièges de rétention du raton laveur."
+      }
+    },
+    "species": [
+      {
+        "common_name": "Belette à longue queue",
+        "notes": "Nom français : Belette à longue queue. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 2. Le type 1 doit être certifié conforme à l'ANIPSC pour cette espèce.",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Belette pygmée",
+        "notes": "Nom français : Belette pygmée. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 2. Le type 1 doit être certifié conforme à l'ANIPSC pour cette espèce.",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Carcajou",
+        "notes": "Nom français : Carcajou. FERMÉ. L'annexe II de C-61.1, r. 21 ne permet AUCUN engin de piégeage pour le carcajou (« aucun engin n'est permis »); il n'y a donc aucune période de piégeage. Le carcajou est désigné espèce menacée en vertu de la Loi sur les espèces menacées ou vulnérables du Québec (chapitre E-12.01; Règlement sur les espèces fauniques menacées ou vulnérables et leurs habitats, E-12.01, r. 2). Un commerçant de fourrures qui entre en possession d'une peau de carcajou prélevée au Québec à l'extérieur du territoire visé par les conventions avec les Cris, les Inuits et les Naskapis doit en aviser sans délai un agent de protection de la faune (r. 21, art. 19.2, par. 4, sous-par. c). Ne pas piéger.",
+        "county_notes": "",
+        "permit_requirements": [],
+        "seasons": []
+      },
+      {
+        "common_name": "Castor du Canada",
+        "notes": "Nom français : Castor du Canada. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 4, 9. Les types 1 et 9 doivent être certifiés conformes à l'ANIPSC pour cette espèce. Le titulaire d'un permis peut endommager un barrage de castors pendant la période de piégeage du castor et au cours des 30 jours qui la précèdent afin de vérifier la présence de castors ou de tendre un piège (art. 13). Les réserves de castor du Nord (réserves de castor, C-61.1, r. 28) sont assujetties à des droits exclusifs collectifs de piégeage autochtone avec des lots familiaux; le tableau des UGAF ne publie aucune période de piégeage du castor pour l'UGAF 69.",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Coyote",
+        "notes": "Nom français : Coyote. Types d'engins permis (annexe II) : 1, 2, 5, 8. Aucun engin certifié n'est actuellement requis pour le piégeage du coyote, mais le Québec a donné un préavis de trois ans indiquant que des pièges certifiés seront requis pour la capture VIVANTE du coyote à compter de la période de piégeage 2028-2029 (avis de quebec.ca, 31 mars 2026). Un coyote pris au piège peut être mis à mort au moyen d'une arme à feu (art. 16). À compter de 2027-2028, les collets tueurs utilisés pour la capture létale du coyote doivent être conformes aux modèles approuvés (ANIPSC) (préavis de trois ans, Nouveautés, 26 octobre 2026); des pièges certifiés sont requis pour la capture vivante du coyote à compter de 2028-2029.",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "L'annexe III de C-61.1, r. 21, telle qu'édictée (Gazette officielle du Québec, 22 avril 2020, p. 1572-1573), ferme le piégeage des canidés dans l'UGAF 68 le 15 mars, tant dans le texte français que dans le texte anglais; la date du 22 mars figurant au tableau sommaire des Périodes de piégeage du Ministère est une donnée sommaire, et non le règlement, et n'est pas retenue.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "Armes à feu, arbalète et arc (chasse au petit gibier, Règlement sur la chasse). Les zones de chasse constituent un système de zones différent de celui des UGAF.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise pour le petit gibier n'est indiquée pour cette espèce dans le tableau officiel des périodes de chasse au petit gibier 2026-2028."
+            }
+          },
+          {
+            "notes": "Armes à feu, arbalète et arc (chasse au petit gibier, Règlement sur la chasse). Les zones de chasse constituent un système de zones différent de celui des UGAF.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise pour le petit gibier n'est indiquée pour cette espèce dans le tableau officiel des périodes de chasse au petit gibier 2026-2028."
+            }
+          },
+          {
+            "notes": "Armes à feu, arbalète et arc (chasse au petit gibier, Règlement sur la chasse). Les zones de chasse constituent un système de zones différent de celui des UGAF.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise pour le petit gibier n'est indiquée pour cette espèce dans le tableau officiel des périodes de chasse au petit gibier 2026-2028."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Écureuil roux",
+        "notes": "Nom français : Écureuil roux. Types d'engins permis (annexe II) : 1, 2. Aucune exigence de certification ANIPSC pour cette espèce.",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Écureuil gris",
+        "notes": "Nom français : Écureuil gris. Types d'engins permis (annexe II) : 1, 2. Aucune exigence de certification ANIPSC pour cette espèce. (Nom anglais du MFFP : Eastern grey squirrel.)",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Hermine",
+        "notes": "Nom français : Hermine. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 2. Le type 1 doit être certifié conforme à l'ANIPSC pour cette espèce. (Belette à queue courte.)",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Loup gris",
+        "notes": "Nom français : Loup gris. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 2, 5, 8. Les types 5 et 8 doivent être certifiés conformes à l'ANIPSC pour cette espèce. Un loup pris au piège peut être mis à mort au moyen d'une arme à feu (art. 16). Un permis fédéral d'exportation CITES est requis pour exporter des peaux de loup du Canada (règle fédérale; ce n'est pas un instrument du Québec).",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "L'annexe III de C-61.1, r. 21, telle qu'édictée (Gazette officielle du Québec, 22 avril 2020, p. 1572-1573), ferme le piégeage des canidés dans l'UGAF 68 le 15 mars, tant dans le texte français que dans le texte anglais; la date du 22 mars figurant au tableau sommaire des Périodes de piégeage du Ministère est une donnée sommaire, et non le règlement, et n'est pas retenue.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "Armes à feu, arbalète et arc (chasse au petit gibier, Règlement sur la chasse). Les zones de chasse constituent un système de zones différent de celui des UGAF.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise pour le petit gibier n'est indiquée pour cette espèce dans le tableau officiel des périodes de chasse au petit gibier 2026-2028."
+            }
+          },
+          {
+            "notes": "Armes à feu, arbalète et arc (chasse au petit gibier, Règlement sur la chasse). Les zones de chasse constituent un système de zones différent de celui des UGAF.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise pour le petit gibier n'est indiquée pour cette espèce dans le tableau officiel des périodes de chasse au petit gibier 2026-2028."
+            }
+          },
+          {
+            "notes": "Armes à feu, arbalète et arc (chasse au petit gibier, Règlement sur la chasse). Les zones de chasse constituent un système de zones différent de celui des UGAF.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise pour le petit gibier n'est indiquée pour cette espèce dans le tableau officiel des périodes de chasse au petit gibier 2026-2028."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Loutre de rivière",
+        "notes": "Nom français : Loutre de rivière. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 4. Le type 1 doit être certifié conforme à l'ANIPSC pour cette espèce.",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Lynx du Canada",
+        "notes": "Nom français : Lynx du Canada. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 2, 3, 5. Les types 1, 3 et 5 doivent être certifiés conformes à l'ANIPSC pour cette espèce. REMARQUE : les versions antérieures de l'art. 17 de C-61.1, r. 21 fixaient une limite de prise pour le lynx du Canada (maximum de 7 par année, répartis par UGAF); dans la consolidation française actuelle de l'art. 17, ces paragraphes sont abrogés (« paragraphe abrogé ») et seule la limite pour l'ours noir subsiste. Un lynx pris au piège peut être mis à mort au moyen d'une arme à feu (art. 16). Un permis fédéral d'exportation CITES est requis pour exporter des peaux de lynx du Canada (règle fédérale).",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Art. 17 actuel de r. 21 : un nombre illimité de lynx du Canada est expressément prescrit; aucune limite pour le lynx roux n'y figure. Les anciens plafonds pour le lynx et le lynx roux figurant dans les versions antérieures à 2012 ne s'appliquent pas."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Art. 17 actuel de r. 21 : un nombre illimité de lynx du Canada est expressément prescrit; aucune limite pour le lynx roux n'y figure. Les anciens plafonds pour le lynx et le lynx roux figurant dans les versions antérieures à 2012 ne s'appliquent pas."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Art. 17 actuel de r. 21 : un nombre illimité de lynx du Canada est expressément prescrit; aucune limite pour le lynx roux n'y figure. Les anciens plafonds pour le lynx et le lynx roux figurant dans les versions antérieures à 2012 ne s'appliquent pas."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Art. 17 actuel de r. 21 : un nombre illimité de lynx du Canada est expressément prescrit; aucune limite pour le lynx roux n'y figure. Les anciens plafonds pour le lynx et le lynx roux figurant dans les versions antérieures à 2012 ne s'appliquent pas."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Lynx roux",
+        "notes": "Nom français : Lynx roux. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 2, 3, 5. Les types 1, 3 et 5 doivent être certifiés conformes à l'ANIPSC pour cette espèce. REMARQUE : les versions antérieures de l'art. 17 de C-61.1, r. 21 limitaient le titulaire à un seul lynx roux par année; ce paragraphe est abrogé dans la consolidation française actuelle. Un permis fédéral d'exportation CITES est requis pour exporter des peaux de lynx roux du Canada (règle fédérale).",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite pour le lynx roux ne figure à l'art. 17 actuel de r. 21 (qui plafonne seulement l'ours noir à 4 par année et prévoit expressément un nombre illimité de lynx du Canada)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite pour le lynx roux ne figure à l'art. 17 actuel de r. 21 (qui plafonne seulement l'ours noir à 4 par année et prévoit expressément un nombre illimité de lynx du Canada)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite pour le lynx roux ne figure à l'art. 17 actuel de r. 21 (qui plafonne seulement l'ours noir à 4 par année et prévoit expressément un nombre illimité de lynx du Canada)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite pour le lynx roux ne figure à l'art. 17 actuel de r. 21 (qui plafonne seulement l'ours noir à 4 par année et prévoit expressément un nombre illimité de lynx du Canada)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Martre d'Amérique",
+        "notes": "Nom français : Martre d'Amérique. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 2. Le type 1 doit être certifié conforme à l'ANIPSC pour cette espèce.",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Moufette rayée",
+        "notes": "Nom français : Moufette rayée. Types d'engins permis (annexe II) : 1, 2, 9. Aucune exigence de certification ANIPSC pour cette espèce. Une moufette prise au piège peut être mise à mort au moyen d'une arme à feu (art. 16).",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Ours blanc",
+        "notes": "Nom français : Ours blanc. FERMÉ au piégeage sous le régime provincial. L'annexe II de C-61.1, r. 21 ne permet AUCUN engin de piégeage pour l'ours blanc (« aucun engin n'est permis ») et l'annexe III ne prévoit aucune période de piégeage de l'ours blanc. La récolte de l'ours blanc dans le nord du Québec (Nunavik) est régie par le régime de la Convention de la Baie James et du Nord québécois et par les droits de récolte des Inuits, et non par le permis de piégeage professionnel; un commerçant doit vérifier l'enregistrement et l'étiquette d'origine de toute peau d'ours blanc (r. 21, art. 19.2, par. 4, sous-par. b). Ne pas piéger.",
+        "county_notes": "",
+        "permit_requirements": [],
+        "seasons": []
+      },
+      {
+        "common_name": "Ours noir",
+        "notes": "Nom français : Ours noir. Type d'engin permis (annexe II) : 5 (collet à patte); un collet de type 2 est également permis, SAUF du 15 mai au 30 juin (art. 12). L'appâtage de l'ours noir avec de la nourriture est interdit du 1er juillet au 15 août dans les UGAF 6, 38-40, 50 et 56-66, et du 1er juillet au 31 août dans les UGAF 1-5, 7-37, 41-49, 51-55 et 70-86 (art. 12). ÉTIQUETAGE + ENREGISTREMENT : avant de déplacer un ours noir pris au piège, le titulaire doit l'identifier au moyen d'un coupon de transport du permis, en inscrivant de façon indélébile le numéro unique du coupon sur l'animal ou sur un support qui y est fixé, et le garder identifié jusqu'à l'écorchement et à l'apprêtage (C-61.1, r. 3, art. 11); l'ours doit ensuite être ENREGISTRÉ auprès du ministre (ou d'un agent d'enregistrement autorisé) dans les 15 jours suivant son départ du lieu de piégeage (r. 3, art. 13). Le permis comprend 4 coupons de transport (r. 21, art. 3).",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "Saison printanière. Les collets de type 2 ne sont PAS permis pour l'ours noir du 15 mai au 30 juin (art. 12); le collet à patte (type 5) est l'engin prévu à l'annexe II.",
+            "bag_limits": {
+              "limit_notes": "Limite de prise : maximum de 4 ours noirs par année par permis de piégeage professionnel (C-61.1, r. 21, art. 17), répartis selon les UGAF fréquentées : 2 dans l'ensemble des UGAF 1-7, 11, 30-32, 42-54, 75-79 et 82; 3 dans l'ensemble des UGAF 16, 80, 81 et 83-86; 4 dans l'ensemble des UGAF 8-10, 12-15, 17-29, 33-41, 55-66 et 70-74. Les captures effectuées par un conjoint, un jeune ou un étudiant partageant le permis comptent dans la limite du titulaire."
+            }
+          },
+          {
+            "notes": "Saison automnale.",
+            "bag_limits": {
+              "limit_notes": "Limite de prise : maximum de 4 ours noirs par année par permis de piégeage professionnel (C-61.1, r. 21, art. 17), répartis selon les UGAF fréquentées : 2 dans l'ensemble des UGAF 1-7, 11, 30-32, 42-54, 75-79 et 82; 3 dans l'ensemble des UGAF 16, 80, 81 et 83-86; 4 dans l'ensemble des UGAF 8-10, 12-15, 17-29, 33-41, 55-66 et 70-74. Les captures effectuées par un conjoint, un jeune ou un étudiant partageant le permis comptent dans la limite du titulaire."
+            }
+          },
+          {
+            "notes": "Saison printanière. Les collets de type 2 ne sont PAS permis pour l'ours noir du 15 mai au 30 juin (art. 12); le collet à patte (type 5) est l'engin prévu à l'annexe II.",
+            "bag_limits": {
+              "limit_notes": "Limite de prise : maximum de 4 ours noirs par année par permis de piégeage professionnel (C-61.1, r. 21, art. 17), répartis selon les UGAF fréquentées : 2 dans l'ensemble des UGAF 1-7, 11, 30-32, 42-54, 75-79 et 82; 3 dans l'ensemble des UGAF 16, 80, 81 et 83-86; 4 dans l'ensemble des UGAF 8-10, 12-15, 17-29, 33-41, 55-66 et 70-74. Les captures effectuées par un conjoint, un jeune ou un étudiant partageant le permis comptent dans la limite du titulaire."
+            }
+          },
+          {
+            "notes": "Saison automnale.",
+            "bag_limits": {
+              "limit_notes": "Limite de prise : maximum de 4 ours noirs par année par permis de piégeage professionnel (C-61.1, r. 21, art. 17), répartis selon les UGAF fréquentées : 2 dans l'ensemble des UGAF 1-7, 11, 30-32, 42-54, 75-79 et 82; 3 dans l'ensemble des UGAF 16, 80, 81 et 83-86; 4 dans l'ensemble des UGAF 8-10, 12-15, 17-29, 33-41, 55-66 et 70-74. Les captures effectuées par un conjoint, un jeune ou un étudiant partageant le permis comptent dans la limite du titulaire."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Pékan",
+        "notes": "Nom français : Pékan. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 2. Le type 1 doit être certifié conforme à l'ANIPSC pour cette espèce.",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Rat musqué",
+        "notes": "Nom français : Rat musqué. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 4, 6, plus la cage sous-marine de type 7 en vertu de l'art. 14 (voir les lignes de période pour le type 7). Les types 1 et 4 doivent être certifiés conformes à l'ANIPSC pour cette espèce. À l'intérieur d'une hutte de rat musqué (tanière), seuls les engins de types 1 et 6 peuvent être installés (annexe II, note 1); le titulaire d'un permis peut ouvrir une hutte de rat musqué pour y tendre un piège, mais doit la refermer immédiatement (art. 13). Un chien peut être utilisé pour localiser le rat musqué (art. 15).",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "Cage sous-marine seulement (engin de piégeage de type 7), conformément à C-61.1, r. 21, art. 14; le type 7 n'est pas permis du 1er janvier au 15 mai.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "Cage sous-marine seulement (engin de piégeage de type 7), conformément à C-61.1, r. 21, art. 14; le type 7 n'est pas permis du 1er janvier au 15 mai.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Raton laveur",
+        "notes": "Nom français : Raton laveur. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 2, 3, 9. Les types 1 et 3 doivent être certifiés conformes à l'ANIPSC pour cette espèce. Des pièges certifiés (ANIPSC) sont désormais requis pour la capture vivante du raton laveur dans des cages ou des boîtes pour le cycle 2026-2028 — le préavis de trois ans est arrivé à échéance (Nouveautés, mise à jour du 26 octobre 2026). Un raton laveur pris au piège peut être mis à mort au moyen d'une arme à feu (art. 16).",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "Armes à feu, arbalète et arc (chasse au petit gibier, Règlement sur la chasse). Les zones de chasse constituent un système de zones différent de celui des UGAF.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise pour le petit gibier n'est indiquée pour cette espèce dans le tableau officiel des périodes de chasse au petit gibier 2026-2028."
+            }
+          },
+          {
+            "notes": "Chasse de nuit avec chiens, au moyen d'une carabine de calibre .22 à percussion annulaire seulement (chasse au petit gibier). Les zones de chasse constituent un système de zones différent de celui des UGAF.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise pour le petit gibier n'est indiquée pour cette espèce dans le tableau officiel des périodes de chasse au petit gibier 2026-2028."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Renard roux",
+        "notes": "Nom français : Renard roux (argenté, croisé ou roux). Types d'engins permis (annexe II) : 1, 2, 3, 5, 8. Aucune exigence de certification ANIPSC pour cette espèce. Un renard pris au piège peut être mis à mort au moyen d'une arme à feu (art. 16). Une période de chasse au petit gibier pour le renard roux (argenté, croisé ou roux) existe également, par zone de chasse, en vertu du Règlement sur la chasse; ses dates pour 2026-2027 ne sont pas indiquées ici.",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "L'annexe III de C-61.1, r. 21, telle qu'édictée (Gazette officielle du Québec, 22 avril 2020, p. 1572-1573), ferme le piégeage des canidés dans l'UGAF 68 le 15 mars, tant dans le texte français que dans le texte anglais; la date du 22 mars figurant au tableau sommaire des Périodes de piégeage du Ministère est une donnée sommaire, et non le règlement, et n'est pas retenue.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "Chasse au renard roux (phases argentée, croisée ou rousse) : zones 3, 4, 5, 6, 7 et 8 seulement, du 25 octobre 2026 au 1er mars 2027, armes à feu, arbalète et arc (Périodes de chasse au petit gibier 2026-2028, 23 novembre 2026). À confirmer visuellement par rapport au tableau officiel en format PDF au moment de la saisie des données (selon les constats du 1er décembre).",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Renard arctique",
+        "notes": "Nom français : Renard arctique (blanc ou bleu). Types d'engins permis (annexe II) : 1, 2, 3, 5, 8. Aucune exigence de certification ANIPSC pour cette espèce. L'aire de répartition du renard arctique au Québec est le Grand Nord (Nunavik), où les droits de récolte des Autochtones et le régime nordique se superposent au tableau des UGAF.",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "L'annexe III de C-61.1, r. 21, telle qu'édictée (Gazette officielle du Québec, 22 avril 2020, p. 1572-1573), ferme le piégeage des canidés dans l'UGAF 68 le 15 mars, tant dans le texte français que dans le texte anglais; la date du 22 mars figurant au tableau sommaire des Périodes de piégeage du Ministère est une donnée sommaire, et non le règlement, et n'est pas retenue.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      },
+      {
+        "common_name": "Renard gris",
+        "notes": "Nom français : Renard gris. FERMÉ. L'annexe II de C-61.1, r. 21 ne permet AUCUN engin de piégeage pour le renard gris (« aucun engin n'est permis »); il n'y a donc aucune période de piégeage. Un commerçant de fourrures qui entre en possession d'une peau de renard gris prélevée au Québec à l'extérieur du territoire visé par les conventions avec les Cris, les Inuits et les Naskapis doit en aviser sans délai un agent de protection de la faune (r. 21, art. 19.2, par. 4, sous-par. c). Ne pas piéger.",
+        "county_notes": "",
+        "permit_requirements": [],
+        "seasons": []
+      },
+      {
+        "common_name": "Vison d'Amérique",
+        "notes": "Nom français : Vison d'Amérique. Des engins certifiés conformes à l'Accord sur les normes internationales de piégeage sans cruauté (ANIPSC/AIHTS) sont requis pour les combinaisons type/espèce énumérées à la note 2 de l'annexe II de C-61.1, r. 21 (voir les listes des pièges certifiés présentées pour cette province). Types d'engins permis (annexe II) : 1, 4, 6, plus la cage sous-marine de type 7 en vertu de l'art. 14 (voir les lignes de période pour le type 7). (Les obligations de certification pour les engins destinés au vison n'ont pas été confirmées dans le texte actuel — consulter les listes des pièges certifiés présentées pour cette province.)",
+        "county_notes": "",
+        "permit_requirements": [
+          "Permis de piégeage professionnel"
+        ],
+        "seasons": [
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "Cage sous-marine seulement (engin de piégeage de type 7), conformément à C-61.1, r. 21, art. 14; le type 7 n'est pas permis du 1er janvier au 15 mai.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          },
+          {
+            "notes": "Cage sous-marine seulement (engin de piégeage de type 7), conformément à C-61.1, r. 21, art. 14; le type 7 n'est pas permis du 1er janvier au 15 mai.",
+            "bag_limits": {
+              "limit_notes": "Aucune limite de prise n'est prescrite pour cette espèce au Québec; la seule limite de prise pour le piégeage prévue au règlement actuel vise l'ours noir (C-61.1, r. 21, art. 17)."
+            }
+          }
+        ]
+      }
+    ]
   }
 }
