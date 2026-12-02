@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = 'Reminder only — always verify with your provincial or territorial agency and local ordinances.';
-var APP_VERSION = 'beta 0.1 · build 2026-12-01-ca7';
+var APP_VERSION = 'beta 0.1 · build 2026-12-01-ca8';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -480,6 +480,10 @@ function showModal(html) {
   $('modal').classList.remove('sponsor-sheet'); /* Q171: sheet mode is opt-in per open */
   $('modal').classList.remove('sheet-dress'); /* gx: the bulk family's sheet dress is opt-in per open, same pattern */
   $('modal').classList.add('show');
+  /* ca8 (Tanner 2026-12-01): every sheet opens at the TOP — the card is the
+     scrolling element and kept the last sheet's offset, so a detail opened
+     at its bottom (permits/Close) with the animal's name above the fold. */
+  $('modal-card').scrollTop = 0;
 }
 function closeModal() { $('modal').classList.remove('show'); }
 function confirmModal(title, body, okLabel, onOk) {
@@ -9374,6 +9378,7 @@ function loPhotoURL(p) {
 function showModal2(html) {
   $('modal2-card').innerHTML = html;
   $('modal2').classList.add('show');
+  $('modal2-card').scrollTop = 0; /* ca8: same open-at-the-top rule as showModal */
 }
 function closeModal2() { $('modal2').classList.remove('show'); }
 function confirmModal2(title, body, okLabel, onOk) {
