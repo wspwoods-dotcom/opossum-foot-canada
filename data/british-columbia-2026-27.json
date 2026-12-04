@@ -540,7 +540,7 @@
           "zones": [
             {
               "area_type": "region_group",
-              "note": "",
+              "note": "No closed season only in the portions of these MUs below 1,100 m elevation (Schedule 3.08, Region 7); above 1,100 m the ordinary season applies.",
               "zone_id": "MUs 7-19 to 7-22, 7-31 to 7-36, 7-42 to 7-58",
               "zone_name": "MUs 7-19 to 7-22, 7-31 to 7-36, 7-42 to 7-58 - Region 7B"
             }
@@ -850,7 +850,7 @@
           "zones": [
             {
               "area_type": "region_group",
-              "note": "",
+              "note": "No open season in MU 7-1 (Schedule 3.08, Region 7, as substituted by B.C. Reg. 97/2026, App. 6, s. 4(b)).",
               "zone_id": "Regions 6, 7A, 7B",
               "zone_name": "Regions 6, 7A, 7B - "
             }
@@ -2064,14 +2064,14 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": "No open season for long-tailed weasel in MUs 2-3, 2-4, 2-6, 2-18 and 2-19 (Schedule 3.08, Region 2). The closure is species-specific: the joint weasel season in those MUs remains open for least and short-tailed weasel.",
           "open_date": "2026-11-01",
           "open_time": null,
           "timezone": "America/Vancouver",
           "zones": [
             {
               "area_type": "region_group",
-              "note": "",
+              "note": "Region 2 except MUs 2-3, 2-4, 2-6, 2-18 and 2-19, where there is no open season for long-tailed weasel (Schedule 3.08).",
               "zone_id": "Regions 2, 3, 4, 5, 8",
               "zone_name": "Regions 2, 3, 4, 5, 8 - "
             }
@@ -2341,7 +2341,7 @@
           "zones": [
             {
               "area_type": "region_group",
-              "note": "",
+              "note": "From April 1 to October 14 this season is restricted to private land only (B.C. Reg. 338/82, s. 3.08(2)); outside that window the regional base seasons apply on all land.",
               "zone_id": "MUs 3-12, 3-13, 3-17 to 3-20, 3-26 to 3-33, 3-35 to 3-42, 5-1 to 5-6, and 5-12 to 5-14",
               "zone_name": "MUs 3-12, 3-13, 3-17 to 3-20, 3-26 to 3-33, 3-35 to 3-42, 5-1 to 5-6, and 5-12 to 5-14 - Regions 3 and 5"
             }
@@ -2365,7 +2365,7 @@
           "zones": [
             {
               "area_type": "region_group",
-              "note": "",
+              "note": "No closed season only in the portions of these MUs below 1,100 m elevation (Schedule 3.08, Region 7); above 1,100 m the ordinary season applies.",
               "zone_id": "MUs 7-19 to 7-22, 7-31 to 7-36, 7-42 to 7-58",
               "zone_name": "MUs 7-19 to 7-22, 7-31 to 7-36, 7-42 to 7-58 - Region 7B"
             }
