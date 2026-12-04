@@ -522,7 +522,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "hunting",
-          "notes": "Hunting with hounds (Schedule B): opens the first Monday in August (August 3, 2026), closes the last day in December. Hounds must be Minister-approved (ss. 13, 15).",
+          "notes": "Hunting with hounds ONLY (Schedule B) — a permit season, not a general hunting season. It requires a raccoon hunting permit under s. 13: an association member, Minister-approved hounds, 24-hour advance notice to the district ranger office, and a report filed by January 31 (s. 13(3)). Opens the first Monday in August (August 3, 2026), closes the last day of December.",
           "open_date": "2026-08-03",
           "open_time": null,
           "timezone": "America/Moncton",
@@ -978,7 +978,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No bag limit in Schedule B; harvest is controlled by quota and tags. A bobcat authorization is issued by random computer draw (one application per year, $9 application fee, applications close the last Friday of September - September 25, 2026). The Minister sets an annual quota range for each of WMZs 1-25 and may set a quota of zero. Each successful applicant receives one lock seal bobcat tag per draw selection; a bobcat may not be hunted, trapped or snared without the authorization and an unused tag (ss. 4.01-4.02).",
+            "limit_notes": "No bag limit in Schedule B; harvest is controlled by quota and tags. A bobcat authorization is issued by random computer draw (one application per year, $9 application fee, applications close the last Friday of September - September 25, 2026). The Minister sets an annual quota range for each of WMZs 1-25 and may set a quota of zero. Each successful applicant receives one lock seal bobcat tag per draw selection; a bobcat may not be hunted, trapped or snared without the authorization and an unused tag (ss. 4.01-4.02). Your authorization is valid only in the WMZ(s) indicated on your licence and on your lock-seal bobcat tag (s. 4.01(1)) — the tag is not good across WMZs 1–25; when applying, you nominate the two WMZs you want (s. 4.01(2.01)).",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1002,7 +1002,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No bag limit in Schedule B; harvest is controlled by quota and tags. A bobcat authorization is issued by random computer draw (one application per year, $9 application fee, applications close the last Friday of September - September 25, 2026). The Minister sets an annual quota range for each of WMZs 1-25 and may set a quota of zero. Each successful applicant receives one lock seal bobcat tag per draw selection; a bobcat may not be hunted, trapped or snared without the authorization and an unused tag (ss. 4.01-4.02).",
+            "limit_notes": "No bag limit in Schedule B; harvest is controlled by quota and tags. A bobcat authorization is issued by random computer draw (one application per year, $9 application fee, applications close the last Friday of September - September 25, 2026). The Minister sets an annual quota range for each of WMZs 1-25 and may set a quota of zero. Each successful applicant receives one lock seal bobcat tag per draw selection; a bobcat may not be hunted, trapped or snared without the authorization and an unused tag (ss. 4.01-4.02). Your authorization is valid only in the WMZ(s) indicated on your licence and on your lock-seal bobcat tag (s. 4.01(1)) — the tag is not good across WMZs 1–25; when applying, you nominate the two WMZs you want (s. 4.01(2.01)).",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1026,7 +1026,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No bag limit in Schedule B; harvest is controlled by quota and tags. A bobcat authorization is issued by random computer draw (one application per year, $9 application fee, applications close the last Friday of September - September 25, 2026). The Minister sets an annual quota range for each of WMZs 1-25 and may set a quota of zero. Each successful applicant receives one lock seal bobcat tag per draw selection; a bobcat may not be hunted, trapped or snared without the authorization and an unused tag (ss. 4.01-4.02).",
+            "limit_notes": "No bag limit in Schedule B; harvest is controlled by quota and tags. A bobcat authorization is issued by random computer draw (one application per year, $9 application fee, applications close the last Friday of September - September 25, 2026). The Minister sets an annual quota range for each of WMZs 1-25 and may set a quota of zero. Each successful applicant receives one lock seal bobcat tag per draw selection; a bobcat may not be hunted, trapped or snared without the authorization and an unused tag (ss. 4.01-4.02). Your authorization is valid only in the WMZ(s) indicated on your licence and on your lock-seal bobcat tag (s. 4.01(1)) — the tag is not good across WMZs 1–25; when applying, you nominate the two WMZs you want (s. 4.01(2.01)).",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1049,7 +1049,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No bag limit in Schedule B; harvest is controlled by quota and tags. A bobcat authorization is issued by random computer draw (one application per year, $9 application fee, applications close the last Friday of September - September 25, 2026). The Minister sets an annual quota range for each of WMZs 1-25 and may set a quota of zero. Each successful applicant receives one lock seal bobcat tag per draw selection; a bobcat may not be hunted, trapped or snared without the authorization and an unused tag (ss. 4.01-4.02).",
+            "limit_notes": "No bag limit in Schedule B; harvest is controlled by quota and tags. A bobcat authorization is issued by random computer draw (one application per year, $9 application fee, applications close the last Friday of September - September 25, 2026). The Minister sets an annual quota range for each of WMZs 1-25 and may set a quota of zero. Each successful applicant receives one lock seal bobcat tag per draw selection; a bobcat may not be hunted, trapped or snared without the authorization and an unused tag (ss. 4.01-4.02). Your authorization is valid only in the WMZ(s) indicated on your licence and on your lock-seal bobcat tag (s. 4.01(1)) — the tag is not good across WMZs 1–25; when applying, you nominate the two WMZs you want (s. 4.01(2.01)).",
             "possession_limit": null,
             "season_bag": null
           },
@@ -1075,7 +1075,7 @@
         "Bobcat authorization",
         "Lock-seal bobcat tag"
       ],
-      "notes": "Tagging is mandatory and immediate: on killing or taking possession of a bobcat, the hunter/trapper must affix an unused lock seal bobcat tag through the eye hole and the mouth of the pelt and fully engage the lock (s. 4.02). Possession of an untagged bobcat pelt is prohibited. The entire skinned carcass (including head and organs) must be delivered to a district ranger office not later than five days after the last day of the bobcat season, and the receipt is required before an export permit will be issued for the pelt (s. 4.2). A CITES export permit is required to export bobcat pelts from Canada (Hunt & Trap guide). No bobcat season in WMZs 26 or 27 (s. 4(1.1)(b)).",
+      "notes": "Tagging is mandatory and immediate: on killing or taking possession of a bobcat, the hunter/trapper must affix an unused lock seal bobcat tag through the eye hole and the mouth of the pelt and fully engage the lock (s. 4.02). Possession of an untagged bobcat pelt is prohibited. The entire skinned carcass (including head and organs) must be delivered to a district ranger office not later than five days after the last day of the bobcat season, and the receipt is required before an export permit will be issued for the pelt (s. 4.2). A CITES export permit is required to export bobcat pelts from Canada (Hunt & Trap guide). No bobcat season in WMZs 26 or 27 (s. 4(1.1)(b)). Zone-specific authorization: a bobcat may be hunted, trapped or snared only in a WMZ indicated on the holder's licence and on the lock-seal bobcat tag (s. 4.01(1)(b)–(c)).",
       "county_notes": ""
     },
     {
