@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = t('reminder.line'); /* ca9: follows the app language; refreshed by applyLanguage */
-var APP_VERSION = 'beta 0.1 · build 2026-12-01-ca10';
+var APP_VERSION = 'beta 0.1 · build 2026-12-03-ca11';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -1419,6 +1419,19 @@ function fetchNWS(lat, lng, cb) {
   });
   setTimeout(finishOk, 12000); /* never hang the sheet on weather */
 }
+/* ca11 (2026-12-03): NWS periods arrive °F-native (temperatureUnit
+   says so) and were painted raw — the 7-day sheet showed °F while the
+   chip and the rest of the sheet showed °C. Convert at render to the
+   display unit, keyed on the payload's own unit; the stored cache
+   keeps the source payload, as before. */
+function nwsTempDisplay(p) {
+  var v = p && p.temperature;
+  if (v == null || isNaN(v)) return '—';
+  var fromC = String((p && p.temperatureUnit) || 'F').toUpperCase() === 'C';
+  if (fromC && !unitsMetric()) v = v * 9 / 5 + 32;
+  else if (!fromC && unitsMetric()) v = (v - 32) * 5 / 9;
+  return Math.round(v) + wxTempUnit();
+}
 function paintNWS(nws) {
   var aEl = $('weather-alerts'), dEl = $('weather-daily');
   if (!aEl || !dEl) return;
@@ -1443,7 +1456,7 @@ function paintNWS(nws) {
   var dh = '';
   (nws.daily || []).forEach(function (p) {
     dh += '<div class="wx-day"><div class="wx-day-top"><span><strong>' + esc(p.name || '') + '</strong></span>' +
-      '<span>' + nwsEmoji(nwsIconCode(p.icon)) + ' ' + Math.round(p.temperature) + '°' + esc(p.temperatureUnit || 'F') + '</span></div>' +
+      '<span>' + nwsEmoji(nwsIconCode(p.icon)) + ' ' + nwsTempDisplay(p) + '</span></div>' +
       (p.shortForecast ? '<div class="dim">' + esc(p.shortForecast) + '</div>' : '') + '</div>';
   });
   dEl.innerHTML = dh || '<p class="dim">' + esc(t('wx.nofc')) + '</p>';
@@ -3519,7 +3532,10 @@ function homePostalJump() {
   if (!/^[A-Z]\d[A-Z]$/.test(fsa)) { toast('That doesn\u2019t look like a postal code — letters and numbers, like N0M 1L0.'); return; }
   var ll = (typeof postalLookup === 'function') ? postalLookup(c) : null;
   if (!ll) { toast('That postal code is not on the list — drag the map instead.'); return; }
-  if (map) map.setView([ll.lat, ll.lng], Math.min(map.getZoom(), 11));
+  /* ca11: same zoom clamp as homeCityJump — the old line kept the
+     current zoom, so from the first-run country view (zoom 4) the
+     "jump" re-centred hundreds of km wide and looked like a failure. */
+  if (map) map.setView([ll.lat, ll.lng], Math.min(Math.max(map.getZoom(), 11), 12));
   var shown = fsa + (c.length > 3 ? ' ' + c.slice(3) : '');
   $('home-bar-prompt').textContent = t('home.jumped', { place: shown });
   toast('Jumped to postal code ' + shown + '.');
@@ -3577,6 +3593,44 @@ function homeCityJump(c) {
   var inp = $('home-city'); if (inp) inp.value = c[0] + ', ' + c[1];
   $('home-bar-prompt').textContent = t('home.jumped', { place: c[0] + ', ' + c[1] });
   toast('Jumped to ' + c[0] + ', ' + c[1] + '.');
+}
+/* ca11 (2026-12-03): Enter on the town box is a real submit, not just a
+   second run of the bundled matcher. A bundled hit jumps as before; a
+   miss falls back to a forward lookup on Nominatim (the same keyless
+   provider the reverse lookups use), scoped to the active province,
+   and a true miss says so — typed text is never a silent dead end.
+   The bundled list stays the offline first try; the fallback needs
+   a connection. */
+function homeCitySubmit() {
+  var inp = $('home-city');
+  if (!inp) return;
+  var q = (inp.value || '').trim();
+  var ms = cityMatches(q);
+  if (ms.length) { homeCityJump(ms[0]); return; }
+  if (q.length < 2) { toast(t('home.city.notfound')); return; }
+  homeCityGeocode(q);
+}
+function homeCityGeocode(q) {
+  var code = ((typeof activeStateCode === 'function' && activeStateCode()) || (Store.data && Store.data.state) || '').toUpperCase();
+  var provName = '';
+  for (var i = 0; i < STATES.length; i++) if (STATES[i].code === code) { provName = STATES[i].name; break; }
+  toast(t('home.city.looking', { place: q }));
+  function attempt(query) {
+    var url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=ca&q=' +
+      encodeURIComponent(query);
+    return fetch(url, { headers: { 'Accept': 'application/json' } }).then(function (r) { return r.json(); }).then(function (j) {
+      if (j && j.length && isFinite(parseFloat(j[0].lat)) && isFinite(parseFloat(j[0].lon))) {
+        return { lat: parseFloat(j[0].lat), lng: parseFloat(j[0].lon) };
+      }
+      return null;
+    }).catch(function () { return null; });
+  }
+  attempt(q + (provName ? ', ' + provName : '') + ', Canada').then(function (hit) {
+    return hit || attempt(q + ', Canada');
+  }).then(function (hit) {
+    if (hit) homeCityJump([q, code || provName, hit.lat, hit.lng]);
+    else toast(t('home.city.notfound'));
+  });
 }
 function placeHomePin(latlng) {
   if (!map) return;
@@ -12990,11 +13044,7 @@ function wireUp() {
   /* Q186: city jump in the home picker (bundled city list, offline). */
   $('home-city').addEventListener('input', renderCityMatches);
   $('home-city').addEventListener('keydown', function (ev) {
-    if (ev.key === 'Enter') {
-      ev.preventDefault();
-      var ms = cityMatches(this.value);
-      if (ms.length) homeCityJump(ms[0]);
-    }
+    if (ev.key === 'Enter') { ev.preventDefault(); homeCitySubmit(); }
   });
   /* Q53: change home from Settings — re-settable, never permanent. */
   $('btn-change-home').onclick = function () { switchTab('map'); startHomePick(); };
