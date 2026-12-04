@@ -274,7 +274,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No bag limits in Table 6; harvest is governed by licence quotas (O. Reg. 667/98 s. 6).",
+            "limit_notes": "LICENCE QUOTA GOVERNS: Table 6 sets no bag limit, but you may not capture or kill more bobcat than the number fixed on your own trapping licence (O. Reg. 667/98 s. 6). If your licence carries no bobcat quota — or a quota of zero — there is no lawful bobcat harvest for you at any date, in any WMU. Quotas are fixed licence by licence and are not published by WMU.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -297,9 +297,10 @@
         }
       ],
       "permit_requirements": [
+        "Harvest quota fixed on your own licence (O. Reg. 667/98 s. 6) — no bobcat quota on your licence, no harvest",
         "Trapping licence"
       ],
-      "notes": "Certified killing traps and certified restraining traps required (O. Reg. 667/98 Schedules 1 and 2). Leg-hold traps for bobcat must be certified.",
+      "notes": "THE LICENCE QUOTA IS THE REAL GATE: the open season is only the first condition — O. Reg. 667/98 s. 6 fixes the number of bobcat you may take on your own licence, and a licence with no bobcat quota (or a zero quota) means no lawful harvest. Certified killing traps and certified restraining traps required (O. Reg. 667/98 Schedules 1 and 2). Leg-hold traps for bobcat must be certified.",
       "county_notes": ""
     },
     {
@@ -313,7 +314,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No bag limits in Table 6; harvest is governed by licence quotas (O. Reg. 667/98 s. 6).",
+            "limit_notes": "LICENCE QUOTA GOVERNS: Table 6 sets no bag limit, but you may not capture or kill more lynx than the number fixed on your own trapping licence (O. Reg. 667/98 s. 6). If your licence carries no lynx quota — or a quota of zero — there is no lawful lynx harvest for you at any date, in any WMU. Quotas are fixed licence by licence and are not published by WMU.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -336,9 +337,10 @@
         }
       ],
       "permit_requirements": [
+        "Harvest quota fixed on your own licence (O. Reg. 667/98 s. 6) — no lynx quota on your licence, no harvest",
         "Trapping licence"
       ],
-      "notes": "Certified killing traps and certified restraining traps required (O. Reg. 667/98 Schedules 1 and 2). Leg-hold traps for lynx must be certified.",
+      "notes": "THE LICENCE QUOTA IS THE REAL GATE: the open season is only the first condition — O. Reg. 667/98 s. 6 fixes the number of lynx you may take on your own licence, and a licence with no lynx quota (or a zero quota) means no lawful harvest. Certified killing traps and certified restraining traps required (O. Reg. 667/98 Schedules 1 and 2). Leg-hold traps for lynx must be certified.",
       "county_notes": ""
     },
     {
@@ -702,7 +704,7 @@
         "Trapping licence",
         "Small game licence"
       ],
-      "notes": "Certified killing traps and certified restraining traps required for trapping (O. Reg. 667/98 Schedules 1 and 2). Leg-hold traps for raccoon must be certified.",
+      "notes": "Certified killing traps and certified restraining traps required for trapping (O. Reg. 667/98 Schedules 1 and 2). THE FOOTHOLD RULE FOR RACCOON: leg-hold traps are banned generally (s. 19(1)) and are re-admitted for raccoon only as certified traps under s. 18(1) — and the complete certified restraining list for raccoon (Schedule 2, items 17–21) is dog-proof traps only: Bridger T3, Duffer's Raccoon Trap, Duke DP Coon Trap, Egg Trap and Lil' Grizz Get'rz. No conventional jaw foothold is certified for raccoon, so dog-proof traps are the only lawful restraining foothold for raccoon anywhere in Ontario. A box or cage restraining trap is also permitted (s. 18(2)(d)).",
       "county_notes": ""
     },
     {
@@ -1398,7 +1400,7 @@
         "Small game licence",
         "Wolf/coyote tag"
       ],
-      "notes": "No certified trap is required for coyote (coyote appears in neither Schedule 1 nor Schedule 2 of O. Reg. 667/98). Leg-hold traps for coyote are permitted only within the s. 19 size limits. It is illegal to hunt or trap wolf or coyote in and around Algonquin, Killarney, Queen Elizabeth II Wildlands and Kawartha Highlands Provincial Parks. A CITES export permit is required to export wolves from Canada.",
+      "notes": "No certified trap is required for coyote (coyote appears in neither Schedule 1 nor Schedule 2 of O. Reg. 667/98). Leg-hold traps for coyote are permitted only within the s. 19 size limits. It is illegal to hunt or trap wolf or coyote in and around Algonquin, Killarney, Queen Elizabeth II Wildlands and Kawartha Highlands Provincial Parks. A CITES export permit is required to export wolves from Canada. Federally, the Eastern Wolf (Canis sp. cf. lycaon) is listed as Threatened in Part 3 of Schedule 1 to the Species at Risk Act (uplisted from Special Concern by Order SOR/2024-135, registered June 17, 2024); SARA's general prohibitions apply on federal land.",
       "county_notes": ""
     },
     {
@@ -1511,7 +1513,7 @@
         "Small game licence",
         "Wolf/coyote tag"
       ],
-      "notes": "Certified restraining traps required where restraining traps are used for wolf (O. Reg. 667/98 Schedule 2, 14 models). Leg-hold jaw spread max 23 cm for wolf with a certified trap (s. 24). It is illegal to hunt or trap wolf or coyote in and around Algonquin, Killarney, Queen Elizabeth II Wildlands and Kawartha Highlands Provincial Parks. A CITES export permit is required to export wolves from Canada; allow up to 21 days to obtain a permit.",
+      "notes": "Certified restraining traps required where restraining traps are used for wolf (O. Reg. 667/98 Schedule 2, 14 models). Leg-hold jaw spread max 23 cm for wolf with a certified trap (s. 24). It is illegal to hunt or trap wolf or coyote in and around Algonquin, Killarney, Queen Elizabeth II Wildlands and Kawartha Highlands Provincial Parks. A CITES export permit is required to export wolves from Canada; allow up to 21 days to obtain a permit. Federally, the Eastern Wolf (Canis sp. cf. lycaon) is listed as Threatened in Part 3 of Schedule 1 to the Species at Risk Act (uplisted from Special Concern by Order SOR/2024-135, registered June 17, 2024); SARA's general prohibitions apply on federal land.",
       "county_notes": ""
     },
     {
@@ -1746,7 +1748,7 @@
         "items": [
           "Check every live-holding trap at least once a day, except in the parts of Ontario north of the most northerly east-west CNR line / Calstock-Nakina forest access road.",
           "Trap chain is no more than 31 cm.",
-          "Leg-hold traps are allowed only where the regulation permits them: coyote and fox within the size limits; beaver, muskrat, otter and mink in submersion sets only; red squirrel in enclosed killing sets; and certified leg-holds for raccoon, lynx and bobcat.",
+          "Leg-hold traps are allowed only where the regulation permits them: coyote and fox within the size limits; beaver, muskrat, otter and mink in submersion sets only; red squirrel in enclosed killing sets; and certified leg-holds for lynx and bobcat. For raccoon, the certified restraining traps (O. Reg. 667/98, Schedule 2, items 17–21) are dog-proof traps only — Bridger T3, Duffer's Raccoon Trap, Duke DP Coon Trap, Egg Trap and Lil' Grizz Get'rz — no conventional jaw foothold is certified for raccoon; a box or cage trap is also permitted (s. 18(2)(d)).",
           "No leg-hold traps for fisher, marten, opossum, skunk or weasel.",
           "Leg-hold jaw spread: no more than 18 cm on land and 21 cm in water; 23 cm for wolf with a certified trap.",
           "Body-gripping traps with a jaw spread over 22 cm are banned in WMUs 60-95, except in-water beaver and otter sets.",
