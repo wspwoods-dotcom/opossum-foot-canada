@@ -1301,7 +1301,7 @@
           "zones": [
             {
               "area_type": "fur_management_zone",
-              "note": "",
+              "note": "Within FMZ 4, this season applies only in WMUs 330, 336, 337, 338, 339, 340, 342, 344, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 360, 507, 508 and 521 (Wildlife Regulation, Schedule 15, Table 5, footnote 7).",
               "zone_id": "4",
               "zone_name": "Fur Management Zone 4"
             }
@@ -1436,7 +1436,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": "Closed in Townships 1 to 63, Ranges 1 to 5, west of the 4th Meridian — a block lying inside FMZs 6 and 8 — except on Indian Reserves and Métis Settlements (Wildlife Regulation, Schedule 15, s. 9(1)(a)).",
           "open_date": "2026-11-01",
           "open_time": null,
           "timezone": "America/Edmonton",
@@ -1473,7 +1473,7 @@
             },
             {
               "area_type": "fur_management_zone",
-              "note": "",
+              "note": "The Townships 1–63 / Ranges 1–5 W4 closure (s. 9(1)(a)) applies inside this zone.",
               "zone_id": "6",
               "zone_name": "Fur Management Zone 6"
             }
@@ -1490,7 +1490,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": "Closed in Townships 1 to 63, Ranges 1 to 5, west of the 4th Meridian — a block lying inside FMZs 6 and 8 — except on Indian Reserves and Métis Settlements (Wildlife Regulation, Schedule 15, s. 9(1)(a)).",
           "open_date": "2026-11-15",
           "open_time": null,
           "timezone": "America/Edmonton",
@@ -1503,7 +1503,7 @@
             },
             {
               "area_type": "fur_management_zone",
-              "note": "",
+              "note": "The Townships 1–63 / Ranges 1–5 W4 closure (s. 9(1)(a)) applies inside this zone.",
               "zone_id": "8",
               "zone_name": "Fur Management Zone 8"
             }
@@ -1533,7 +1533,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": "Closed in Townships 1 to 63, Ranges 1 to 5, west of the 4th Meridian — a block lying inside FMZs 6 and 8 — except on Indian Reserves and Métis Settlements (Wildlife Regulation, Schedule 15, s. 9(1)(a)).",
           "open_date": "2026-11-01",
           "open_time": null,
           "timezone": "America/Edmonton",
@@ -1570,7 +1570,7 @@
             },
             {
               "area_type": "fur_management_zone",
-              "note": "",
+              "note": "The Townships 1–63 / Ranges 1–5 W4 closure (s. 9(1)(a)) applies inside this zone.",
               "zone_id": "6",
               "zone_name": "Fur Management Zone 6"
             }
@@ -1587,7 +1587,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": "Closed in Townships 1 to 63, Ranges 1 to 5, west of the 4th Meridian — a block lying inside FMZs 6 and 8 — except on Indian Reserves and Métis Settlements (Wildlife Regulation, Schedule 15, s. 9(1)(a)).",
           "open_date": "2026-11-15",
           "open_time": null,
           "timezone": "America/Edmonton",
@@ -1600,7 +1600,7 @@
             },
             {
               "area_type": "fur_management_zone",
-              "note": "",
+              "note": "The Townships 1–63 / Ranges 1–5 W4 closure (s. 9(1)(a)) applies inside this zone.",
               "zone_id": "8",
               "zone_name": "Fur Management Zone 8"
             }
@@ -1630,7 +1630,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": "Closed in Townships 1 to 63, Ranges 1 to 5, west of the 4th Meridian — a block lying inside FMZs 6 and 8 — except on Indian Reserves and Métis Settlements (Wildlife Regulation, Schedule 15, s. 9(1)(a)).",
           "open_date": "2026-11-01",
           "open_time": null,
           "timezone": "America/Edmonton",
@@ -1667,7 +1667,7 @@
             },
             {
               "area_type": "fur_management_zone",
-              "note": "",
+              "note": "The Townships 1–63 / Ranges 1–5 W4 closure (s. 9(1)(a)) applies inside this zone.",
               "zone_id": "6",
               "zone_name": "Fur Management Zone 6"
             }
@@ -1684,7 +1684,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "",
+          "notes": "Closed in Townships 1 to 63, Ranges 1 to 5, west of the 4th Meridian — a block lying inside FMZs 6 and 8 — except on Indian Reserves and Métis Settlements (Wildlife Regulation, Schedule 15, s. 9(1)(a)).",
           "open_date": "2026-11-15",
           "open_time": null,
           "timezone": "America/Edmonton",
@@ -1697,7 +1697,7 @@
             },
             {
               "area_type": "fur_management_zone",
-              "note": "",
+              "note": "The Townships 1–63 / Ranges 1–5 W4 closure (s. 9(1)(a)) applies inside this zone.",
               "zone_id": "8",
               "zone_name": "Fur Management Zone 8"
             }
