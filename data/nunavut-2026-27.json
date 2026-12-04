@@ -80,7 +80,172 @@
     "trap_check": "Live-capture traps used to harvest furbearers must be inspected at least once every 72 hours (Harvesting Regulations R-011-2015, under Wildlife Act s. 82(3)).",
     "coyote_marten_notes": "Coyote: the Harvesting Regulations s. 5(2) ban on conventional steel-jawed leghold traps on land names coyote (with wolf, bobcat, lynx, raccoon) — the species is contemplated in Nunavut law; only the season/tag route is unpublished, and its only conceivable licensed route is the \"Any other furbearer\" tag. Marten: the Harvesting Regulations s. 5(1)(c) on-land jaw-type leghold ban names Martes americana (with beaver, otter, fisher, muskrat, badger) — official confirmation that marten is a regulated NU furbearer, licensed only under the catch-all tag, with no published season of its own. The Wildlife Act official consolidation is current to September 18, 2025 (re-verified Dec 1, 2026)."
   },
-  "species": [],
+  "species": [
+    {
+      "common_name": "Wolf",
+      "scientific_name": "Canis lupus",
+      "scientific_name_verified": false,
+      "scientific_name_note": "Standard accepted scientific name.",
+      "iac_reference": "",
+      "season_status": "continuous",
+      "seasons": [
+        {
+          "bag_limits": {
+            "daily_bag": null,
+            "limit_notes": "Licensed harvest only (2026–27 Nunavut Hunting Guide, p. 19): resident — no limit; non-resident — 2; non-resident foreigner — 2. Species authorization tag and HTO approval required. This is a hunting/harvest season, not a trapping season.",
+            "possession_limit": null,
+            "season_bag": null
+          },
+          "close_date": "2027-06-30",
+          "continuous_open": true,
+          "land_type": "all",
+          "method": "hunting",
+          "notes": "Published licensed-harvest season (Hunting Guide). Nunavut publishes no trapping seasons; Inuit harvest is rights-based and needs no licence.",
+          "open_date": "2026-07-01",
+          "open_time": null,
+          "timezone": "America/Iqaluit",
+          "zones": [
+            {
+              "area_type": "territory",
+              "note": "Published licensed-harvest table, territory-wide; community TAH allocations may apply.",
+              "zone_id": "NU-ALL",
+              "zone_name": "Territory-wide"
+            }
+          ]
+        }
+      ],
+      "permit_requirements": [
+        "Harvesting licence",
+        "Species authorization tag",
+        "HTO approval"
+      ],
+      "notes": "Nunavut has no trapping licence and publishes no trapping season for wolf. The season shown is the licensed harvest season from the 2026–27 Hunting Guide (p. 19), gated by HTO approval (Wildlife Act, s. 24). Inuit harvest is rights-based under the Nunavut Agreement (Wildlife Act, s. 10) and needs no licence.",
+      "county_notes": ""
+    },
+    {
+      "common_name": "Wolverine",
+      "scientific_name": "Gulo gulo",
+      "scientific_name_verified": false,
+      "scientific_name_note": "Standard accepted scientific name.",
+      "iac_reference": "",
+      "season_status": "continuous",
+      "seasons": [
+        {
+          "bag_limits": {
+            "daily_bag": null,
+            "limit_notes": "Licensed harvest only (2026–27 Nunavut Hunting Guide, p. 19): resident — no limit; non-resident — 1; non-resident foreigner — 1. Species authorization tag and HTO approval required. This is a hunting/harvest season, not a trapping season.",
+            "possession_limit": null,
+            "season_bag": null
+          },
+          "close_date": "2027-06-30",
+          "continuous_open": true,
+          "land_type": "all",
+          "method": "hunting",
+          "notes": "Published licensed-harvest season (Hunting Guide). Nunavut publishes no trapping seasons; Inuit harvest is rights-based and needs no licence.",
+          "open_date": "2026-07-01",
+          "open_time": null,
+          "timezone": "America/Iqaluit",
+          "zones": [
+            {
+              "area_type": "territory",
+              "note": "Published licensed-harvest table, territory-wide; community TAH allocations may apply.",
+              "zone_id": "NU-ALL",
+              "zone_name": "Territory-wide"
+            }
+          ]
+        }
+      ],
+      "permit_requirements": [
+        "Harvesting licence",
+        "Species authorization tag",
+        "HTO approval"
+      ],
+      "notes": "Nunavut has no trapping licence and publishes no trapping season for wolverine. The season shown is the licensed harvest season from the 2026–27 Hunting Guide (p. 19), gated by HTO approval (Wildlife Act, s. 24). Inuit harvest is rights-based under the Nunavut Agreement (Wildlife Act, s. 10) and needs no licence.",
+      "county_notes": ""
+    },
+    {
+      "common_name": "Fox",
+      "scientific_name": "Vulpes vulpes",
+      "scientific_name_verified": false,
+      "scientific_name_note": "Standard accepted scientific name.",
+      "iac_reference": "",
+      "season_status": "continuous",
+      "seasons": [
+        {
+          "bag_limits": {
+            "daily_bag": null,
+            "limit_notes": "Licensed harvest only (2026–27 Nunavut Hunting Guide, p. 19): species authorization tag required (tag totals $15 / $30 / $70 — resident / non-resident / non-resident foreigner; Fees Regulations R-010-2015). HTO approval required. This is a hunting/harvest season, not a trapping season.",
+            "possession_limit": null,
+            "season_bag": null
+          },
+          "close_date": "2027-06-30",
+          "continuous_open": true,
+          "land_type": "all",
+          "method": "hunting",
+          "notes": "Published licensed-harvest season (Hunting Guide). Nunavut publishes no trapping seasons; Inuit harvest is rights-based and needs no licence.",
+          "open_date": "2026-07-01",
+          "open_time": null,
+          "timezone": "America/Iqaluit",
+          "zones": [
+            {
+              "area_type": "territory",
+              "note": "Published licensed-harvest table, territory-wide; community TAH allocations may apply.",
+              "zone_id": "NU-ALL",
+              "zone_name": "Territory-wide"
+            }
+          ]
+        }
+      ],
+      "permit_requirements": [
+        "Harvesting licence",
+        "Species authorization tag",
+        "HTO approval"
+      ],
+      "notes": "Nunavut has no trapping licence and publishes no trapping season for fox. The season shown is the licensed harvest season from the 2026–27 Hunting Guide (p. 19), gated by HTO approval (Wildlife Act, s. 24). Inuit harvest is rights-based under the Nunavut Agreement (Wildlife Act, s. 10) and needs no licence.",
+      "county_notes": ""
+    },
+    {
+      "common_name": "Hare and any other furbearer",
+      "scientific_name": "",
+      "scientific_name_verified": false,
+      "scientific_name_note": "Class entry from the Hunting Guide table — not a single species.",
+      "iac_reference": "",
+      "season_status": "continuous",
+      "seasons": [
+        {
+          "bag_limits": {
+            "daily_bag": null,
+            "limit_notes": "Licensed harvest only (2026–27 Nunavut Hunting Guide, p. 20): species authorization tag required (tag totals $10 / $20 / $40 — resident / non-resident / non-resident foreigner; Fees Regulations R-010-2015). HTO approval required. This is a hunting/harvest row, not a trapping season.",
+            "possession_limit": null,
+            "season_bag": null
+          },
+          "close_date": "2027-06-30",
+          "continuous_open": true,
+          "land_type": "all",
+          "method": "hunting",
+          "notes": "Published licensed-harvest season (Hunting Guide). Nunavut publishes no trapping seasons; Inuit harvest is rights-based and needs no licence.",
+          "open_date": "2026-07-01",
+          "open_time": null,
+          "timezone": "America/Iqaluit",
+          "zones": [
+            {
+              "area_type": "territory",
+              "note": "Published licensed-harvest table, territory-wide; community TAH allocations may apply.",
+              "zone_id": "NU-ALL",
+              "zone_name": "Territory-wide"
+            }
+          ]
+        }
+      ],
+      "permit_requirements": [
+        "Harvesting licence",
+        "Species authorization tag",
+        "HTO approval"
+      ],
+      "notes": "The Hunting Guide's catch-all licensed-harvest row — the licensed route under which beaver, marten, mink, muskrat, otter, lynx, weasel and other furbearers not separately listed are harvested in Nunavut. Nunavut publishes no trapping seasons for any of them. Inuit harvest is rights-based under the Nunavut Agreement (Wildlife Act, s. 10) and needs no licence.",
+      "county_notes": ""
+    }
+  ],
   "verification": {
     "confirmation_notes": "CONFIRMED from official sources: (1) The Wildlife Act consolidation current to September 18, 2025 was read directly - ss. 2, 4, 5, 10, 12-14, 16-18, 24, 30(4), 34, 82 ground every licensing and rights claim. (2) The Harvesting Regulations R-011-2015 were read directly and contain NO season dates - the absence of a published trapping season table in law is a verified negative, not an oversight. (3) Every licensed-hunter season row comes from the official GN 2026-27 Hunting Regulations Guide (April 2026 PDF on gov.nu.ca), read directly, pp. 19-20 tables. (4) All fees were cross-checked between the Guide tables and the Fees Regulations R-010-2015 Schedules A-G and agree, except the one flagged conflict. (5) Tags and fur tags verified in Licences and Tags Regulations R-012-2015 ss. 39-43; harvest reporting in Reporting Regulations R-014-2015 s. 15. NOT confirmed: regulation_year_confirmed is FALSE because there is no regulation-published season year to confirm - the operative season instrument for licensed hunters is an annual summary guide, and the rights-based system has no season year at all. The dataset is provisional for that structural reason, not for lack of checking.Dec 1, 2026 verification pass completed against current official sources; corrections from that pass applied to this dataset.",
     "known_gaps": [
@@ -596,7 +761,7 @@
     "tah_species_note": "Where a TAH is established for a furbearer, harvest is accounted against community/HTO allocations, fur tags are required (Licences and Tags Regulations s. 43), and harvest reporting is mandatory (Reporting Regulations R-014-2015 s. 15). No territory-wide published TAH table for furbearers was found in official sources in this pass; TAHs are established stock-by-stock by NWMB decision (polar bear is the prominent furbearer example and is outside trap-log scope)."
   },
   "seasons_status": "no_published_trapping_seasons",
-  "seasons_note": "Nunavut publishes no trapping seasons. The Harvesting Regulations (R-011-2015) set no season dates at all - they govern methods, trap prohibitions, bycatch, Total Allowable Harvest accounting and sanctuaries. Inuit harvest is rights-based under the Nunavut Agreement and s. 10 of the Wildlife Act: no licence and no season dates apply in law. Non-Inuit furbearer licences require approval from the local Hunters and Trappers Organization (HTO). Because no trapping seasons are published, no species season table is shown for Nunavut - check with your local HTO or a Government of Nunavut Conservation Officer for current rules before trapping.",
+  "seasons_note": "Nunavut publishes no trapping seasons. The Harvesting Regulations (R-011-2015) set no season dates at all - they govern methods, trap prohibitions, bycatch, Total Allowable Harvest accounting and sanctuaries. Inuit harvest is rights-based under the Nunavut Agreement and s. 10 of the Wildlife Act: no licence and no season dates apply in law. Non-Inuit furbearer licences require approval from the local Hunters and Trappers Organization (HTO). Because no trapping seasons are published, no species season table is shown for Nunavut - check with your local HTO or a Government of Nunavut Conservation Officer for current rules before trapping. The Hunting Guide does, however, publish licensed-harvest seasons for furbearers: wolf, wolverine and fox may be harvested year-round (July 1 – June 30) under a licence and species authorization tag with HTO approval — non-resident limits: wolf 2, wolverine 1 — and hare and any other furbearer are licensed year-round the same way. Those are hunting/harvest seasons, not trapping seasons, and they are carried in this app as harvest entries so the published framework is visible.",
   "french_required": false,
   "canada_only": {
     "aihts": {
