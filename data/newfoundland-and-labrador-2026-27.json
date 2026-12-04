@@ -99,7 +99,7 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "Island: the harvest limit is printed on the licence. Beaver Trapline Licence — the number of beaver equal to the number of active beaver lodges on the trapline (NLR 71/18, s. 8(1)), and trapline holders must harvest a minimum of five beaver per season unless they can justify otherwise. Trapper's Beaver Licence (outside the trapline system) — maximum five beaver per season (NLR 71/18, s. 8(3)).",
+            "limit_notes": "Island — Beaver Trapline Licence: the harvest limit is the number of beaver equal to the number of active beaver lodges on the trapline (NLR 71/18, s. 8(1)). Trapline holders must harvest a minimum of five beaver per season unless they can justify otherwise. The 5-beaver cap in the next row applies to the Trapper's Beaver Licence, not to a trapline licence.",
             "possession_limit": null,
             "season_bag": null
           },
@@ -107,7 +107,31 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Island of Newfoundland. Beaver trapline licence renewals were due October 5, 2026 or the trapline may be forfeited. Traps used on a beaver trapline must be tagged with a metal tag bearing the holder's licence number (Wild Life Regulations, s. 27(11)). A general trapper who accidentally takes a beaver inside a trapline area must surrender it to the trapline owner or a Forestry and Land Resources office. A Beaver Data Information Form must be completed.",
+          "notes": "Island of Newfoundland — Beaver Trapline Licence (assigned trapline in a Beaver Management Area). Island of Newfoundland. Beaver trapline licence renewals were due October 5, 2026 or the trapline may be forfeited. Traps used on a beaver trapline must be tagged with a metal tag bearing the holder's licence number (Wild Life Regulations, s. 27(11)). A general trapper who accidentally takes a beaver inside a trapline area must surrender it to the trapline owner or a Forestry and Land Resources office. A Beaver Data Information Form must be completed.",
+          "open_date": "2026-10-20",
+          "open_time": null,
+          "timezone": "America/St_Johns",
+          "zones": [
+            {
+              "area_type": "fur_management_area_group",
+              "note": "All Island fur management areas (NLR 71/18, Schedule A). Marten-area trap restrictions (Category One and Two) apply in designated areas.",
+              "zone_id": "NL-ISLAND",
+              "zone_name": "Island of Newfoundland"
+            }
+          ]
+        },
+        {
+          "bag_limits": {
+            "daily_bag": null,
+            "limit_notes": "Island — Trapper's Beaver Licence: maximum 5 beaver per licence (NLR 71/18, s. 8(3)). Beaver Trapline Licence holders are limited instead by the number of active lodges on the trapline (s. 8(1)) — see the row above.",
+            "possession_limit": null,
+            "season_bag": 5
+          },
+          "close_date": "2027-04-15",
+          "continuous_open": false,
+          "land_type": "all",
+          "method": "trapping",
+          "notes": "Island of Newfoundland — Trapper's Beaver Licence (outside the trapline system). A general trapper who accidentally takes a beaver inside a trapline area must surrender it to the trapline owner or a Forestry and Land Resources office. A Beaver Data Information Form must be completed.",
           "open_date": "2026-10-20",
           "open_time": null,
           "timezone": "America/St_Johns",
