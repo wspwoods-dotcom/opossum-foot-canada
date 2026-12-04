@@ -164,7 +164,7 @@
           "continuous_open": false,
           "land_type": "all",
           "method": "trapping",
-          "notes": "Wildlife management zones in the southern fur conservation area open for black bear hunting as specified in The Open Seasons Game Regulations, 2009 (s. 4(b)(iii)). In the SFCA a bear may only be shot once captured and restrained in a mechanically activated foot snare (s. 25(2)(a)(ii)).",
+          "notes": "Wildlife management zones in the southern fur conservation area open for black bear hunting as specified in The Open Seasons Game Regulations, 2009 (s. 4(b)(iii)). In the SFCA a bear may only be shot once captured and restrained in a mechanically activated foot snare (s. 25(2)(a)(ii)). The ministry's 2019 Fur Program summary listed the open SFCA WMZs as 30, 34–50, 52–55 and 68N; the current list is in The Open Seasons Game Regulations, 2009, s. 29 — check it before relying on any one WMU being open.",
           "open_date": "2026-09-10",
           "open_time": null,
           "timezone": "America/Regina",
@@ -946,30 +946,6 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No season and no limit; raccoon is unprotected wildlife under s. 4(1)(g). A fur licence is required to sell the pelt (s. 32(1.1)).",
-            "possession_limit": null,
-            "season_bag": null
-          },
-          "close_date": "2027-12-31",
-          "continuous_open": true,
-          "land_type": "all",
-          "method": "trapping",
-          "notes": "No season is set for raccoon in The Fur Animals Open Seasons Regulations; the ministry's Fur Program summary lists 'Open Season'. A fur licence is required to trap raccoon and to sell raccoon pelts (ministry Fur Program reading of ss. 32(1) and 32(1.1)).",
-          "open_date": "2026-01-01",
-          "open_time": null,
-          "timezone": "America/Regina",
-          "zones": [
-            {
-              "area_type": "province",
-              "note": "Season applies province-wide under The Fur Animals Open Seasons Regulations, s. 4. Licensing and access still differ between the Northern and Southern Fur Conservation Areas.",
-              "zone_id": "SK-ALL",
-              "zone_name": "Province-wide"
-            }
-          ]
-        },
-        {
-          "bag_limits": {
-            "daily_bag": null,
             "limit_notes": "No season and no limit; raccoon is unprotected wildlife under s. 4(1)(g).",
             "possession_limit": null,
             "season_bag": null
@@ -978,7 +954,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "hunting",
-          "notes": "Any person may hunt raccoons without a licence outside game preserves, refuges, parks and other special areas (s. 4(1)(g)). The ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only.",
+          "notes": "Any person may hunt raccoons without a licence outside game preserves, refuges, parks and other special areas (s. 4(1)(g)). The ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only. There is no trapping season for raccoon — see the species note.",
           "open_date": "2026-01-01",
           "open_time": null,
           "timezone": "America/Regina",
@@ -993,7 +969,7 @@
         }
       ],
       "permit_requirements": [],
-      "notes": "Raccoon has no season in The Fur Animals Open Seasons Regulations and is unprotected wildlife (The Wildlife Regulations, 1981, s. 4(1)(g)): it may be hunted without a licence, year-round, outside special areas. The ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only, with a fur licence required to trap raccoon and to sell pelts. Shown following the ministry reading; confirm with the ministry. Species-level permit_requirements is left empty because the hunting row needs no licence; the trapping row's licence requirement is in its notes.",
+      "notes": "Raccoon has no season in The Fur Animals Open Seasons Regulations, s. 4, and there is NO open trapping season for raccoon in the regulation. Raccoon is unprotected wildlife (The Wildlife Regulations, 1981, s. 4(1)(g)): it may be hunted without a licence, year-round, outside special areas — but the ministry's Fur Program summary reads that no-licence exemption as southern fur conservation area and firearm only, and a fur licence is required to trap or snare raccoon and to sell any pelt (ss. 32(1) and 32(1.1)). Confirm with the ministry before trapping raccoon.",
       "county_notes": ""
     },
     {
@@ -1007,30 +983,6 @@
         {
           "bag_limits": {
             "daily_bag": null,
-            "limit_notes": "No season and no limit; skunk is unprotected wildlife under s. 4(1)(f). A fur licence is required to sell the pelt (s. 32(1.1)).",
-            "possession_limit": null,
-            "season_bag": null
-          },
-          "close_date": "2027-12-31",
-          "continuous_open": true,
-          "land_type": "all",
-          "method": "trapping",
-          "notes": "No season is set for skunk in The Fur Animals Open Seasons Regulations; the ministry's Fur Program summary lists 'Open Season'. A fur licence is required to trap skunk and to sell skunk pelts (ministry Fur Program reading of ss. 32(1) and 32(1.1)).",
-          "open_date": "2026-01-01",
-          "open_time": null,
-          "timezone": "America/Regina",
-          "zones": [
-            {
-              "area_type": "province",
-              "note": "Season applies province-wide under The Fur Animals Open Seasons Regulations, s. 4. Licensing and access still differ between the Northern and Southern Fur Conservation Areas.",
-              "zone_id": "SK-ALL",
-              "zone_name": "Province-wide"
-            }
-          ]
-        },
-        {
-          "bag_limits": {
-            "daily_bag": null,
             "limit_notes": "No season and no limit; skunk is unprotected wildlife under s. 4(1)(f).",
             "possession_limit": null,
             "season_bag": null
@@ -1039,7 +991,7 @@
           "continuous_open": true,
           "land_type": "all",
           "method": "hunting",
-          "notes": "Any person may hunt skunks without a licence outside game preserves, refuges, parks and other special areas (s. 4(1)(f)). The ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only.",
+          "notes": "Any person may hunt skunks without a licence outside game preserves, refuges, parks and other special areas (s. 4(1)(f)). The ministry's Fur Program summary reads the no-licence exemption as southern fur conservation area and firearm only. There is no trapping season for skunk — see the species note.",
           "open_date": "2026-01-01",
           "open_time": null,
           "timezone": "America/Regina",
@@ -1054,7 +1006,7 @@
         }
       ],
       "permit_requirements": [],
-      "notes": "Striped skunk has no season in The Fur Animals Open Seasons Regulations and is unprotected wildlife (The Wildlife Regulations, 1981, s. 4(1)(f)): it may be hunted without a licence, year-round, outside special areas. Same licence question as raccoon - see that entry. The hunting row needs no licence; the trapping row's licence requirement is in its notes.",
+      "notes": "Striped skunk has no season in The Fur Animals Open Seasons Regulations, s. 4, and there is NO open trapping season for skunk in the regulation. Striped skunk is unprotected wildlife (The Wildlife Regulations, 1981, s. 4(1)(f)): it may be hunted without a licence, year-round, outside special areas — but the ministry's Fur Program summary reads that no-licence exemption as southern fur conservation area and firearm only, and a fur licence is required to trap or snare skunk and to sell any pelt (ss. 32(1) and 32(1.1)). Confirm with the ministry before trapping skunk.",
       "county_notes": ""
     },
     {
