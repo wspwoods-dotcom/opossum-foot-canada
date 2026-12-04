@@ -70,7 +70,7 @@
     "registered_trapline_permit": "Registered Trapline (RTL) Permit - $15.00 (2026-27). Issued through Conservation Officer Service district offices to the lineholder of a registered trapline section; the lineholder holds exclusive harvest rights on their line, and lines are awarded by competition (not sold or inherited). A person may not hold both an RTL permit and an open trapping area licence in the same trapping year (M.R. 245/90 s. 13), except that a landowner/tenant may hold an open area licence for their own land. Helpers may trap a line with the lineholder's written consent while the lineholder is actively trapping.",
     "youth_licence": "Youth Trapping Licence/Permit (ages 12-17 on October 1) - free.",
     "trapper_education": "Mandatory for first-time trappers: a trapper education graduate certificate from a course of at least 9 hours approved by the minister (M.R. 245/90 s. 4), or an equivalent certificate from another jurisdiction. Exam pass mark 80%; courses are usually 2 days or 3 evenings through the Manitoba Trappers Association. Hunter Education does NOT satisfy the requirement. Trappers who obtained a licence or permit before 1990 are exempt; anyone licensed after 1990 without a certificate must complete the course.",
-    "special_trapping_area": "Special Trapping Area (STA) harvest is by permit through Conservation Officer Service offices, with eligibility determined by the Conservation Officer for the area. Muskrat in the Southern Special Trapping District, the Northern Special Trapping District (named in the guide), Oak Hammock Marsh WMA, and Grant's Lake WMA is by special permit; any furbearer, black bear, or wolf in Game Hunting Area 38 is by special permit only (M.R. 245/90 s. 6).",
+    "special_trapping_area": "Special Trapping Area (STA) harvest is by permit through Conservation Officer Service offices, with eligibility determined by the Conservation Officer for the area. Muskrat in the Southern Special Trapping District, the Northern Special Trapping District (named in the guide), Oak Hammock Marsh WMA, and Grant's Lake WMA is by special permit; any furbearer, black bear, or wolf in Game Hunting Area 38 is by special permit only (M.R. 245/90 s. 6). Separately, s. 6(a) prohibits trapping or shooting any furbearer, black bear or wolf in Birds Hill Provincial Park, Beaudry Provincial Park, the Plan No. 20106 portions of Pembina Valley Provincial Park, and any ecological reserve.",
     "dead_wild_animal_possession_permit": "Dead Wild Animal Possession Permit (Furbearer) - $10.50. Required to keep an accidentally captured furbearer; obtain one from a Conservation Officer as soon as possible after the capture. Subsequent accidental captures of the same species are turned over to the Conservation Officer Service and remain Crown property. Exception: open area trappers may not keep an accidentally taken black bear (except in the Northern Special Trapping District).",
     "export_permit": "Export Permit - $21.00. A provincial export permit is required before shipping raw pelts out of Manitoba (Wildlife Branch, Winnipeg, 431-276-8352, or Conservation Officer Service offices). A federal CITES export permit (Environment and Climate Change Canada) is also required for bobcat, black bear, lynx, river otter, and wolf crossing international borders.",
     "vendor": "Manitoba elicensing (manitobaelicensing.ca; new platform effective April 1, 2026), vendors, and Conservation Officer Service offices. 2026/27 resident trapping licences went on sale September 1, 2026. RTL permits are issued through COS district offices. All fees include 5% GST plus a Fish and Wildlife Enhancement Fund portion and are stated in the guide as subject to change.",
@@ -146,7 +146,7 @@
       "permit_requirements": [
         "Registered Trapline Permit for the district trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "Arctic fox range in Manitoba is the Hudson Bay coast, and the season exists only in the two northernmost RTL districts. Leghold traps for arctic fox require pad inserts, laminated jaws, or offset jaws of at least 5 mm (M.R. 245/90 s. 7(5)). No bait within 10 km of the Hudson Bay coastline unless permitted, and no leghold trap or snare on land within 10 km of the coastline from September 1 to November 15 (ss. 6.1, 6.1.1).",
+      "notes": "Arctic fox range in Manitoba is the Hudson Bay coast, and the season exists only in the two northernmost RTL districts. Leghold traps for arctic fox require pad inserts, laminated jaws, or offset jaws of at least 5 mm (M.R. 245/90 s. 7(5)). No bait within 10 km of the Hudson Bay coastline unless permitted, and no leghold trap or snare on land within 10 km of the coastline from September 1 to November 15 (ss. 6.1, 6.1.1). No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -185,7 +185,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "The American badger (subspecies Taxidea taxus taxus) is listed as Special Concern under the federal Species at Risk Act; the 2026-2027 Trapping Guide confirms this does not change Manitoba trapping. No leghold traps may be used for badger (M.R. 245/90 s. 7(4)). No killing trap is certified for badger under the AIHTS to date (guide, Phase 2 list). Badgers taken in defence of property must be reported to a Conservation Officer within 10 days.",
+      "notes": "The American badger (subspecies Taxidea taxus taxus) is listed as Special Concern under the federal Species at Risk Act; the 2026-2027 Trapping Guide confirms this does not change Manitoba trapping. No leghold traps may be used for badger (M.R. 245/90 s. 7(4)). No killing trap is certified for badger under the AIHTS to date (guide, Phase 2 list). Badgers taken in defence of property must be reported to a Conservation Officer within 10 days. No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -248,7 +248,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for beaver (32 models). Leghold traps for beaver may be used only in drowning sets (s. 7(3)). Under-ice beaver snares are the one common-snare exception allowed in the open trapping area (s. 9).",
+      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for beaver (32 models). Leghold traps for beaver may be used only in drowning sets (s. 7(3)). Under-ice beaver snares are the one common-snare exception allowed in the open trapping area (s. 9). No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -449,7 +449,7 @@
       "permit_requirements": [
         "Registered Trapline Permit (RTL districts) or a resident trapping licence for the Northern Special Trapping District. Black bear may NOT be taken on an Open Area licence in Open Areas 1-5 (2026-2027 Trapping Guide, rule 11)."
       ],
-      "notes": "Black bear is big game under The Wildlife Act (Schedule A, Division 1) but is also taken under the trapping regulation. Firearm only - no traps or snares; a bear may not be taken in a den, and a female with cubs may not be taken (M.R. 245/90 s. 7(2)). Open area trappers may not keep an accidentally taken black bear, except in the Northern Special Trapping District. Any black bear in Game Hunting Area 38 may be taken only under a special permit (s. 6). A CITES export permit is required to export across international borders. The guide notes that when only a firearm is used to harvest an animal under a trapping licence, the activity is considered hunting.",
+      "notes": "Black bear is big game under The Wildlife Act (Schedule A, Division 1) but is also taken under the trapping regulation. Firearm only - no traps or snares; a bear may not be taken in a den, and a female with cubs may not be taken (M.R. 245/90 s. 7(2)). Open area trappers may not keep an accidentally taken black bear, except in the Northern Special Trapping District. Any black bear in Game Hunting Area 38 may be taken only under a special permit (s. 6). A CITES export permit is required to export across international borders. The guide notes that when only a firearm is used to harvest an animal under a trapping licence, the activity is considered hunting. No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -488,7 +488,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for bobcat (28 models). A CITES export permit is required to export across international borders.",
+      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for bobcat (28 models). A CITES export permit is required to export across international borders. No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -599,7 +599,7 @@
       "permit_requirements": [
         "Trapping rows: Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped. Hunting row: a current-year Manitoba big game licence (M.R. 165/91 s. 29.0.1)."
       ],
-      "notes": "A trapping licence authorizes the holder to trap or shoot coyote in season (M.R. 245/90 s. 3(1)). Leghold traps for coyote require pad inserts, laminated jaws, or offset jaws of at least 5 mm (s. 7(5)). Approved power-assisted snares (Schedule C devices) may be used for coyote anywhere in Manitoba (s. 9). Certified restraining traps for coyote exist under the AIHTS but are Phase 2 in Manitoba - certified, not yet mandatory (guide).",
+      "notes": "A trapping licence authorizes the holder to trap or shoot coyote in season (M.R. 245/90 s. 3(1)). Leghold traps for coyote require pad inserts, laminated jaws, or offset jaws of at least 5 mm (s. 7(5)). Approved power-assisted snares (Schedule C devices) may be used for coyote anywhere in Manitoba (s. 9). Certified restraining traps for coyote exist under the AIHTS but are Phase 2 in Manitoba - certified, not yet mandatory (guide). No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -716,7 +716,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for fisher (15 models). Fisher taken in the Turtle Mountain Registered Trapline Section (the Southern RTL District) must carry a minister-issued tag or seal on the pelt or unskinned carcass before it is possessed for sale, bought, sold, or disposed of (s. 12).",
+      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for fisher (15 models). Fisher taken in the Turtle Mountain Registered Trapline Section (the Southern RTL District) must carry a minister-issued tag or seal on the pelt or unskinned carcass before it is possessed for sale, bought, sold, or disposed of (s. 12). No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -755,7 +755,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for lynx (26 models). A CITES export permit is required to export across international borders.",
+      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for lynx (26 models). A CITES export permit is required to export across international borders. No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -872,7 +872,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for marten (18 models). Marten taken in the Turtle Mountain Registered Trapline Section (the Southern RTL District) must carry a minister-issued tag or seal on the pelt or unskinned carcass before it is possessed for sale, bought, sold, or disposed of (s. 12).",
+      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for marten (18 models). Marten taken in the Turtle Mountain Registered Trapline Section (the Southern RTL District) must carry a minister-issued tag or seal on the pelt or unskinned carcass before it is possessed for sale, bought, sold, or disposed of (s. 12). No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -941,7 +941,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "Leghold traps for mink may be used only in drowning sets (M.R. 245/90 s. 7(3)). Submarine traps may be used for mink or muskrat only (s. 7.1). Mink is not a Schedule B species, so the approved-device list does not apply, but the general trap rules do.",
+      "notes": "Leghold traps for mink may be used only in drowning sets (M.R. 245/90 s. 7(3)). Submarine traps may be used for mink or muskrat only (s. 7.1). Mink is not a Schedule B species, so the approved-device list does not apply, but the general trap rules do. No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -1208,7 +1208,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped. Muskrat in the Southern Special Trapping District, Oak Hammock Marsh WMA, and Grant's Lake WMA is by special permit only."
       ],
-      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for muskrat (37 named models plus a generic underwater jaw-type trap entry). Muskrat is the one animal for which 110-size body-gripping traps may be used on land (s. 7(1.2)); submarine traps may be used for muskrat or mink (s. 7.1). The 2026-2027 Trapping Guide's season schedule also places the Northern Special Trapping District in the October 14 to May 31 group, but Schedule A does not name it - the regulation governs. The 2026-2027 Guide's season-schedule note (p. 7) requires a special permit for muskrat in Southern ST Districts, Oak Hammock Marsh & Grant's Lake WMAs.",
+      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for muskrat (37 named models plus a generic underwater jaw-type trap entry). Muskrat is the one animal for which 110-size body-gripping traps may be used on land (s. 7(1.2)); submarine traps may be used for muskrat or mink (s. 7.1). The 2026-2027 Trapping Guide's season schedule also places the Northern Special Trapping District in the October 14 to May 31 group, but Schedule A does not name it - the regulation governs. The 2026-2027 Guide's season-schedule note (p. 7) requires a special permit for muskrat in Southern ST Districts, Oak Hammock Marsh & Grant's Lake WMAs. No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -1271,7 +1271,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for raccoon (30 named models plus a generic foot-encapsulating trap entry).",
+      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for raccoon (30 named models plus a generic foot-encapsulating trap entry). No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -1334,7 +1334,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "Leghold traps for red fox require pad inserts, laminated jaws, or offset jaws of at least 5 mm (M.R. 245/90 s. 7(5)). Approved power-assisted snares (Schedule C devices) may be used for red fox anywhere in Manitoba (s. 9). Grey fox is not designated in Manitoba law and is not listed here.",
+      "notes": "Leghold traps for red fox require pad inserts, laminated jaws, or offset jaws of at least 5 mm (M.R. 245/90 s. 7(5)). Approved power-assisted snares (Schedule C devices) may be used for red fox anywhere in Manitoba (s. 9). Grey fox is not designated in Manitoba law and is not listed here. No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -1403,7 +1403,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "No leghold traps may be used for red squirrel (M.R. 245/90 s. 7(4)).",
+      "notes": "No leghold traps may be used for red squirrel (M.R. 245/90 s. 7(4)). No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -1538,7 +1538,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for river otter (18 models). Leghold traps for river otter may be used only in drowning sets (s. 7(3)). River otter taken in the Turtle Mountain Registered Trapline Section (the Southern RTL District) must carry a minister-issued tag or seal on the pelt or unskinned carcass before it is possessed for sale, bought, sold, or disposed of (s. 12). A CITES export permit is required to export across international borders.",
+      "notes": "Only approved devices listed in M.R. 245/90 Schedule B may be used for river otter (18 models). Leghold traps for river otter may be used only in drowning sets (s. 7(3)). River otter taken in the Turtle Mountain Registered Trapline Section (the Southern RTL District) must carry a minister-issued tag or seal on the pelt or unskinned carcass before it is possessed for sale, bought, sold, or disposed of (s. 12). A CITES export permit is required to export across international borders. No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -1607,7 +1607,7 @@
       "permit_requirements": [
         "Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped; trapper education certificate required for first-time trappers."
       ],
-      "notes": "Manitoba regulates all weasels under the single heading WEASEL in M.R. 245/90 Schedule A, so they are modeled as one entry (Ontario, by contrast, splits its three weasels). No leghold traps may be used for weasel (s. 7(4)). Only approved devices listed in Schedule B may be used (26 models). The least weasel was designated a fur bearing animal by M.R. 3/96 s. 2.1, added by M.R. 77/2025.",
+      "notes": "Manitoba regulates all weasels under the single heading WEASEL in M.R. 245/90 Schedule A, so they are modeled as one entry (Ontario, by contrast, splits its three weasels). No leghold traps may be used for weasel (s. 7(4)). Only approved devices listed in Schedule B may be used (26 models). The least weasel was designated a fur bearing animal by M.R. 3/96 s. 2.1, added by M.R. 77/2025. No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -1694,7 +1694,7 @@
       "permit_requirements": [
         "Trapping row: Resident (Open Area) Trapping Licence or Registered Trapline Permit, depending on the area trapped. Hunting rows: a current-year Manitoba big game licence (M.R. 165/91 s. 29)."
       ],
-      "notes": "The gray (timber) wolf is big game under The Wildlife Act (Schedule A, Division 1) and is also a furbearer taken under the trapping regulation - Manitoba runs it under both regimes, so both a trapping season and big-game-licence hunting seasons are modeled. Only approved devices listed in M.R. 245/90 Schedule B may be used for wolf when trapping (13 models). A CITES export permit is required to export across international borders.",
+      "notes": "The gray (timber) wolf is big game under The Wildlife Act (Schedule A, Division 1) and is also a furbearer taken under the trapping regulation - Manitoba runs it under both regimes, so both a trapping season and big-game-licence hunting seasons are modeled. Only approved devices listed in M.R. 245/90 Schedule B may be used for wolf when trapping (13 models). A CITES export permit is required to export across international borders. No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
@@ -1805,7 +1805,7 @@
       "permit_requirements": [
         "Registered Trapline Permit only - there is no open-area wolverine season."
       ],
-      "notes": "Wolverine is listed as Special Concern under the federal Species at Risk Act; the 2026-2027 Trapping Guide confirms this does not change Manitoba trapping. No leghold traps may be used for wolverine (M.R. 245/90 s. 7(4)). Rights-based harvesters may not trap wolverine in open trapping areas (guide).",
+      "notes": "Wolverine is listed as Special Concern under the federal Species at Risk Act; the 2026-2027 Trapping Guide confirms this does not change Manitoba trapping. No leghold traps may be used for wolverine (M.R. 245/90 s. 7(4)). Rights-based harvesters may not trap wolverine in open trapping areas (guide). No trapping or shooting of any furbearer, black bear or wolf is allowed in Birds Hill Provincial Park, Beaudry Provincial Park, the portions of Pembina Valley Provincial Park described in Plan No. 20106, or in any ecological reserve (Trapping of Wild Animals Regulation, M.R. 245/90, s. 6(a)) — this prohibition applies even where a season is shown for 'All areas'.",
       "county_notes": ""
     },
     {
