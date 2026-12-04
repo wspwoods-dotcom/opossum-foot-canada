@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = t('reminder.line'); /* ca9: follows the app language; refreshed by applyLanguage */
-var APP_VERSION = 'beta 0.1 · build 2026-12-03-ca11';
+var APP_VERSION = 'beta 0.1 · build 2026-12-03-ca12';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -3532,13 +3532,24 @@ function homePostalJump() {
   if (!/^[A-Z]\d[A-Z]$/.test(fsa)) { toast('That doesn\u2019t look like a postal code — letters and numbers, like N0M 1L0.'); return; }
   var ll = (typeof postalLookup === 'function') ? postalLookup(c) : null;
   if (!ll) { toast('That postal code is not on the list — drag the map instead.'); return; }
-  /* ca11: same zoom clamp as homeCityJump — the old line kept the
-     current zoom, so from the first-run country view (zoom 4) the
-     "jump" re-centred hundreds of km wide and looked like a failure. */
-  if (map) map.setView([ll.lat, ll.lng], Math.min(Math.max(map.getZoom(), 11), 12));
   var shown = fsa + (c.length > 3 ? ' ' + c.slice(3) : '');
-  $('home-bar-prompt').textContent = t('home.jumped', { place: shown });
-  toast('Jumped to postal code ' + shown + '.');
+  function land(pt) {
+    /* ca11: same zoom clamp as homeCityJump — the old line kept the
+       current zoom, so from the first-run country view (zoom 4) the
+       "jump" re-centred hundreds of km wide and looked like a failure. */
+    if (map) map.setView([pt.lat, pt.lng], Math.min(Math.max(map.getZoom(), 11), 12));
+    $('home-bar-prompt').textContent = t('home.jumped', { place: shown });
+    toast('Jumped to postal code ' + shown + '.');
+  }
+  /* ca12: a full code geocodes to its own precise point — the FSA
+     centroid can sit in the next county (N0G's is ~17 km from
+     Wroxeter). A geocoder miss or no connection falls back to the
+     centroid; an FSA-only entry keeps the centroid, as before. */
+  if (c.length === 6 && /^[A-Z]\d[A-Z]\d[A-Z]\d$/.test(c)) {
+    postalFullCodeGeocode(shown, ll.prov, function (hit) { land(hit || ll); });
+  } else {
+    land(ll);
+  }
 }
 /* Q186 (2026-10-18): the home picker's third way in — type a city.
    Matches come from the bundled on-device city list (js/citydb.js,
@@ -3697,11 +3708,11 @@ function postalProvinceCode(code, current) {
   return ll ? ll.prov : null;
 }
 /* The value the postal box last committed AS (mirrors the US ZIP box):
-   the box auto-commits the moment a valid FSA lands, and the 'change'
-   that fires when the field then blurs carries that same value — it
-   must not commit a second time. renderSettingsPostal is the one door
-   that writes the box from data (line switches, province changes,
-   Settings renders), so it re-syncs the tracker. */
+   the box auto-commits the moment a full code completes, and the
+   'change' that fires when the field then blurs carries that same
+   value — it must not commit a second time. renderSettingsPostal is
+   the one door that writes the box from data (line switches, province
+   changes, Settings renders), so it re-syncs the tracker. */
 var settingsPostalCommitted = null;
 function renderSettingsPostal() {
   var inp = $('settings-postal');
@@ -3724,7 +3735,7 @@ function applyLineStateChange(code) {
   if (!code || !al || !stateEntry(code)) return false;
   var changed = code !== al.state;
   al.state = code;
-  if (al.postal && postalProvinceCode(al.postal, code) !== code) al.postal = '';
+  if (al.postal && postalProvinceCode(al.postal, code) !== code) { al.postal = ''; al.postalPoint = null; }
   al.jumpPending = true;
   Store.save();
   var sel = $('settings-state');
@@ -3742,6 +3753,28 @@ function applyLineStateChange(code) {
   }
   return changed;
 }
+/* ca12 (2026-12-03): a FULL postal code deserves a precise landing.
+   The bundled table knows only the FSA centroid — N0G's sits near
+   Mildmay in Bruce County, ~17 km from Wroxeter. When a full code is
+   committed, forward-geocode it on Nominatim (the same keyless path
+   the town box uses, "N0G 2X0, Ontario, Canada" shape) and remember
+   the point on the line, tagged with the code it belongs to; the map
+   jump prefers it, and the tag makes a stale point impossible — any
+   commit or clear that changes the code retires it. Offline or a
+   geocoder miss leaves the FSA-centroid landing exactly as before.
+   done receives {lat, lng} or null. */
+function postalFullCodeGeocode(shown, provCode, done) {
+  var provName = '';
+  for (var i = 0; i < STATES.length; i++) if (STATES[i].code === provCode) { provName = STATES[i].name; break; }
+  var q = shown + (provName ? ', ' + provName : '') + ', Canada';
+  var url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=ca&q=' +
+    encodeURIComponent(q);
+  fetch(url, { headers: { 'Accept': 'application/json' } }).then(function (r) { return r.json(); }).then(function (j) {
+    if (j && j.length && isFinite(parseFloat(j[0].lat)) && isFinite(parseFloat(j[0].lon))) {
+      done({ lat: parseFloat(j[0].lat), lng: parseFloat(j[0].lon) });
+    } else done(null);
+  }).catch(function () { done(null); });
+}
 function settingsPostalChanged() {
   var inp = $('settings-postal');
   if (!inp) return;
@@ -3751,7 +3784,7 @@ function settingsPostalChanged() {
   var c = postalParse(raw);
   if (!raw) {
     /* Clearing the box by hand re-arms the jump to the province target. */
-    if (al.postal) { al.postal = ''; al.jumpPending = true; Store.save(); }
+    if (al.postal) { al.postal = ''; al.postalPoint = null; al.jumpPending = true; Store.save(); }
     inp.value = '';
     setPostalNote('');
     return;
@@ -3768,12 +3801,28 @@ function settingsPostalChanged() {
     return;
   }
   var shown = fsa + (c.length === 6 ? ' ' + c.slice(3) : '');
-  var stateChanged = code !== null && code !== al.state;
   al.postal = shown;
+  /* ca12: a fresh commit retires any precise point earned by an older
+     code; a FULL code earns a new one. The geocode is async — the
+     jump is armed, not fired, and lands on the next map opening, by
+     which time the point has normally arrived. The callback writes
+     only if the line still holds the code it geocoded. */
+  al.postalPoint = null;
+  if (c.length === 6) {
+    var lineRef = al, forCode = c;
+    postalFullCodeGeocode(shown, code || al.state, function (hit) {
+      if (hit && postalParse(lineRef.postal) === forCode) {
+        lineRef.postalPoint = { code: forCode, lat: hit.lat, lng: hit.lng };
+        Store.save();
+      }
+    });
+  }
   if (code) {
     applyLineStateChange(code); /* the province follows the code, through the one door */
     inp.value = shown;
-    if (!stateChanged) setPostalNote('The map jumps to ' + shown + ' the next time you open it.');
+    /* ca12: the note names what was saved whether or not the province
+       also flipped — the box holds the full code, so the hint does too. */
+    setPostalNote('The map jumps to ' + shown + ' the next time you open it.');
   } else {
     /* X code with no territory selected: the ground is stored and the
        jump arms, but the province stays where it was. */
@@ -3813,7 +3862,16 @@ function consumePendingMapJump() {
     }
   }
   if (l.postal) {
-    var ll = (typeof postalLookup === 'function') ? postalLookup(l.postal) : null;
+    /* ca12: a full-code commit may have earned a precise geocoded
+       point for exactly this code — land there in preference to the
+       FSA centroid. The stored point carries its code, so a point
+       from any other code can never be used. */
+    var ll = null;
+    if (l.postalPoint && l.postalPoint.code === postalParse(l.postal) &&
+        isFinite(+l.postalPoint.lat) && isFinite(+l.postalPoint.lng)) {
+      ll = { lat: +l.postalPoint.lat, lng: +l.postalPoint.lng };
+    }
+    if (!ll && typeof postalLookup === 'function') ll = postalLookup(l.postal);
     if (ll) {
       map.setView([ll.lat, ll.lng], POSTAL_JUMP_ZOOM);
       saveLastView();
@@ -13507,12 +13565,17 @@ function wireUp() {
   if (settingsPostalInp) {
     /* The iOS keypad has no Enter key, and the trapper couldn't tell
        whether a typed code had taken — so the box commits ITSELF the
-       moment a valid FSA lands (and again when the full code
-       completes), then blurs: the keyboard drops and the province
-       flipping above is the visible proof. commitSettingsPostal is
-       idempotent per value, so the 'change' the auto-blur fires is a
-       no-op. A partial second half never auto-fires; the ordinary
-       change path still takes the final value on leaving the field. */
+       moment the FULL code completes, then blurs: the keyboard drops
+       and the province flipping above is the visible proof.
+       commitSettingsPostal is idempotent per value, so the 'change'
+       the auto-blur fires is a no-op.
+       ca12 (2026-12-03, field report): the box used to ALSO seize at
+       the bare FSA — three characters in, it committed and blurred,
+       so a full code like N0G 2X0 could never be typed at all; the
+       box seized the field at the exact moment the user was halfway
+       through. Typing is now never interrupted: an FSA-only entry
+       still commits, but only on leaving the field (the ordinary
+       change path, or Enter), never mid-typing. */
     var commitSettingsPostal = function (auto) {
       var v = settingsPostalInp.value.trim();
       if (settingsPostalCommitted !== null && v === settingsPostalCommitted) {
@@ -13528,9 +13591,10 @@ function wireUp() {
       if (ev.key === 'Enter') { ev.preventDefault(); commitSettingsPostal(false); }
     });
     settingsPostalInp.addEventListener('input', function () {
+      /* ca12: ONLY a complete full code auto-commits. The FSA-length
+         value must NOT fire here — that was the field seizure. */
       var c = postalParse(settingsPostalInp.value);
-      if (c.length === 3 && /^[A-Z]\d[A-Z]$/.test(c) && postalLookup(c)) commitSettingsPostal(true);
-      else if (c.length === 6 && /^[A-Z]\d[A-Z]\d[A-Z]\d$/.test(c)) commitSettingsPostal(true);
+      if (c.length === 6 && /^[A-Z]\d[A-Z]\d[A-Z]\d$/.test(c)) commitSettingsPostal(true);
     });
   }
   $('btn-backup').onclick = exportFullBackup;
