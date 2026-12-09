@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = t('reminder.line'); /* ca9: follows the app language; refreshed by applyLanguage */
-var APP_VERSION = 'beta 0.1 · build 2026-12-04-ca14';
+var APP_VERSION = 'beta 0.1 · build 2026-12-08-ca15';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -172,6 +172,17 @@ function migrateLines(d) {
        owner turns them off for that line. Old backups lack the flag
        and land here, so they keep the old behavior. */
     if (typeof ln.catchAlerts !== 'boolean') ln.catchAlerts = true;
+    /* ca15 (2026-12-08): programmable trap checks live per line — one
+       master switch (ln.trapChecks, default on like Q182) and a map of
+       per-type default hours (ln.trapCheckHours; absent key = None).
+       Values are sanitized here so a corrupt entry can never become a
+       clock: only positive numbers survive. */
+    if (typeof ln.trapChecks !== 'boolean') ln.trapChecks = (d.checkClockOn === false) ? false : true;
+    if (!ln.trapCheckHours || typeof ln.trapCheckHours !== 'object' || Array.isArray(ln.trapCheckHours)) ln.trapCheckHours = {};
+    Object.keys(ln.trapCheckHours).forEach(function (k) {
+      var v = ln.trapCheckHours[k];
+      if (typeof v !== 'number' || !isFinite(v) || v <= 0) delete ln.trapCheckHours[k];
+    });
     /* Canada conversion: per-line postal code, normalized like the US
        build's ZIP slot — anything that isn't a stored FSA or full code
        is cleared rather than carried. */
@@ -183,6 +194,28 @@ function migrateLines(d) {
      pointing at a vanished line land on the first line — never orphaned. */
   d.sets.forEach(function (s) { if (!s || !lineById(d, s.lineId)) s.lineId = firstId; });
   d.logs.forEach(function (l) { if (!l || !lineById(d, l.lineId)) l.lineId = firstId; });
+  /* ca15 one-time seed: a store written before ca15 ran the Q68/Q91
+     single global check clock (checkClockOn + checkIntervalHours,
+     on at 24h unless the trapper changed it). So nobody's alerts
+     change on upgrade, a line that already has sets inherits that
+     one interval as every type's default — the trapper can then
+     split the types out, or clear them, in Settings → Trap Checks.
+     A store with no legacy keys (a fresh install) seeds nothing:
+     every type starts at None, per the ca15 design. Runs once;
+     tcSeeded is the marker. */
+  if (d.tcSeeded !== true) {
+    d.tcSeeded = true;
+    var hadLegacy = (typeof d.checkClockOn === 'boolean') || (typeof d.checkIntervalHours === 'number');
+    if (hadLegacy && d.checkClockOn !== false) {
+      var legacyH = (typeof d.checkIntervalHours === 'number' && d.checkIntervalHours > 0) ? d.checkIntervalHours : 24;
+      d.lines.forEach(function (ln2) {
+        if (Object.keys(ln2.trapCheckHours || {}).length) return;
+        var hasSets = d.sets.some(function (s) { return s && s.lineId === ln2.id; });
+        if (!hasSets) return;
+        ALL_TRAP_TYPES.forEach(function (ty) { if (ty !== 'Other') ln2.trapCheckHours[ty] = legacyH; });
+      });
+    }
+  }
 }
 /* Active-line accessors — every view filters through these, so Map, History,
    Totals, Seasons, Licenses, and CSV export all follow the active line. */
@@ -1809,6 +1842,60 @@ function renderCatchAlertsToggle() {
   var nameEl = $('catchalerts-line-name');
   if (nameEl) nameEl.textContent = l ? l.name : '';
 }
+/* ca15: the trap-type rows the Trap Checks section offers for a line —
+   the canonical types (ALL_TRAP_TYPES minus 'Other', which is never a
+   stored type), plus any type the line already carries: a configured
+   default or a custom type on one of its sets. A row never vanishes
+   while it still means something. */
+function trapCheckTypesFor(line) {
+  var types = ALL_TRAP_TYPES.filter(function (x) { return x !== 'Other'; });
+  var seen = {};
+  types.forEach(function (x) { seen[x] = 1; });
+  var extra = [];
+  if (line) {
+    if (line.trapCheckHours) Object.keys(line.trapCheckHours).forEach(function (k) {
+      if (!seen[k]) { seen[k] = 1; extra.push(k); }
+    });
+    Store.data.sets.forEach(function (s) {
+      if (s && s.lineId === line.id && s.trapType && !seen[s.trapType]) { seen[s.trapType] = 1; extra.push(s.trapType); }
+    });
+  }
+  extra.sort();
+  return types.concat(extra);
+}
+/* ca15: syncs the whole Trap Checks section to the active line —
+   master switch, line name, and one hours box per trap type. A box
+   left blank is None (no default); a positive number is the default
+   every NEW set of that type starts from. */
+function renderTrapCheckSettings() {
+  var l = activeLine();
+  var cb = $('settings-trapchecks');
+  if (cb) cb.checked = l ? l.trapChecks !== false : true;
+  var nameEl = $('trapchecks-line-name');
+  if (nameEl) nameEl.textContent = l ? l.name : '';
+  var host = $('trapcheck-types');
+  if (!host) return;
+  if (!l) { host.innerHTML = ''; return; }
+  host.innerHTML = trapCheckTypesFor(l).map(function (ty) {
+    var v = l.trapCheckHours ? l.trapCheckHours[ty] : null;
+    return '<div class="tc-row"><span class="tc-type">' + esc(ty) + '</span>' +
+      '<input type="number" class="tc-hours" data-tctype="' + esc(ty) + '" min="1" step="1" inputmode="numeric" placeholder="' +
+      esc(t('common.none')) + '" value="' + ((typeof v === 'number' && v > 0) ? v : '') + '">' +
+      '<span class="dim">' + esc(t('tc.hours')) + '</span></div>';
+  }).join('');
+  host.querySelectorAll('.tc-hours').forEach(function (inp) {
+    inp.onchange = function () {
+      var line = activeLine();
+      if (!line) return;
+      if (!line.trapCheckHours || typeof line.trapCheckHours !== 'object') line.trapCheckHours = {};
+      var raw = this.value.trim();
+      var h = raw === '' ? NaN : parseInt(raw, 10);
+      if (isFinite(h) && h > 0) { line.trapCheckHours[this.getAttribute('data-tctype')] = h; this.value = String(h); }
+      else { delete line.trapCheckHours[this.getAttribute('data-tctype')]; this.value = ''; }
+      Store.save(); refreshMarkers();
+    };
+  });
+}
 /* ---- feature toggles ---- */
 function applyFeatureToggles() {
   var vOn = Store.data.voiceOn !== false;
@@ -2796,6 +2883,7 @@ function onMakerChange() {
   }
   paintSelectHint($('sf-maker'));
   renderTrapDetailFields();
+  maybePrefillCheckHours(); /* ca15: a maker change can move the resolved type — refill the check box if untouched */
 }
 /* Read the current dynamic trap-detail field values ('' when absent). */
 function trapDetailValues() {
@@ -4442,6 +4530,18 @@ function openSponsorBio(id) {
    Website link inside a bio sheet. (The fg build wired the banner logos to
    open the bio; Tanner caught it on his phone.) */
 
+/* ca15: while the trapper hasn't hand-edited the Check every box,
+   choosing (or re-choosing) a trap type fills it from that type's
+   default on the active line. Once the box is touched it is theirs —
+   type changes stop overwriting it until the form reopens. */
+var sfCheckDirty = false;
+function maybePrefillCheckHours() {
+  if (sfCheckDirty) return;
+  var inp = $('sf-checkhours');
+  if (!inp) return;
+  var h = trapTypeDefaultHours(activeLine(), resolvedTrapType().t);
+  inp.value = h ? String(h) : '';
+}
 function openSetForm(coords, setId) {
   setFormOpenSeq++;
   editingSetId = setId || null;
@@ -4464,7 +4564,7 @@ function openSetForm(coords, setId) {
     : (s ? (s.trapType || '') : (tmpl ? pickerTypeFor(tmpl.trapMaker, tmpl.trapType, tmpl.trapSpring, tmpl.trapModel) : ''));
   renderTrapTypeOptions($('sf-maker').value, pk);
   paintSelectHint($('sf-maker'));
-  $('sf-type').onchange = function () { renderTrapDetailFields(); paintSelectHint(this); };
+  $('sf-type').onchange = function () { renderTrapDetailFields(); paintSelectHint(this); maybePrefillCheckHours(); };
   $('sf-maker').onchange = onMakerChange;
   renderTrapDetailFields(s || tmpl || null);
   renderSetTypeOptions(); /* Q212: rebuild the foundation picker each open so legacy values reset */
@@ -4520,6 +4620,17 @@ function openSetForm(coords, setId) {
   syncStatusSeg(); /* status buttons mirror the stored value */
   $('sf-date').value = s ? s.dateSet : todayISO();
   updateDateDOW('sf-date', 'sf-date-dow');
+  /* ca15: the set's own check clock. An edit opens on the set's
+     effective hours (its own stored number, or the type default it
+     reads today); a new set opens on its type's default. The number
+     in the box is the number Save stores on the set — cleared means
+     no clock for this set. */
+  sfCheckDirty = false;
+  var sfCh = $('sf-checkhours');
+  if (sfCh) {
+    var openH = s ? setCheckHours(s) : (tmpl ? trapTypeDefaultHours(activeLine(), tmpl.trapType) : 0);
+    sfCh.value = openH ? String(openH) : '';
+  }
   /* Q36: preselect the stored missing reason when editing a Missing set */
   setMissingReason = (s && normStatus(s.status) === 'missing') ? (s.missingReason || null) : null;
   $('sf-missing-detail').value = (s && s.missingDetail) || '';
@@ -4852,6 +4963,16 @@ function saveSetForm() {
   if (!dateSet) { showSetFormError('Date set is required — pick the date.'); return; }
   if (status === 'missing' && !setMissingReason) { showSetFormError('Pick why this set is missing.'); return; }
   hideSetFormError();
+  /* ca15: the set's own check interval — the box's number, or null
+     when cleared (no clock for this set). Never required, never
+     prompted: whatever the box holds is the set's number. */
+  var checkHoursVal = null;
+  var sfChEl = $('sf-checkhours');
+  if (sfChEl) {
+    var chRaw = sfChEl.value.trim();
+    var chNum = chRaw === '' ? NaN : parseInt(chRaw, 10);
+    checkHoursVal = (isFinite(chNum) && chNum > 0) ? chNum : null;
+  }
   /* fg / Lefty note 2 (2026-11-11): duplicate set names are blocked with a
      popup — two sets can't share a name, or the History and map get
      ambiguous. Compare trimmed, case-insensitive; the set being edited is
@@ -4931,6 +5052,7 @@ function saveSetForm() {
     var oldStatus = normStatus(s.status); /* Q229: the date rule keys on the move */
     s.status = status;
     s.dateSet = activeDateFor(oldStatus, status, dateSet, todayISO()); /* Q229: any move TO Active restarts the set date — the day it goes active is day one. A set that stays Active keeps its date. */
+    s.checkHours = checkHoursVal; /* ca15: the set carries its own check interval now */
     stageComposerNote(); /* ga: a note still in the box files as an entry too */
     s.noteLog = formNoteEntries.slice();
     syncSetNotesText(s);
@@ -4989,6 +5111,7 @@ function saveSetForm() {
       missingReason: (status === 'missing') ? setMissingReason : null,
       missingDetail: (status === 'missing' && setMissingReason === 'confiscated') ? $('sf-missing-detail').value.trim() : null,
       createdAt: Date.now(),
+      checkHours: checkHoursVal, /* ca15: the set's own check interval (hours, or null for none) */
       lastActivity: Date.now() /* Q68: check clock starts at creation */
     };
     normalizeTrapDetail(ns);
@@ -5069,7 +5192,7 @@ function openSetOrStack(id) {
     var st = normStatus(x.status);
     return '<button type="button" class="stack-row" data-stack-id="' + x.id + '">' +
       '<span class="stack-name">' + esc(x.name) + '</span>' +
-      '<span class="badge status-' + esc(st) + '">' + esc(statusLabel(st)) + '</span>' +
+      '<span class="badge status-' + esc(st) + '">' + esc(statusLabel(st)) + '</span>' + checkBadgeHtml(x) +
       '<span class="dim">' + esc(x.trapType || '—') + '</span></button>';
   }).join('');
   openSheet('sheet-stackmenu');
@@ -5119,18 +5242,25 @@ function openSetDetail(id) {
     $('sd-fields').innerHTML += '<dt>' + esc(t('sd.missingreason')) + '</dt><dd>' + esc(missingReasonLabel(s.missingReason)) +
       (s.missingDetail ? ' — ' + esc(s.missingDetail) : '') + '</dd>';
   }
-  /* Q68: check-clock line — due in / overdue by, red when overdue. Only
-     active sets run the clock; sprung keeps its amber pin instead. Hidden
-     entirely when the alert is toggled off. */
-  var clockOn = !Store.data || Store.data.checkClockOn !== false;
-  if (st === 'active' && clockOn) {
+  /* ca15: check-clock line — due in / due today / overdue by, red when
+     overdue. Runs only while the set's line master is on and the set
+     carries an effective interval (its own "Check every" hours, or a
+     pre-ca15 set reading its type default). Only active sets run the
+     clock; sprung keeps its amber pin instead. */
+  var tcOn = lineTrapChecksOn(lineById(Store.data, s.lineId));
+  var tcH = setCheckHours(s);
+  if (st === 'active' && tcOn && tcH > 0) {
     var dueMs = checkDueInMs(s);
     var overdue = dueMs < 0;
+    var dueTxt;
+    if (overdue) dueTxt = t('sd.overdue') + fmtCheckDur(dueMs);
+    else if (new Date(Date.now() + dueMs).toDateString() === new Date().toDateString()) dueTxt = t('tc.duetoday');
+    else dueTxt = t('sd.duein') + fmtCheckDur(dueMs);
     $('sd-fields').innerHTML += '<dt>' + esc(t('sd.trapcheck')) + '</dt><dd' + (overdue ? ' class="check-overdue"' : '') + '>' +
-      (overdue ? esc(t('sd.overdue')) + esc(fmtCheckDur(dueMs)) : esc(t('sd.duein')) + esc(fmtCheckDur(dueMs))) + '</dd>';
+      esc(dueTxt) + '</dd>';
   }
   /* Q68: the one-tap check-in only exists where a check rhythm exists. */
-  $('btn-sd-emptycheck').hidden = (st !== 'active' || !clockOn);
+  $('btn-sd-emptycheck').hidden = !(st === 'active' && tcOn && tcH > 0);
   loadSetPhotos(s.id, function (setPhotos, byLog) {
     renderSetPhotos(setPhotos);
     renderSetLogs(s, byLog);
@@ -5967,6 +6097,7 @@ function quickEmptyCheck() {
   if (!s) return;
   if (normStatus(s.status) !== 'active') return; /* Q68: active sets only */
   touchSet(s);
+  s.lastCheckAt = Date.now(); /* ca15: no log is written, so the check-in stamps the set — the clock's base reads it */
   Store.save();
   refreshMarkers();
   closeSheets(); /* Tanner 2026-09-30: a no-change check-in exits the set
@@ -7115,7 +7246,7 @@ function openSelStack(stack) {
     return '<button type="button" class="stack-row' + (on ? ' stack-row-sel' : '') + '" data-stack-id="' + x.id + '">' +
       '<span class="stack-check">' + (on ? '✓' : '') + '</span>' +
       '<span class="stack-name">' + esc(x.name) + '</span>' +
-      '<span class="badge status-' + esc(st) + '">' + esc(statusLabel(st)) + '</span>' +
+      '<span class="badge status-' + esc(st) + '">' + esc(statusLabel(st)) + '</span>' + checkBadgeHtml(x) +
       '<span class="dim">' + esc(x.trapType || '—') + '</span></button>';
   }).join('');
   openSheet('sheet-stackmenu');
@@ -11585,6 +11716,7 @@ function applyLanguage(lang, asDefault) {
   renderLines();
   renderHistory();
   renderTotals();
+  renderTrapCheckSettings(); /* ca15: the type rows re-render in the new language */
   renderSeasons($('seasons-search') ? $('seasons-search').value : '');
   renderLicenses();
   renderLandowners();
@@ -11627,6 +11759,7 @@ function refreshForLine() {
   renderSettingsLineName();
   renderTabToggles();
   renderCatchAlertsToggle(); /* Q182 */
+  renderTrapCheckSettings(); /* ca15 */
   applyFeatureToggles();
   renderLineBar();
   fitMapHome(); /* Q53: the new line's home wins, else its trapping state */
@@ -12152,42 +12285,23 @@ function enterMain() {
       toast(this.checked ? 'Map ruler is on.' : 'Map ruler is off.');
     };
   }
-  /* Q68: trap check interval — longer than 24h where the regs allow it. */
-  var ciSel = $('settings-checkinterval');
-  var ccBox = $('settings-checkclock');
-  function renderCheckClock() {
-    var on = !Store.data || Store.data.checkClockOn !== false;
-    if (ccBox) ccBox.checked = on;
-    if (ciSel) { ciSel.value = String(Store.data.checkIntervalHours || 24); ciSel.disabled = !on; }
-    /* Q91 (2026-10-01): the interval sub-menu shows only while alerts are on. */
-    var sub = $('checkalert-sub');
-    if (sub) sub.hidden = !on;
-  }
-  renderCheckClock();
-  if (ccBox) {
-    ccBox.onchange = function () {
-      /* Q77: flipping the alert back on restarts every check clock from now —
-         the off period tracked nothing, so nothing can be overdue yet. */
-      if (this.checked && Array.isArray(Store.data.sets)) {
-        var now = Date.now();
-        Store.data.sets.forEach(function (s) { s.lastActivity = now; });
-      }
-      Store.data.checkClockOn = this.checked;
-      Store.save(); refreshMarkers(); renderCheckClock();
-      toast(this.checked ? 'Trap check alerts are on.' : 'Trap check alerts are off.');
-    };
-  }
-  if (ciSel) {
-    ciSel.onchange = function () {
-      /* Tanner 2026-09-30: free-entry hours, default 24 — replaces the old
-         24/36/48/72 preset dropdown. */
-      var h = Math.max(1, parseInt(this.value, 10) || 24);
-      Store.data.checkIntervalHours = h;
-      this.value = String(h);
+  /* ca15: programmable trap checks — the master switch and the
+     per-type default rows write to the ACTIVE LINE, like the Q182
+     catch-alerts switch below. renderTrapCheckSettings (defined with
+     the clock machinery) re-syncs the whole section. */
+  var tcBox = $('settings-trapchecks');
+  if (tcBox) {
+    tcBox.onchange = function () {
+      var l = activeLine();
+      if (!l) return;
+      l.trapChecks = this.checked;
       Store.save(); refreshMarkers();
-      toast('Trap check interval: every ' + h + ' hours.');
+      toast(this.checked
+        ? 'Trap check alerts are on for ' + l.name + '.'
+        : 'Trap check alerts are off for ' + l.name + ' — no check clocks run on this line.');
     };
   }
+  renderTrapCheckSettings();
   /* Q14: Tabs section — per-line tab visibility for the active line. */
   TOGGLEABLE_TABS.forEach(function (k) {
     var cb = $('settings-tab-' + k);
@@ -12507,23 +12621,91 @@ function migrateCheckClock(d) {
     s.lastActivity = t;
   });
 }
-function checkIntervalMs() {
-  var h = Store.data && Store.data.checkIntervalHours;
-  return ((typeof h === 'number' && h > 0) ? h : 24) * 3600 * 1000;
+/* ================= ca15: PROGRAMMABLE TRAP CHECKS =================
+   Chuck Hull's field request, Tanner's design (2026-12-08). Per line:
+   a master switch + a default check interval per trap type
+   (Settings → Trap Checks). Per set: its own "Check every" hours
+   (s.checkHours — a positive number, or null for an explicit none).
+   The type default only seeds new sets; a set's effective interval
+   is its own stored number, and changing a default never rewrites a
+   set already in the ground. Sets written before ca15 carry no
+   checkHours: they read through to their line's type default (the
+   migrateLines seed filled those from the old Q68/Q91 global clock),
+   and their first save on the new form stamps their own number. */
+function lineTrapChecksOn(line) {
+  return !!line && line.trapChecks !== false;
 }
-function setLastActivity(s) {
+function trapTypeDefaultHours(line, trapType) {
+  if (!line || !line.trapCheckHours || !trapType) return 0;
+  var h = line.trapCheckHours[trapType];
+  return (typeof h === 'number' && h > 0) ? h : 0;
+}
+/* The set's effective check interval in hours; 0 = no clock. */
+function setCheckHours(s) {
   if (!s) return 0;
-  if (typeof s.lastActivity === 'number') return s.lastActivity;
-  return (typeof s.createdAt === 'number') ? s.createdAt : 0;
+  if (typeof s.checkHours === 'number') return s.checkHours > 0 ? s.checkHours : 0;
+  if (s.checkHours === null) return 0; /* the trapper cleared it — none means none */
+  return trapTypeDefaultHours(lineById(Store.data, s.lineId), s.trapType);
 }
-/* ms until the check is due; negative means overdue. */
-function checkDueInMs(s) { return setLastActivity(s) + checkIntervalMs() - Date.now(); }
+/* A log entry's timestamp: createdAt when the record carries one,
+   else its written date (+ time) read as local time. */
+function logTsMs(l) {
+  if (!l) return 0;
+  if (typeof l.createdAt === 'number' && l.createdAt > 0) return l.createdAt;
+  var m = String(l.date || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!m) return 0;
+  var t = String(l.time || '').match(/^(\d{1,2}):(\d{2})/);
+  return new Date(+m[1], +m[2] - 1, +m[3], t ? +t[1] : 0, t ? +t[2] : 0).getTime();
+}
+function dateSetMs(s) {
+  var m = String((s && s.dateSet) || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!m) return 0;
+  return new Date(+m[1], +m[2] - 1, +m[3]).getTime();
+}
+/* The clock's base: the latest of the day the set went in, the
+   timestamps of all its log entries (catches and "Empty — nothing
+   changed" entries alike), and the last one-tap check-in.
+   quickEmptyCheck writes no log entry (Tanner 2026-09-30), so its
+   stamp lives on the set itself as lastCheckAt. */
+function setCheckBaseMs(s) {
+  if (!s) return 0;
+  var base = dateSetMs(s);
+  if (typeof s.lastCheckAt === 'number' && s.lastCheckAt > base) base = s.lastCheckAt;
+  if (Array.isArray(Store.data.logs)) {
+    for (var i = 0; i < Store.data.logs.length; i++) {
+      var l = Store.data.logs[i];
+      if (!l || l.setId !== s.id) continue;
+      var ts = logTsMs(l);
+      if (ts > base) base = ts;
+    }
+  }
+  return base;
+}
+/* ms until the check is due; negative means overdue. Infinity when
+   the set runs no clock. */
+function checkDueInMs(s) {
+  var h = setCheckHours(s);
+  if (!h) return Infinity;
+  return setCheckBaseMs(s) + h * 3600 * 1000 - Date.now();
+}
 function isCheckOverdue(s) {
   if (!s) return false;
-  /* Q77: the alert is the whole clock — off means no overdue, anywhere. */
-  if (!Store.data || Store.data.checkClockOn === false) return false;
+  /* ca15: the line's master switch is the whole clock — off means no
+     overdue, anywhere (the Q77 rule, moved per line). */
+  if (!lineTrapChecksOn(lineById(Store.data, s.lineId))) return false;
   if (normStatus(s.status) !== 'active') return false; /* Q68: red is for active sets only */
+  if (!setCheckHours(s)) return false;
   return checkDueInMs(s) < 0;
+}
+/* Small due/overdue badge for set list rows, in the app's badge
+   dress; '' whenever no clock shows for the set. */
+function checkBadgeHtml(s) {
+  if (!s || normStatus(s.status) !== 'active') return '';
+  if (!lineTrapChecksOn(lineById(Store.data, s.lineId))) return '';
+  if (!setCheckHours(s)) return '';
+  var dueMs = checkDueInMs(s);
+  if (dueMs < 0) return ' <span class="badge checkover">' + esc(t('sd.overdue')) + esc(fmtCheckDur(dueMs)) + '</span>';
+  return ' <span class="badge checkdue">' + esc(t('sd.duein')) + esc(fmtCheckDur(dueMs)) + '</span>';
 }
 /* "3h" / "2d 4h" / "25m" — for the set-detail check line. */
 function fmtCheckDur(ms) {
@@ -13203,6 +13385,10 @@ function wireUp() {
   wireSetNameField();
   attachSuggest('sf-missing-detail', 'sf-missing-detail-suggest', 'missingdetail');
   $('sf-date').onchange = function () { updateDateDOW('sf-date', 'sf-date-dow'); };
+  /* ca15: once the trapper types in the Check every box, it is theirs —
+     trap-type changes stop refilling it (see maybePrefillCheckHours). */
+  var sfChInp = $('sf-checkhours');
+  if (sfChInp) sfChInp.addEventListener('input', function () { sfCheckDirty = true; });
   $('btn-voice-setnotes').onclick = function () {
     var ta = $('sf-notes');
     Voice.start($('voice-setnotes-preview'), function (t) {
