@@ -4,7 +4,7 @@
  * No user data ever passes through here — sets/catches live in
  * localStorage/IndexedDB on the device only.
  */
-var SHELL_CACHE = 'opossum-foot-ca-shell-v15';
+var SHELL_CACHE = 'opossum-foot-ca-shell-v16';
 var TILE_CACHE = 'opossum-foot-ca-tiles-v1';
 var TILE_META_CACHE = 'opossum-foot-tile-meta-v1';
 var MAX_TILES = 2000;
