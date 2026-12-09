@@ -391,18 +391,17 @@
         <button class="btn-secondary" id="btn-change-home" type="button">Change home location</button>
       </div>
       <!-- ca15 (2026-12-08): programmable trap checks — Chuck Hull's field
-           request. Per-line: one master switch, a default check interval
-           per trap type, and each set carries its own "Check every" hours
-           on the set form. Supersedes the Q91 single global interval,
+           request. ca16 (same day, Tanner): PER SET ONLY — every situation
+           is different, so the interval lives on the set alone (its "Check
+           every" hours on the set form). This section keeps only the
+           per-line master switch; the ca15 per-type defaults that briefly
+           lived here are gone. Supersedes the Q91 single global interval,
            whose controls used to live in Feature Toggles. -->
       <div class="card setsec" id="setsec-trapchecks">
         <button type="button" class="setsec-head" id="setsec-trapchecks-head" data-sec="setsec-trapchecks" aria-expanded="false"><span>Trap Checks</span><span class="setsec-chev" aria-hidden="true">›</span></button>
         <div class="setsec-body" id="setsec-trapchecks-body" hidden>
         <label class="checkline"><input type="checkbox" id="settings-trapchecks"> Trap check alerts</label>
-        <p class="dim" style="margin:-6px 0 10px">Master switch for the check clocks on the active line only (<strong id="trapchecks-line-name"></strong>). Off puts every clock to sleep — no due lines, no badges, no red pins, anywhere.</p>
-        <label class="field">Defaults for new sets, by trap type</label>
-        <div id="trapcheck-types"></div>
-        <p class="dim" style="margin-top:8px">A new set starts with its type's default, and carries its own number from then on — changing a default here never rewrites a set already in the ground. Clear a type's box for no default.</p>
+        <p class="dim" style="margin:-6px 0 10px">Master switch for the check clocks on the active line only (<strong id="trapchecks-line-name"></strong>). Off puts every clock to sleep — no due lines, no badges, no red pins, anywhere. The check time itself is set on each set — open the set and enter its hours under Check every.</p>
         </div>
       </div>
       <!-- Q53 home ground now lives in the Where You Trap card (Q90) -->
@@ -806,12 +805,12 @@
     <label class="field" for="sf-date">Date Set <span class="req">*</span></label>
     <input type="date" id="sf-date">
     <div class="dow-line"><span id="sf-date-dow"></span></div>
-    <!-- ca15: the set's own check clock — pre-filled from the trap type's
-         default (Settings → Trap Checks), editable per set, clearable. -->
+    <!-- ca16: the set's own check clock — the ONLY place a check interval
+         is entered. Blank means no clock for this set. -->
     <div class="setfield" id="setfield-checkhours">
       <label class="field" for="sf-checkhours">Check every (hours)</label>
       <input type="number" id="sf-checkhours" min="1" step="1" inputmode="numeric" placeholder="None">
-      <p class="dim" style="margin-top:8px">Starts from this trap type's default in Settings → Trap Checks. Change it for this set alone, or clear it for no check clock on this set.</p>
+      <p class="dim" style="margin-top:8px">Every set and every situation is different — this number is this set's alone. Leave it blank for no check clock on this set.</p>
     </div>
     <!-- Q99 (2026-10-01): Tanner — notes + memos + photos collapse into one box -->
     <div class="setsec" id="setform-notessec">
