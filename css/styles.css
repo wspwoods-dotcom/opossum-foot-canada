@@ -427,10 +427,9 @@ body[data-pinscheme="pastel"] { --pin-active:#a9d6a5; --pin-sprung:#eacd7d; --pi
    red once it runs out; same palettes as the season badges. */
 .badge.checkdue { background: #3d2c10; color: #f5cf7a; border: 1px solid #6b4d1c; }
 .badge.checkover { background: #3a1f1b; color: #f0a49c; border: 1px solid #6e2f28; }
-/* ca15: Settings → Trap Checks — one row per trap type: name, hours box. */
-.tc-row { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; }
-.tc-type { flex: 1; min-width: 0; font-size: 15px; }
-.tc-hours { width: 84px; flex: 0 0 auto; }
+/* ca16: the ca15 Settings per-type default rows (.tc-row/.tc-type/
+   .tc-hours) are deleted with the rows themselves — per-set only now,
+   and the set form's Check every box is a standard full-width field. */
 /* Q17: wind arrow — small triangle orbiting the pin, pointing downwind
    (where scent goes). The wrapper rotates; the glyph always tips outward. */
 .wind-arrow { position: absolute; left: 0; top: 0; width: 30px; height: 30px; pointer-events: none; }
