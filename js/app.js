@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = t('reminder.line'); /* ca9: follows the app language; refreshed by applyLanguage */
-var APP_VERSION = 'beta 0.1 · build 2026-12-08-ca16';
+var APP_VERSION = 'beta 0.1 · build 2026-12-09-ca17';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -183,6 +183,12 @@ function migrateLines(d) {
        build's ZIP slot — anything that isn't a stored FSA or full code
        is cleared rather than carried. */
     if (typeof ln.postal !== 'string' || !/^[A-Z]\d[A-Z]( \d[A-Z]\d)?$/.test(ln.postal)) ln.postal = '';
+    /* ca17: per-line town ground + which explicit ground the pending map
+       jump should honour first ('postal' | 'town' | null). A town point
+       without a name and province is not a point at all. */
+    if (typeof ln.townName !== 'string') ln.townName = '';
+    if (!ln.townPoint || typeof ln.townPoint !== 'object' || !isFinite(+ln.townPoint.lat) || !isFinite(+ln.townPoint.lng)) ln.townPoint = null;
+    if (ln.jumpKind !== 'postal' && ln.jumpKind !== 'town') ln.jumpKind = null;
   });
   var firstId = d.lines[0].id;
   if (!lineById(d, d.activeLineId)) d.activeLineId = firstId;
@@ -1106,6 +1112,66 @@ function setCountyBanner(info) {
     $('cb-state').textContent = t('banner.locate');
   }
   fitCountyName();
+  updateSunLine(); /* ca17: the sun line follows the same ground */
+}
+
+/* ---- ca17 (2026-12-09, Tanner): sunrise & sunset under the county
+   banner, figured ON THE PHONE from the location and the date — the
+   standard NOAA solar approximation, good to a couple of minutes,
+   no connection and no lookup service. The anchor is the last GPS fix,
+   else the line's home ground, else where the map is standing. Off in
+   Feature Toggles (Store.data.sunOn) and the line is simply not there.
+   Polar day/night (no rise or no set) hides the line rather than
+   printing a wrong time. */
+function sunTimesFor(lat, lng, date) {
+  var rad = Math.PI / 180;
+  var start = new Date(date.getFullYear(), 0, 0);
+  var doy = Math.floor((date - start) / 86400000);
+  var lngHour = lng / 15;
+  function calc(isRise) {
+    var t = doy + (((isRise ? 6 : 18) - lngHour) / 24);
+    var M = (0.9856 * t) - 3.289;
+    var L = (M + 1.916 * Math.sin(M * rad) + 0.020 * Math.sin(2 * M * rad) + 282.634) % 360;
+    if (L < 0) L += 360;
+    var RA = Math.atan(0.91764 * Math.tan(L * rad)) / rad;
+    if (RA < 0) RA += 360;
+    RA += (Math.floor(L / 90) * 90 - Math.floor(RA / 90) * 90);
+    RA /= 15;
+    var sinDec = 0.39782 * Math.sin(L * rad);
+    var cosDec = Math.cos(Math.asin(sinDec));
+    var cosH = (Math.cos(90.833 * rad) - (sinDec * Math.sin(lat * rad))) / (cosDec * Math.cos(lat * rad));
+    if (cosH > 1 || cosH < -1) return null; /* the sun never rises or never sets today */
+    var H = (isRise ? 360 - Math.acos(cosH) / rad : Math.acos(cosH) / rad) / 15;
+    var T = H + RA - (0.06571 * t) - 6.622;
+    var UT = T - lngHour;
+    UT = ((UT % 24) + 24) % 24;
+    return new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) + Math.round(UT * 3600000));
+  }
+  var rise = calc(true), set = calc(false);
+  return (rise && set) ? { rise: rise, set: set } : null;
+}
+function fmtSunTime(d) {
+  try { return d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }); }
+  catch (e) { return d.toTimeString().slice(0, 5); }
+}
+function sunAnchor() {
+  if (typeof lastFix !== 'undefined' && lastFix && isFinite(+lastFix.lat) && isFinite(+lastFix.lng)) {
+    return { lat: +lastFix.lat, lng: +lastFix.lng };
+  }
+  var h = (typeof homeLatLng === 'function') ? homeLatLng() : null;
+  if (h && isFinite(+h.lat) && isFinite(+h.lng)) return { lat: +h.lat, lng: +h.lng };
+  if (typeof map !== 'undefined' && map) { var c = map.getCenter(); return { lat: c.lat, lng: c.lng }; }
+  return null;
+}
+function updateSunLine() {
+  var el = $('cb-sun');
+  if (!el) return;
+  if (!Store.data || Store.data.sunOn === false) { el.hidden = true; el.textContent = ''; return; }
+  var a = sunAnchor();
+  var st = a ? sunTimesFor(a.lat, a.lng, new Date()) : null;
+  if (!st) { el.hidden = true; return; }
+  el.textContent = t('banner.sun', { rise: fmtSunTime(st.rise), set: fmtSunTime(st.set) });
+  el.hidden = false;
 }
 
 /* fq (2026-11-14, Tanner): the county name must shrink to fit on ONE line
@@ -1820,6 +1886,8 @@ function renderCatchAlertsToggle() {
    only — the section carries just the master switch and the line's
    name; every interval lives on its set (the ca15 per-type default
    rows that briefly rendered here are gone). */
+/* ca17: the switch lives in Feature Toggles now — this still syncs it
+   (and the line name in its note) to the active line. */
 function renderTrapCheckSettings() {
   var l = activeLine();
   var cb = $('settings-trapchecks');
@@ -1860,6 +1928,7 @@ function applyFeatureToggles() {
   var wOn = !!Store.data.weatherOn;
   var wchip = $('weather-chip');
   if (wchip) wchip.style.display = wOn ? '' : 'none';
+  updateSunLine(); /* ca17: the sun line follows its toggle and the ground */
   if (!wOn && $('sheet-weather') && $('sheet-weather').classList.contains('show')) closeSheets();
   /* Q8 + gb (2026-11-15): the mileage toggle stops NEW recording — it no
      longer hides records already made. The CSV export stays while any line
@@ -3753,7 +3822,10 @@ function applyLineStateChange(code) {
   if (!code || !al || !stateEntry(code)) return false;
   var changed = code !== al.state;
   al.state = code;
-  if (al.postal && postalProvinceCode(al.postal, code) !== code) { al.postal = ''; al.postalPoint = null; }
+  if (al.postal && postalProvinceCode(al.postal, code) !== code) { al.postal = ''; al.postalPoint = null; if (al.jumpKind === 'postal') al.jumpKind = null; }
+  /* ca17: a stored town in another province is cleared by the same law
+     as the postal code — province and ground never disagree. */
+  if (al.townPoint && al.townPoint.prov && al.townPoint.prov !== code) { al.townName = ''; al.townPoint = null; if (al.jumpKind === 'town') al.jumpKind = null; renderSettingsTown(); }
   al.jumpPending = true;
   Store.save();
   var sel = $('settings-state');
@@ -3802,7 +3874,7 @@ function settingsPostalChanged() {
   var c = postalParse(raw);
   if (!raw) {
     /* Clearing the box by hand re-arms the jump to the province target. */
-    if (al.postal) { al.postal = ''; al.postalPoint = null; al.jumpPending = true; Store.save(); }
+    if (al.postal) { al.postal = ''; al.postalPoint = null; if (al.jumpKind === 'postal') al.jumpKind = null; al.jumpPending = true; Store.save(); }
     inp.value = '';
     setPostalNote('');
     return;
@@ -3820,6 +3892,7 @@ function settingsPostalChanged() {
   }
   var shown = fsa + (c.length === 6 ? ' ' + c.slice(3) : '');
   al.postal = shown;
+  al.jumpKind = 'postal'; /* ca17: the code he just typed is the ground the jump honours first */
   /* ca12: a fresh commit retires any precise point earned by an older
      code; a FULL code earns a new one. The geocode is async — the
      jump is armed, not fired, and lands on the next map opening, by
@@ -3852,13 +3925,124 @@ function settingsPostalChanged() {
   }
 }
 
+/* ---- ca17 (2026-12-09): the per-line City / Town box -----------------
+   The town way in, beside the postal code, on the same laws: picking a
+   town stores its ground on the ACTIVE LINE, the province follows it
+   through the one door (applyLineStateChange), and the map jump arms —
+   it lands on the next map opening, honouring the town first when the
+   town was the last ground committed (ln.jumpKind). Matches come from
+   the bundled on-device city list (the home picker's matcher); Enter
+   with no bundled hit falls back to the same keyless Nominatim lookup
+   the home picker uses, scoped to the active province. */
+function setTownNote(msg) {
+  var el = $('settings-town-note');
+  if (el) el.textContent = msg || t('settings.town.hint');
+}
+function renderSettingsTown() {
+  var inp = $('settings-town');
+  if (!inp) return;
+  var al = activeLine();
+  inp.value = al && al.townName ? al.townName : '';
+  var host = $('settings-town-matches');
+  if (host) { host.hidden = true; host.innerHTML = ''; }
+  setTownNote('');
+}
+function commitSettingsTown(c) {
+  /* c: a CITYDB-shaped row [name, province code, lat, lng]. */
+  var al = activeLine();
+  if (!al || !c) return;
+  al.townName = c[0] + ', ' + c[1];
+  al.townPoint = { prov: c[1], lat: +c[2], lng: +c[3] };
+  al.jumpKind = 'town';
+  var inp = $('settings-town');
+  if (inp) inp.value = al.townName;
+  var host = $('settings-town-matches');
+  if (host) { host.hidden = true; host.innerHTML = ''; }
+  if (c[1]) applyLineStateChange(c[1]); /* arms the jump; province follows */
+  al.jumpPending = true;
+  Store.save();
+  setTownNote('The map jumps to ' + al.townName + ' the next time you open it.');
+}
+function renderSettingsTownMatches() {
+  var inp = $('settings-town'), host = $('settings-town-matches');
+  if (!inp || !host) return;
+  var ms = cityMatches(inp.value);
+  if (!ms.length) { host.hidden = true; host.innerHTML = ''; return; }
+  host.innerHTML = ms.map(function (c, i) {
+    return '<button type="button" class="city-match" data-ci="' + i + '">' + esc(c[0]) + ', ' + esc(c[1]) + '</button>';
+  }).join('');
+  host.hidden = false;
+  var btns = host.querySelectorAll('.city-match');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].onclick = (function (c) {
+      return function () { commitSettingsTown(c); };
+    })(ms[i]);
+  }
+}
+function settingsTownSubmit() {
+  var inp = $('settings-town');
+  if (!inp) return;
+  var al = activeLine();
+  var q = (inp.value || '').trim();
+  if (!q) {
+    /* Cleared by hand: the town ground retires, like a cleared code. */
+    if (al && al.townPoint) {
+      al.townName = ''; al.townPoint = null;
+      if (al.jumpKind === 'town') al.jumpKind = null;
+      al.jumpPending = true;
+      Store.save();
+    }
+    setTownNote('');
+    return;
+  }
+  if (al && q === al.townName) return; /* already committed as-is */
+  var ms = cityMatches(q);
+  if (ms.length) { commitSettingsTown(ms[0]); return; }
+  if (q.length < 2) { setTownNote('That town is not on the list.'); return; }
+  settingsTownGeocode(q);
+}
+/* The home picker's geocode fallback, writing to the line instead of
+   the home pin: a typed town the bundled list doesn't carry still
+   lands, scoped to the active province; a true miss says so. */
+function settingsTownGeocode(q) {
+  var code = ((typeof activeStateCode === 'function' && activeStateCode()) || (Store.data && Store.data.state) || '').toUpperCase();
+  var provName = '';
+  for (var i = 0; i < STATES.length; i++) if (STATES[i].code === code) { provName = STATES[i].name; break; }
+  setTownNote('Looking up ' + q + '…');
+  function attempt(query) {
+    var url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=ca&q=' +
+      encodeURIComponent(query);
+    return fetch(url, { headers: { 'Accept': 'application/json' } }).then(function (r) { return r.json(); }).then(function (j) {
+      if (j && j.length && isFinite(parseFloat(j[0].lat)) && isFinite(parseFloat(j[0].lon))) {
+        return { lat: parseFloat(j[0].lat), lng: parseFloat(j[0].lon) };
+      }
+      return null;
+    }).catch(function () { return null; });
+  }
+  attempt(q + (provName ? ', ' + provName : '') + ', Canada').then(function (hit) {
+    return hit || attempt(q + ', Canada');
+  }).then(function (hit) {
+    if (hit) commitSettingsTown([q, code || provName, hit.lat, hit.lng]);
+    else setTownNote('That town is not on the list — check the spelling, or use the postal code.');
+  });
+}
+
 var POSTAL_JUMP_ZOOM = 12; /* a postal area's ground at a working, town-scale zoom */
-/* Consume the pending jump, exactly once, on a map opening. Target, in
-   order: (a) the line's own sets that lie in the line's (new) province —
-   fit them; sets outside the province never pull the jump back;
-   (b) the line's postal point; (c) the province itself, fit to its
-   bounds (the first-run framing). Returns false — leaving the flag
-   armed — when there is no jump or no map yet. */
+/* Consume the pending jump, exactly once, on a map opening. Returns
+   false — leaving the flag armed — when there is no jump or no map yet.
+   ca17 (2026-12-09, Chris's field report: "the postal code still does
+   not take me to the location"): the old order fitted the line's SETS
+   before it ever looked at the postal code, so any line with a set in
+   the province landed on the sets and the code he had just typed was
+   silently outranked. The ground the trapper NAMED now wins: when the
+   jump was armed by committing a postal code or a town (ln.jumpKind),
+   that ground lands first; a province-only change keeps the old order
+   (sets in the province, then the stored ground, then the province).
+   Second ca17 fix: a full code whose precise geocoded point never
+   landed (offline at commit, app closed mid-flight) used to fall back
+   to the FSA centroid for good — N0G's centroid sits ~17 km from
+   Wroxeter. The jump now earns the precise point at consume time,
+   waiting up to ~2.5 s for it before settling for the centroid. */
 function consumePendingMapJump() {
   var l = activeLine();
   if (!l || !l.jumpPending) return false;
@@ -3866,38 +4050,81 @@ function consumePendingMapJump() {
   l.jumpPending = false;
   Store.save();
   map.invalidateSize();
-  var b = STATE_BOUNDS[l.state];
-  if (b) {
+  function landOn(lat, lng) {
+    map.setView([lat, lng], POSTAL_JUMP_ZOOM);
+    saveLastView();
+    return true;
+  }
+  function setsFit() {
+    var b = STATE_BOUNDS[l.state];
+    if (!b) return false;
     var pts = [];
     (Store.data.sets || []).forEach(function (s) {
       if (s.lineId !== l.id || !isFinite(+s.lat) || !isFinite(+s.lng)) return;
       if (+s.lat >= b[0] && +s.lat <= b[2] && +s.lng >= b[1] && +s.lng <= b[3]) pts.push([+s.lat, +s.lng]);
     });
-    if (pts.length) {
-      map.fitBounds(pts, { padding: [40, 40], maxZoom: 15 });
-      saveLastView();
-      return true;
-    }
+    if (!pts.length) return false;
+    map.fitBounds(pts, { padding: [40, 40], maxZoom: 15 });
+    saveLastView();
+    return true;
   }
-  if (l.postal) {
-    /* ca12: a full-code commit may have earned a precise geocoded
-       point for exactly this code — land there in preference to the
-       FSA centroid. The stored point carries its code, so a point
-       from any other code can never be used. */
-    var ll = null;
+  function provinceFit() { fitMapToState(); saveLastView(); return true; }
+  function centroid() { return (typeof postalLookup === 'function') ? postalLookup(l.postal) : null; }
+  /* Resolves the postal landing point, precise-first, via done(pt|null). */
+  function postalTarget(done) {
+    if (!l.postal) { done(null); return; }
+    /* ca12: a stored precise point for exactly this code wins outright.
+       The point carries its code, so a point from any other code can
+       never be used. */
     if (l.postalPoint && l.postalPoint.code === postalParse(l.postal) &&
         isFinite(+l.postalPoint.lat) && isFinite(+l.postalPoint.lng)) {
-      ll = { lat: +l.postalPoint.lat, lng: +l.postalPoint.lng };
+      done({ lat: +l.postalPoint.lat, lng: +l.postalPoint.lng });
+      return;
     }
-    if (!ll && typeof postalLookup === 'function') ll = postalLookup(l.postal);
-    if (ll) {
-      map.setView([ll.lat, ll.lng], POSTAL_JUMP_ZOOM);
-      saveLastView();
-      return true;
+    var c = postalParse(l.postal);
+    if (c.length === 6 && /^[A-Z]\d[A-Z]\d[A-Z]\d$/.test(c)) {
+      var settled = false;
+      var timer = setTimeout(function () {
+        if (!settled) { settled = true; done(centroid()); }
+      }, 2500);
+      postalFullCodeGeocode(l.postal, l.state, function (hit) {
+        if (hit && postalParse(l.postal) === c) {
+          l.postalPoint = { code: c, lat: hit.lat, lng: hit.lng };
+          Store.save();
+        }
+        if (settled) return; /* a late hit still earned the stored point */
+        settled = true;
+        clearTimeout(timer);
+        done(hit || centroid());
+      });
+      return;
+    }
+    done(centroid());
+  }
+  function townTarget() {
+    return (l.townPoint && isFinite(+l.townPoint.lat) && isFinite(+l.townPoint.lng))
+      ? { lat: +l.townPoint.lat, lng: +l.townPoint.lng } : null;
+  }
+  function tryKind(kind, next) {
+    if (kind === 'postal') {
+      postalTarget(function (pt) { if (pt) landOn(pt.lat, pt.lng); else next(); });
+    } else {
+      var tp = townTarget();
+      if (tp) landOn(tp.lat, tp.lng); else next();
     }
   }
-  fitMapToState();
-  saveLastView();
+  if (l.jumpKind === 'postal' || l.jumpKind === 'town') {
+    var other = l.jumpKind === 'postal' ? 'town' : 'postal';
+    tryKind(l.jumpKind, function () {
+      tryKind(other, function () { if (!setsFit()) provinceFit(); });
+    });
+  } else {
+    if (!setsFit()) {
+      tryKind('postal', function () {
+        tryKind('town', function () { provinceFit(); });
+      });
+    }
+  }
   return true;
 }
 
@@ -9640,7 +9867,55 @@ function normalizeLandowners(d) {
     if (typeof lo.notes !== 'string') lo.notes = '';
     if (typeof lo.boundaryNote !== 'string') lo.boundaryNote = '';
     if (typeof lo.createdAt !== 'number') lo.createdAt = Date.now();
+    /* ca17: parcels — one permission record per parcel of ground. */
+    if (!Array.isArray(lo.parcels)) lo.parcels = [];
+    lo.parcels.forEach(function (p) {
+      if (!p || typeof p !== 'object') return;
+      if (typeof p.id !== 'string' || !p.id) p.id = 'pc-' + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36);
+      ['township', 'lot', 'concession', 'acres', 'legalDesc', 'kind', 'dateGiven', 'expires', 'notes'].forEach(function (k) {
+        if (typeof p[k] !== 'string') p[k] = '';
+      });
+    });
   });
+}
+/* ca17 (2026-12-09): private-land permission, per jurisdiction — the
+   Landowner Notebook carries one permission record per parcel, shaped
+   by the law of the line's province (research file:
+   canada-private-land-permission-documentation-research-2026-12-09.md).
+   Ontario's slip names the parcel by Township / Lot / Concession (Form
+   on00816); the West names it by legal land description; everywhere the
+   record carries the kind of permission, the date given, and the expiry
+   where the permission has one. The guidance line at the head of the
+   Notebook is per-province law, in the i18n table (perm.guide.*). */
+function parcelDescText(p) {
+  var parts = [];
+  if (p.lot) parts.push('Lot ' + p.lot);
+  if (p.concession) parts.push('Concession ' + p.concession);
+  if (p.township) parts.push(p.township);
+  if (p.legalDesc) parts.push(p.legalDesc);
+  var s = parts.join(', ');
+  if (p.acres) s += (s ? ' · ' : '') + p.acres + ' ac';
+  return s;
+}
+function parcelKindDefault(code) {
+  /* Written permission is the legal floor in ON, BC and AB; elsewhere
+     consent is the floor and writing is the proof. */
+  return (code === 'ON' || code === 'BC' || code === 'AB') ? 'written' : 'consent';
+}
+function newParcel(code) {
+  return { id: 'pc-' + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36),
+    township: '', lot: '', concession: '', acres: '', legalDesc: '',
+    kind: parcelKindDefault(code), dateGiven: '', expires: '', notes: '' };
+}
+function renderPermGuidance() {
+  var host = $('landowner-perm-guidance');
+  if (!host) return;
+  var code = activeStateCode();
+  var name = code;
+  for (var i = 0; i < STATES.length; i++) if (STATES[i].code === code) { name = STATES[i].name; break; }
+  host.innerHTML = '<div class="warnbox" style="margin:0 0 10px">' +
+    '<strong>' + esc(t('perm.title', { prov: name })) + '</strong>' +
+    '<p style="margin:6px 0 0">' + esc(t('perm.guide.' + code)) + '</p></div>';
 }
 function activeLandowners() {
   var id = activeLineId(), out = [];
@@ -9660,6 +9935,7 @@ function landownerMatches(lo, q) {
   if (!q) return true;
   q = String(q).toLowerCase();
   var hay = (String(lo.name) + ' ' + String(lo.phones) + ' ' + String(lo.notes) + ' ' + String(lo.boundaryNote)).toLowerCase();
+  (lo.parcels || []).forEach(function (p) { hay += ' ' + parcelDescText(p).toLowerCase(); });
   return hay.indexOf(q) !== -1;
 }
 var loPhotoURLs = {};
@@ -9751,6 +10027,7 @@ function landownerPhoneHtml(lo) {
 function renderLandowners() {
   var list = $('landowner-list');
   if (!list) return;
+  renderPermGuidance(); /* ca17: the province's permission law, at the head of the Notebook */
   var q = ($('landowner-search') && $('landowner-search').value || '').trim();
   var all = activeLandowners().filter(function (lo) { return landownerMatches(lo, q); });
   IDB.all('photos').then(function (photos) {
@@ -9777,6 +10054,16 @@ function landownerCard(lo, photos) {
   var html = '<h3 style="text-align:left;cursor:pointer" data-lo-name title="' + esc(t('lo.tapedit')) + '">' + esc(lo.name) + '</h3>';
   html += landownerPhoneHtml(lo);
   if (lo.notes) html += '<p class="dim lo-notes-box" style="margin:4px 0">' + esc(lo.notes) + '</p>';
+  /* ca17: the parcels and their permission — each named the way its
+     province names ground, with the kind of permission and its dates. */
+  (lo.parcels || []).forEach(function (p) {
+    var meta = [p.kind === 'written' ? t('lo.p.written') : t('lo.p.consent')];
+    if (p.dateGiven) meta.push(t('lo.p.given') + ' ' + p.dateGiven);
+    if (p.expires) meta.push(t('lo.p.expires') + ' ' + p.expires);
+    html += '<p style="margin:6px 0 2px"><strong>' + esc(parcelDescText(p) || t('lo.p.unnamed')) + '</strong><br>' +
+      '<span class="dim">' + esc(meta.join(' · ')) + '</span>' +
+      (p.notes ? '<br><span class="dim">' + esc(p.notes) + '</span>' : '') + '</p>';
+  });
   /* Q158 (2026-10-06): Tanner — slip and boundary photos viewable right on
      the card, like the license wallet: thumbnails, tap for full screen.
      Tanner 2026-10-07 (later): every photo on this tab gets the X too —
@@ -9837,12 +10124,57 @@ function openLoPhotoCardViewer(p, title) {
    flushed to IDB on save; existing photos delete straight away. */
 var pendingLoPhotos = [];
 var loFormId = null;
+/* ca17: the form's working copy of the landowner's parcels — cloned on
+   open, written back on save (wholly-empty rows dropped there). */
+var loFormParcels = [];
+function renderLoParcels() {
+  var host = $('lo-parcels');
+  if (!host) return;
+  var code = activeStateCode();
+  host.innerHTML = '';
+  loFormParcels.forEach(function (p, ix) {
+    var box = document.createElement('div');
+    box.className = 'lo-parcel';
+    var h = '';
+    if (code === 'ON') {
+      /* The on00816 columns: Township / Lot / Concession (+ acres). */
+      h += '<label class="field">' + esc(t('lo.p.township')) + '</label><input type="text" data-pf="township" value="' + esc(p.township) + '">';
+      h += '<label class="field">' + esc(t('lo.p.lot')) + '</label><input type="text" data-pf="lot" value="' + esc(p.lot) + '">';
+      h += '<label class="field">' + esc(t('lo.p.concession')) + '</label><input type="text" data-pf="concession" value="' + esc(p.concession) + '">';
+      h += '<label class="field">' + esc(t('lo.p.acres')) + '</label><input type="text" data-pf="acres" value="' + esc(p.acres) + '">';
+    } else {
+      h += '<label class="field">' + esc(t('lo.p.legaldesc')) + '</label><input type="text" data-pf="legalDesc" value="' + esc(p.legalDesc) + '" placeholder="' + esc(t('lo.p.legaldesc.ph')) + '">';
+    }
+    h += '<label class="field">' + esc(t('lo.p.kind')) + '</label><select data-pf="kind">' +
+      '<option value="written"' + (p.kind === 'written' ? ' selected' : '') + '>' + esc(t('lo.p.written')) + '</option>' +
+      '<option value="consent"' + (p.kind === 'consent' ? ' selected' : '') + '>' + esc(t('lo.p.consent')) + '</option></select>';
+    h += '<div class="date-row"><div class="date-col"><label class="field">' + esc(t('lo.p.given')) + '</label><input type="date" data-pf="dateGiven" value="' + esc(p.dateGiven) + '"></div>' +
+      '<div class="date-col"><label class="field">' + esc(t('lo.p.expires')) + '</label><input type="date" data-pf="expires" value="' + esc(p.expires) + '"></div></div>';
+    h += '<label class="field">' + esc(t('lo.p.notes')) + '</label><input type="text" data-pf="notes" value="' + esc(p.notes) + '">';
+    h += '<button class="btn-secondary" type="button" data-pdel style="margin-top:8px">' + esc(t('lo.p.remove')) + '</button>';
+    box.innerHTML = h;
+    var inputs = box.querySelectorAll('[data-pf]');
+    for (var i = 0; i < inputs.length; i++) {
+      (function (inp) {
+        var sync = function () { p[inp.getAttribute('data-pf')] = inp.value; };
+        inp.addEventListener('input', sync);
+        inp.addEventListener('change', sync);
+      })(inputs[i]);
+    }
+    box.querySelector('[data-pdel]').onclick = function () {
+      loFormParcels.splice(ix, 1);
+      renderLoParcels();
+    };
+    host.appendChild(box);
+  });
+}
 function openLandownerForm(id) {
   var lo = landownerById(id);
   var isNew = !lo;
-  if (isNew) lo = { id: newLandownerId(), lineId: activeLineId(), name: '', phones: '', notes: '', boundaryNote: '', createdAt: Date.now() };
+  if (isNew) lo = { id: newLandownerId(), lineId: activeLineId(), name: '', phones: '', notes: '', boundaryNote: '', parcels: [], createdAt: Date.now() };
   loFormId = lo.id;
   pendingLoPhotos = [];
+  loFormParcels = (lo.parcels || []).map(function (p) { var c = {}; for (var k in p) c[k] = p[k]; return c; });
   showModal(
     '<h3>' + esc(isNew ? t('lo.add') : t('lo.edit')) + '</h3>' +
     '<label class="field" for="lo-name">' + esc(t('lo.name')) + ' <span class="req">*</span></label>' +
@@ -9856,7 +10188,11 @@ function openLandownerForm(id) {
     '<p class="dim" style="margin:8px 0 4px">' + esc(t('lo.orupload')) + '</p>' +
     '<button class="btn-secondary" id="lo-boundary-btn" type="button"><img class="bi" src="assets/icons/camera.png" alt="">' + esc(t('lo.uploadmap')) + '</button>' +
     '<div class="lic-grid" id="lo-boundary-grid"></div>' +
-    '<label class="field">' + esc(t('lo.slips')) + '</label>' +
+    '<label class="field" style="margin-top:14px">' + esc(t('lo.parcels')) + '</label>' +
+    '<p class="dim" style="margin:4px 0 8px">' + esc(t('lo.parcels.cap')) + '</p>' +
+    '<div id="lo-parcels"></div>' +
+    '<button class="btn-secondary" id="lo-add-parcel" type="button">' + esc(t('lo.addparcel')) + '</button>' +
+    '<label class="field" style="margin-top:14px">' + esc(t('lo.slips')) + '</label>' +
     '<button class="btn-secondary" id="lo-slip-btn" type="button"><img class="bi" src="assets/icons/camera.png" alt="">' + esc(t('lo.addslip')) + '</button>' +
     '<div class="lic-grid" id="lo-slip-grid"></div>' +
     '<div class="btn-row" style="margin-top:14px"><button class="btn-secondary" id="m-cancel" type="button">' + esc(t('common.cancel')) + '</button>' +
@@ -9875,6 +10211,8 @@ function openLandownerForm(id) {
   });
   $('lo-boundary-btn').onclick = function () { $('lo-boundary-input').click(); };
   $('lo-slip-btn').onclick = function () { $('lo-slip-input').click(); };
+  $('lo-add-parcel').onclick = function () { loFormParcels.push(newParcel(activeStateCode())); renderLoParcels(); };
+  renderLoParcels();
   $('lo-slip-input').onchange = function () { loTakePhotos(this.files, 'slip'); this.value = ''; };
   $('lo-boundary-input').onchange = function () { loTakePhotos(this.files, 'boundary'); this.value = ''; };
   $('lo-save').onclick = function () { saveLandownerForm(lo.id, isNew); };
@@ -9946,6 +10284,11 @@ function saveLandownerForm(loId, isNew) {
   rec.phones = $('lo-phones').value.replace(/[^0-9,]/g, '').replace(/,+/g, ',').replace(/^,|,$/g, '');
   rec.notes = $('lo-notes').value.trim();
   rec.boundaryNote = $('lo-boundary-note').value.trim();
+  /* ca17: parcels ride along — a row with nothing in it at all is a
+     tapped Add that was never filled in, and leaves no ghost parcel. */
+  rec.parcels = loFormParcels.filter(function (p) {
+    return p.township || p.lot || p.concession || p.acres || p.legalDesc || p.notes || p.dateGiven || p.expires;
+  });
   rec.updatedAt = Date.now();
   var pending = pendingLoPhotos.slice();
   pendingLoPhotos = [];
@@ -11591,7 +11934,7 @@ function switchTab(name) {
   /* Q100 (2026-10-01): Tanner — every tab opens at the top too. */
   var psc = $('pane-' + name).querySelector('.scroll');
   if (psc) psc.scrollTop = 0;
-  if (name === 'map') { initMap(); consumePendingMapJump(); updateWeatherChip(); refreshMarkers(); } /* Q17: marker wind refresh on open; Canada conversion: a pending province/postal jump fires on this opening */
+  if (name === 'map') { initMap(); consumePendingMapJump(); updateWeatherChip(); refreshMarkers(); updateSunLine(); } /* Q17: marker wind refresh on open; Canada conversion: a pending province/postal jump fires on this opening */
   if (name === 'history') renderHistory();
   if (name === 'settings') { renderExportDimChips(); renderExportFilterBar(); renderSettingsHome(); refreshPurge(); } /* Q53: home status */
   if (name === 'reports') { renderExportDimChips(); renderExportFilterBar(); } /* Q231: the filters live on the Reports tab now — draw them when it opens, not only after a Settings visit */
@@ -11673,6 +12016,7 @@ function refreshForLine() {
   renderMapStatusFilters();
   buildStateSelect($('settings-state'), activeStateCode());
   renderSettingsPostal();
+  renderSettingsTown(); /* ca17 */
   renderSettingsLineName();
   renderTabToggles();
   renderCatchAlertsToggle(); /* Q182 */
@@ -12082,6 +12426,7 @@ function enterMain() {
   renderMapStatusFilters();
   buildStateSelect($('settings-state'), activeStateCode());
   renderSettingsPostal();
+  renderSettingsTown(); /* ca17 */
   renderSettingsLineName();
   renderLineBar();
   $('settings-weather').checked = !!Store.data.weatherOn;
@@ -12357,6 +12702,7 @@ function buildGuideTOC() {
     Store.data.mileageOn = true; /* Q8 */
     Store.data.tagRecordsOn = true; /* gw */
     Store.data.rulerOn = true; /* fy */
+    Store.data.sunOn = true; /* ca17 */
     /* Q14/Q62: tab reset is per-line — restores all five toggleable tabs on the active line. */
     var l = activeLine();
     if (l) l.tabs = { history: true, scorecard: true, seasons: true, licenses: true, totals: true };
@@ -12367,6 +12713,7 @@ function buildGuideTOC() {
     var tgcb = $('settings-tagrecords'); if (tgcb) tgcb.checked = true;
     renderMyTags(); /* gw: reset restores the My Tags section too */
     var rcb = $('settings-ruler'); if (rcb) rcb.checked = true;
+    var scb = $('settings-sun'); if (scb) scb.checked = true; /* ca17 */
     renderTabToggles();
     sfKeys.forEach(function (key) { var cb = $('settings-sf-' + key); if (cb) cb.checked = true; });
     applyFeatureToggles(); applySetFieldToggles();
@@ -13689,6 +14036,27 @@ function wireUp() {
       var c = postalParse(settingsPostalInp.value);
       if (c.length === 6 && /^[A-Z]\d[A-Z]\d[A-Z]\d$/.test(c)) commitSettingsPostal(true);
     });
+  }
+  /* ca17: the City / Town box — typing shows bundled matches to tap;
+     Enter or leaving the field commits the best match (or the geocode
+     fallback), on the postal box's laws. */
+  var settingsTownInp = $('settings-town');
+  if (settingsTownInp) {
+    settingsTownInp.addEventListener('input', function () { renderSettingsTownMatches(); });
+    settingsTownInp.addEventListener('change', function () { settingsTownSubmit(); });
+    settingsTownInp.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter') { ev.preventDefault(); settingsTownSubmit(); }
+    });
+  }
+  /* ca17: sunrise & sunset toggle — app-wide, default on. */
+  var sunBox = $('settings-sun');
+  if (sunBox) {
+    sunBox.checked = Store.data.sunOn !== false;
+    sunBox.onchange = function () {
+      Store.data.sunOn = this.checked;
+      Store.save(); applyFeatureToggles();
+      toast(this.checked ? 'Sunrise & sunset are on.' : 'Sunrise & sunset are off.');
+    };
   }
   $('btn-backup').onclick = exportFullBackup;
   $('btn-export-media').onclick = exportMediaZip; /* Q214 */
