@@ -67,6 +67,10 @@
     <div class="cb-text">
       <div class="cb-county" id="cb-county">County unknown</div>
       <div class="cb-state" id="cb-state">Tap the crosshair to locate</div>
+      <!-- ca17 (2026-12-09, Tanner): sunrise/sunset for the day, under the
+           county line — computed on the phone from the location and the
+           date, no connection needed. Toggleable in Feature Toggles. -->
+      <div class="cb-sun" id="cb-sun" hidden></div>
     </div>
   </div>
   <button type="button" id="line-bar" aria-label="Active trap line — tap to open Lines">
@@ -225,6 +229,30 @@
           <button class="btn-secondary" id="btn-add-license" type="button">＋ Add Document</button>
         </div>
       </div>
+      <!-- ca17 (2026-12-09, Tanner): Trap ID, trapline/tenure and profile
+           type are licence facts, not settings — they live here in
+           Paperwork now. Same fields, same ids, same saving; only the
+           room changed. -->
+      <div class="card setsec" id="setsec-licdetails">
+        <button type="button" class="setsec-head" id="setsec-licdetails-head" data-sec="setsec-licdetails" aria-expanded="false"><span>My Licence Details</span><span class="setsec-chev" aria-hidden="true">›</span></button>
+        <div class="setsec-body" id="setsec-licdetails-body" hidden>
+          <p class="dim" style="margin:0 0 8px">The numbers on your licence — your trap ID shows on the Seasons rules card where your province or territory requires trap tags.</p>
+          <!-- gn (2026-11-17): the trapper's own trap tag / ID, shown back on
+               the Seasons tab rules card in states that require trap tags. -->
+          <label class="field" for="settings-traptag" id="settings-traptag-label">Trap ID</label>
+          <input type="text" id="settings-traptag" placeholder="Your trap ID" autocomplete="off">
+          <p class="dim" style="margin-top:8px" id="settings-traptag-rule"></p>
+          <label class="field" for="settings-tenure" id="settings-tenure-label" style="margin-top:12px">Trapline / tenure ID</label>
+          <input type="text" id="settings-tenure" placeholder="Your trapline, RFMA or concession ID" autocomplete="off">
+          <p class="dim" style="margin-top:8px" id="settings-tenure-note"></p>
+          <label class="field" for="settings-profile" style="margin-top:12px">Profile type</label>
+          <select id="settings-profile">
+            <option value="licensed">Licensed trapper</option>
+            <option value="rights-based">Rights-based harvester</option>
+          </select>
+          <p class="dim" style="margin-top:8px" id="settings-profile-note"></p>
+        </div>
+      </div>
       <!-- hl (2026-11-20, Q243, Tanner): the Photo gallery stands here now,
            beside the License Wallet — the app's two photo collections side
            by side, in the tab whose charter is kept records. Same button,
@@ -254,6 +282,10 @@
         <button type="button" class="setsec-head" id="setsec-landowner-head" data-sec="setsec-landowner" aria-expanded="false"><span>Landowner Notebook</span><span class="setsec-chev" aria-hidden="true">›</span></button>
         <div class="setsec-body" id="setsec-landowner-body" hidden>
           <p class="dim" style="margin:0 0 8px">Who owns the ground you trap — phone numbers, permission slips, boundaries, and the notes you don't want to forget.</p>
+          <!-- ca17 (2026-12-09): what THIS province's law asks for on private
+               land, from the permission-documentation research — rendered
+               by renderPermGuidance() for the active line's province. -->
+          <div id="landowner-perm-guidance"></div>
           <input type="search" id="landowner-search" placeholder="Search landowners…" aria-label="Search landowners">
           <div style="height:10px"></div>
           <div id="landowner-list"></div>
@@ -347,9 +379,15 @@
     <div class="pane-head"><h2>Settings</h2><p>Opossum Foot beta.</p></div>
     <div class="scroll">
       <!-- Q90 (2026-10-01): Tanner — Trapping State + Home Ground live in one
-           "Where You Trap" card, broad to precise. -->
-      <div class="card">
-        <h3>Where You Trap</h3>
+           "Where You Trap" card, broad to precise.
+           ca17 (2026-12-09, Tanner, from the Chris walkthrough): the card
+           collapses like every other Settings section; it keeps only the
+           LOCATION — province, postal code, city/town, home. Trap ID,
+           trapline/tenure and profile type are licence facts and moved to
+           Paperwork → My Licence Details. -->
+      <div class="card setsec" id="setsec-whereyou">
+        <button type="button" class="setsec-head" id="setsec-whereyou-head" data-sec="setsec-whereyou" aria-expanded="false"><span>Where You Trap</span><span class="setsec-chev" aria-hidden="true">›</span></button>
+        <div class="setsec-body" id="setsec-whereyou-body" hidden>
         <label class="field" for="settings-state">Province / Territory</label>
         <select id="settings-state"></select>
         <p class="dim" style="margin-top:8px">Applies to the active trap line (<strong id="settings-line-name"></strong>). Changing the province or territory takes effect immediately.</p>
@@ -359,20 +397,16 @@
         <label class="field" for="settings-postal" style="margin-top:12px">Postal Code</label>
         <input type="text" id="settings-postal" autocomplete="postal-code" maxlength="7" placeholder="e.g. N0M 1L0" style="text-transform:uppercase">
         <p class="dim" id="settings-postal-note" style="margin-top:8px">Optional. The map jumps to this ground the next time you open it — and the province above follows the postal code.</p>
-        <!-- gn (2026-11-17): the trapper's own trap tag / ID, shown back on
-             the Seasons tab rules card in states that require trap tags. -->
-        <label class="field" for="settings-traptag" id="settings-traptag-label" style="margin-top:12px">Trap ID</label>
-        <input type="text" id="settings-traptag" placeholder="Your trap ID" autocomplete="off">
-        <p class="dim" style="margin-top:8px" id="settings-traptag-rule"></p>
-        <label class="field" for="settings-tenure" id="settings-tenure-label" style="margin-top:12px">Trapline / tenure ID</label>
-        <input type="text" id="settings-tenure" placeholder="Your trapline, RFMA or concession ID" autocomplete="off">
-        <p class="dim" style="margin-top:8px" id="settings-tenure-note"></p>
-        <label class="field" for="settings-profile" style="margin-top:12px">Profile type</label>
-        <select id="settings-profile">
-          <option value="licensed">Licensed trapper</option>
-          <option value="rights-based">Rights-based harvester</option>
-        </select>
-        <p class="dim" style="margin-top:8px" id="settings-profile-note"></p>
+        <!-- ca17: the town way in, beside the postal code — for trappers who
+             think in towns. Picking a town stores its ground on the line,
+             the province follows it, and the map's next opening lands
+             there, exactly like the postal code. -->
+        <label class="field" for="settings-town" style="margin-top:12px">City / Town</label>
+        <div class="settings-town-wrap">
+          <input type="text" id="settings-town" autocomplete="off" placeholder="e.g. Wroxeter">
+          <div id="settings-town-matches" class="city-matches" hidden></div>
+        </div>
+        <p class="dim" id="settings-town-note" style="margin-top:8px">Optional. Start typing and tap your town — the map jumps to it the next time you open it, and the province above follows the town.</p>
         <label class="field" for="settings-units" style="margin-top:12px">Units</label>
         <select id="settings-units">
           <option value="metric">Metric (km, metres)</option>
@@ -389,21 +423,16 @@
         <p class="dim" style="margin-top:8px">The app follows this language — interface, guide, and legal notices. Quebec season data also reads in French.</p>
         <p class="dim" id="settings-home-status" style="margin:12px 0 8px">Not set — the map opens on your trapping province or territory.</p>
         <button class="btn-secondary" id="btn-change-home" type="button">Change home location</button>
+        </div>
       </div>
       <!-- ca15 (2026-12-08): programmable trap checks — Chuck Hull's field
            request. ca16 (same day, Tanner): PER SET ONLY — every situation
            is different, so the interval lives on the set alone (its "Check
-           every" hours on the set form). This section keeps only the
-           per-line master switch; the ca15 per-type defaults that briefly
-           lived here are gone. Supersedes the Q91 single global interval,
-           whose controls used to live in Feature Toggles. -->
-      <div class="card setsec" id="setsec-trapchecks">
-        <button type="button" class="setsec-head" id="setsec-trapchecks-head" data-sec="setsec-trapchecks" aria-expanded="false"><span>Trap Checks</span><span class="setsec-chev" aria-hidden="true">›</span></button>
-        <div class="setsec-body" id="setsec-trapchecks-body" hidden>
-        <label class="checkline"><input type="checkbox" id="settings-trapchecks"> Trap check alerts</label>
-        <p class="dim" style="margin:-6px 0 10px">Master switch for the check clocks on the active line only (<strong id="trapchecks-line-name"></strong>). Off puts every clock to sleep — no due lines, no badges, no red pins, anywhere. The check time itself is set on each set — open the set and enter its hours under Check every.</p>
-        </div>
-      </div>
+           every" hours on the set form).
+           ca17 (2026-12-09, Tanner): the master switch moved into Feature
+           Toggles — a whole section for one switch was more furniture than
+           it earns. The switch itself (id settings-trapchecks) and its
+           per-line behaviour are unchanged. -->
       <!-- Q53 home ground now lives in the Where You Trap card (Q90) -->
       <!-- gx (2026-11-18): Tanner — the three toggle menus live under one
            "Toggles" layer in Settings, on the same collapsible bar
@@ -423,6 +452,11 @@
              to the active trap line, not the whole app. -->
         <label class="checkline"><input type="checkbox" id="settings-catchalerts"> Catch warnings — season &amp; limits</label>
         <p class="dim" style="margin:-6px 0 10px">When you log a catch, warning boxes flag season and bag-limit trouble before you save. Set per trap line — the active line only (<strong id="catchalerts-line-name"></strong>); the season badges on the animal list stay either way, they're just information.</p>
+        <!-- ca17 (2026-12-09, Tanner): the trap-check master switch lives
+             here now, beside the catch warnings — the same kind of switch.
+             Per-line, like catch warnings; the interval itself is per set. -->
+        <label class="checkline"><input type="checkbox" id="settings-trapchecks"> Trap Checks</label>
+        <p class="dim" style="margin:-6px 0 10px">Master switch for the check clocks on the active line only (<strong id="trapchecks-line-name"></strong>). Off puts every clock to sleep — no due lines, no badges, no red pins, anywhere. The check time itself is set on each set — open the set and enter its hours under Check every.</p>
         <label class="checkline"><input type="checkbox" id="settings-ruler" checked> Map ruler</label>
         <p class="dim" style="margin:-6px 0 10px">Shows the ruler button on the map — tap two points to measure a distance in feet, yards, or miles. Off hides the button and ends any measuring underway.</p>
         <!-- Q205 (2026-10-19): the Sign & Forage Reference moved out of Settings
@@ -444,6 +478,10 @@
         <p class="dim" style="margin:-6px 0 10px">Shows current conditions and the next 12 hours on the map chip, and attaches the weather to new sets and catches on its own. Sends your coordinates to Open-Meteo for the forecast — needs a connection.</p>
         <label class="checkline"><input type="checkbox" id="settings-windarrows"> Wind arrows on set pins</label>
         <p class="dim" style="margin:-6px 0 10px">A small arrow at the edge of each set pin points downwind — the way your scent carries. Arrows show when you're zoomed in close, and use live wind when you're online.</p>
+        <!-- ca17 (2026-12-09, Tanner): sunrise & sunset under the county
+             banner — figured on the phone from the location and the date. -->
+        <label class="checkline"><input type="checkbox" id="settings-sun" checked> Sunrise &amp; sunset</label>
+        <p class="dim" style="margin:-6px 0 10px">Shows today's sunrise and sunset under the county name at the top of the screen, figured from your location and the date — no connection needed. Off takes the line away.</p>
         <button class="btn-secondary" id="btn-features-reset" type="button">Reset features to defaults</button>
         </div>
       </div>
