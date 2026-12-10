@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = t('reminder.line'); /* ca9: follows the app language; refreshed by applyLanguage */
-var APP_VERSION = 'beta 0.1 · build 2026-12-09-ca19';
+var APP_VERSION = 'beta 0.1 · build 2026-12-09-ca20';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -494,7 +494,6 @@ function closeSheets() {
   for (var i = 0; i < sheets.length; i++) sheets[i].classList.remove('show');
   $('scrim').classList.remove('show');
   /* never leave a stray recording running behind a closed sheet */
-  try { Voice.stop(); } catch (e) { /* noop */ }
   try { Memo.stop(); } catch (e) { /* noop */ }
   /* Catch-memo finish: a closing log sheet means the catch wasn't saved
      (saveLog clears pendingLogMemos first), so any memos waiting for a
@@ -13971,10 +13970,9 @@ function wireUp() {
   $('btn-add-line').onclick = showAddLineModal;
 
   /* sheets + modal */
-  $('scrim').onclick = function () { Voice.stop(); closeSheets(); };
+  $('scrim').onclick = function () { closeSheets(); };
   var xs = document.querySelectorAll('.sheet-x');
   for (var k = 0; k < xs.length; k++) xs[k].onclick = function () {
-    Voice.stop();
     var sheet = this.closest ? this.closest('.sheet') : null;
     /* B11: closing a half-entered catch asks first — an untouched form just closes. */
     if (sheet && sheet.id === 'sheet-log' && logFormDirty()) {
