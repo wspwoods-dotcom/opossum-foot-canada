@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = t('reminder.line'); /* ca9: follows the app language; refreshed by applyLanguage */
-var APP_VERSION = 'beta 0.1 · build 2026-12-09-ca17';
+var APP_VERSION = 'beta 0.1 · build 2026-12-09-ca18';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -13756,6 +13756,9 @@ function wireUp() {
   /* Q226: post-catch prompt actions — Update opens the full Edit Set form
      for the set just caught on; Keep just closes. */
   $('btn-pc-update').onclick = function () { var id = postCatchSetId; postCatchSetId = null; if (id) openSetForm(null, id); };
+  /* 2026-11-24 (Tanner, store tree; restored to the betas 2026-12-09):
+     OK under Update this set — commits the tag entry, closes, confirms. */
+  $('btn-pc-ok').onclick = function () { pcTagWrite(); postCatchSetId = null; closeSheets(); toast('Saved.'); };
   $('btn-voice-lognotes').onclick = function () {
     var ta = $('log-notes');
     Voice.start($('voice-lognotes-preview'), function (t) {
