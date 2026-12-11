@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = t('reminder.line'); /* ca9: follows the app language; refreshed by applyLanguage */
-var APP_VERSION = 'beta 0.1 · build 2026-12-09-ca20';
+var APP_VERSION = 'beta 0.1 · build 2026-12-11-ca21';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -13905,6 +13905,10 @@ function wireUp() {
       if (ev.key === 'Enter') { ev.preventDefault(); commitSettingsPostal(false); }
     });
     settingsPostalInp.addEventListener('input', function () {
+      /* ca21: a failure note from an earlier attempt clears the moment
+         the entry changes — a stale note sitting under a corrected code
+         reads as a fresh refusal (the Dec 6 stale-warning lesson). */
+      setPostalNote('');
       /* ca12: ONLY a complete full code auto-commits. The FSA-length
          value must NOT fire here — that was the field seizure. */
       var c = postalParse(settingsPostalInp.value);
