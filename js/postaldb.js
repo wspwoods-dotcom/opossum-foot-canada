@@ -7,7 +7,19 @@ var POSTALDB_RAW="A0A:47.2195,-53.1448,NL;A0B:47.327,-53.6609,NL;A0C:48.3843,-53
 var POSTALDB=null;
 function postalParse(code){
   var c=String(code||"").toUpperCase().replace(/[^A-Z0-9]/g,"");
-  return c;
+  /* ca21 (2026-12-11, Chris field report): a code read off paper or heard
+     aloud comes back with the letter O where a 0 belongs — KOL 3AO for
+     K0L 3A0. Canadian postal codes never use the letters O or I at all,
+     so in the number positions (2nd, 4th, 6th characters) an O is a 0
+     and an I is a 1. Correct them here so every entry point — Settings,
+     the map home jump, onboarding — takes the code either way. */
+  var out="";
+  for (var i=0;i<c.length;i++){
+    var ch=c.charAt(i);
+    if (i%2===1){ if (ch==="O") ch="0"; else if (ch==="I") ch="1"; }
+    out+=ch;
+  }
+  return out;
 }
 function postalLookup(code){
   var c=postalParse(code);
