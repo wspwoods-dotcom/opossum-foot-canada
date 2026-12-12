@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = t('reminder.line'); /* ca9: follows the app language; refreshed by applyLanguage */
-var APP_VERSION = 'beta 0.1 · build 2026-12-12-ca23';
+var APP_VERSION = 'beta 0.1 · build 2026-12-12-ca24';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -4672,7 +4672,11 @@ function openSetForm(coords, setId) {
   var s = setId ? getSet(setId) : null;
   /* Carry-forward: a new set starts as a copy of the last set on this line —
      same rig, next number. Name still gets the smart number; status/date stay fresh. */
-  var tmpl = s ? null : lastSetOnLine();
+  /* ca24 (2026-12-12, Tanner): Settings → "New set starts". Blank opens
+     the form with no template at all — the way the first set on a line
+     opens. Carry over (the default) is the standing behaviour. Edit mode
+     never consults the choice: s is set, so tmpl stays null either way. */
+  var tmpl = s ? null : (Store.data.newSetStart === 'blank' ? null : lastSetOnLine());
   /* Q162 (2026-10-06): Tanner — a field toggled off in Settings carries
      nothing forward: the new set starts blank there even when the last set
      had a value. Edit mode is untouched (it shows the set's real data). */
@@ -12404,6 +12408,19 @@ function enterMain() {
   if (langSel) {
     langSel.value = Store.data.lang || appLang();
     langSel.onchange = function () { applyLanguage(this.value); };
+  }
+  /* ca24 (2026-12-12, Tanner): "New set starts" — a global two-way
+     choice, saved on Store.data like Units / Profile type above.
+     Default 'carry' (the standing carry-forward); 'blank' opens every
+     new set empty. openSetForm reads it; Edit Set never does. */
+  var nsSel = $('settings-newset');
+  if (nsSel) {
+    nsSel.value = Store.data.newSetStart === 'blank' ? 'blank' : 'carry';
+    nsSel.onchange = function () {
+      Store.data.newSetStart = this.value === 'blank' ? 'blank' : 'carry';
+      Store.save();
+      toast(this.value === 'blank' ? 'New sets will start blank.' : 'New sets will carry over the last set.');
+    };
   }
   renderCanadaSettings();
   /* Q103: GPS coordinates stay hidden (screenshot-safe) unless this is on. Default off. */
