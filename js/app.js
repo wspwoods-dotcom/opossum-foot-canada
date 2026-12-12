@@ -24,7 +24,7 @@ var STATES = [
   { code: "YT", name: "Yukon", file: "yukon-2026-27.json", provisional: true }
 ];
 var REMINDER_LINE = t('reminder.line'); /* ca9: follows the app language; refreshed by applyLanguage */
-var APP_VERSION = 'beta 0.1 · build 2026-12-12-ca22';
+var APP_VERSION = 'beta 0.1 · build 2026-12-12-ca23';
 function unitsMetric() { return !(typeof Store !== 'undefined' && Store.data && Store.data.units === 'imperial'); }
 function wxTempUnit() { return unitsMetric() ? '°C' : '°F'; }
 function wxWindUnit() { return unitsMetric() ? 'km/h' : 'mph'; }
@@ -11968,6 +11968,24 @@ function renderLines() {
   }
 }
 function showAddLineModal() {
+  /* 2026-12-12 (Tanner): the choice comes first — no name box on this box.
+     The old box opened with the name field auto-focused, so the suggestion
+     sheet sprang up before he could choose anything, and a name typed here
+     was thrown away when he picked Clone (the clone asks for its own name).
+     Now: pick Add or Clone first; the name is asked after, in the step that
+     uses it. */
+  showModal(
+    '<h3>' + esc(t('lines.new')) + '</h3>' +
+    '<div class="btn-row" style="margin-top:14px"><button class="btn-secondary" id="m-cancel" type="button">' + esc(t('common.cancel')) + '</button>' +
+    '<button class="btn-secondary" id="m-clone" type="button">' + esc(t('lines.clone')) + '</button>' +
+    '<button class="btn-primary" id="m-add" type="button">' + esc(t('lines.add')) + '</button></div>'
+  );
+  $('m-cancel').onclick = closeModal;
+  $('m-clone').onclick = function () { showClonePicker(); };
+  $('m-add').onclick = function () { showNewLineForm(); };
+}
+/* The new-line form — name + province — reached only after choosing Add. */
+function showNewLineForm() {
   showModal(
     '<h3>' + esc(t('lines.new')) + '</h3>' +
     '<label class="field" for="m-line-name">' + esc(t('lines.name')) + '</label>' +
@@ -11975,15 +11993,13 @@ function showAddLineModal() {
     '<div class="suggest" id="m-line-name-suggest"></div>' +
     '<label class="field" for="m-line-state" style="margin-top:10px">' + esc(t('lines.state')) + '</label>' +
     '<select id="m-line-state"></select>' +
-    '<div class="btn-row" style="margin-top:14px"><button class="btn-secondary" id="m-cancel" type="button">' + esc(t('common.cancel')) + '</button>' +
-    '<button class="btn-secondary" id="m-clone" type="button">' + esc(t('lines.clone')) + '</button>' +
+    '<div class="btn-row" style="margin-top:14px"><button class="btn-secondary" id="m-back" type="button">' + esc(t('common.back')) + '</button>' +
     '<button class="btn-primary" id="m-ok" type="button">' + esc(t('lines.add')) + '</button></div>'
   );
   buildStateSelect($('m-line-state'), activeStateCode());
   /* Q12: line names learn from use */
   attachSuggest('m-line-name', 'm-line-name-suggest', 'linename');
-  $('m-cancel').onclick = closeModal;
-  $('m-clone').onclick = function () { showClonePicker(); };
+  $('m-back').onclick = function () { showAddLineModal(); };
   $('m-ok').onclick = function () {
     var name = $('m-line-name').value.trim();
     if (!name) { toast('Give the line a name.'); return; }
