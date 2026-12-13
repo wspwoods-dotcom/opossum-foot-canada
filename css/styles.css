@@ -1326,6 +1326,12 @@ body.editor-lock #btn-track { pointer-events: none; opacity: .45; }
   font-size: 16px; padding: 17px 52px; border-radius: 999px; text-decoration: none; }
 .sp-bio-sponsored { margin-top: 56px; color: var(--accent); text-transform: uppercase;
   letter-spacing: .32em; font-size: 13px; }
+.sp-bio-coupon { margin-top: 28px; border: 2px dashed var(--accent); border-radius: 14px;
+  padding: 18px 16px; }
+.sp-bio-coupon-label { color: var(--accent); text-transform: uppercase;
+  letter-spacing: .32em; font-size: 12px; }
+.sp-bio-coupon-code { font-size: 30px; font-weight: 800; letter-spacing: .08em; margin-top: 8px; }
+.sp-bio-coupon-note { margin-top: 6px; font-size: 14px; line-height: 1.5; }
 
 /* ---- equal-size History disposition filter chips, scrollable row ---- */
 #hist-disp-chips { overflow-x: auto; justify-content: flex-start; }
@@ -1688,3 +1694,129 @@ body.placing #route-back-chip { display: none; }
 #locate-hint.show { display: block; }
 @keyframes locatePulse { 0% { box-shadow: 0 0 0 0 rgba(47,143,240,.55); } 70% { box-shadow: 0 0 0 13px rgba(47,143,240,0); } 100% { box-shadow: 0 0 0 0 rgba(47,143,240,0); } }
 .fab.searching-mode { animation: locatePulse 1.1s ease-out infinite; border-color: #2f8ff0 !important; }
+
+
+/* ===== D-generation port additions (Dec 12, 2026) — merged from hidden_files/d-port-css-additions.css ===== */
+/* ================================================================
+   D-GENERATION PORT — CSS ADDITIONS (2026-12-12)
+   Rules the D1/D4/D6/D7/D8/D9/D10/D13/D14/D16 port into the Canada
+   STORE tree needs, copied from the US store's css/styles.css.
+   css/styles.css itself was NOT edited (a parallel task owns it);
+   the coordinator merges this file's rules into styles.css.
+   ================================================================ */
+
+/* ============================================================
+   D1 — Other-animal catch door: the search Add row and the forget × on a remembered Other-animal card.
+   ============================================================ */
+/* 2026-11-26: the species search Add row and the forget × on a remembered
+   Other-animal card in the Log a Catch species list. */
+.species-row.addrow { border-style: dashed; }
+.species-row .sp-forget { flex: none; width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 50%; font-size: 18px; line-height: 1; color: var(--faint); cursor: pointer; }
+
+/* ============================================================
+   D16 — Generic searchable picker: the full-screen picker shell.
+   ============================================================ */
+.picker { position: fixed; inset: 0; z-index: 975; background: var(--bg); color: var(--text);
+  display: none; flex-direction: column; padding-top: env(safe-area-inset-top); }
+.picker.over-modal { z-index: 1050; }
+.picker.show { display: flex; }
+.picker-head { position: relative; flex: 0 0 auto; display: flex; align-items: center; justify-content: center; padding: 14px 56px 4px; }
+.picker-head h2 { margin: 0; font-size: 21px; font-weight: 800; text-align: center; }
+#picker-x { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); width: 48px; height: 48px;
+  background: none; border: none; color: var(--muted); font-size: 27px; line-height: 1; cursor: pointer; }
+.picker-searchrow { flex: 0 0 auto; padding: 8px 16px 10px; }
+#picker-q { width: 100%; }
+.picker-list { flex: 1; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch;
+  padding: 2px 16px max(24px, var(--kb-inset, 0px), env(safe-area-inset-bottom));
+  scroll-padding-bottom: max(var(--kb-inset, 0px), env(safe-area-inset-bottom)); }
+#picker-list .suggest { margin-top: 0; }
+#picker-list .suggest.show { max-height: none; overflow: visible; }
+
+/* ============================================================
+   D16 — Beside-the-field clear pill, search-box clear wrap, and the sponsored-row 'In your bag' name block.
+   ============================================================ */
+.clear-pill { flex: 0 0 auto; height: 38px; border-radius: 999px;
+  background: var(--panel); color: var(--muted); border: 1px solid var(--line);
+  font-size: 13px; font-weight: 600; line-height: 1; padding: 0 13px; }
+.clear-pill.clear-x { width: 38px; padding: 0; border-radius: 50%;
+  color: var(--accent); font-size: 18px;
+  /* (2026-11-25 late, Build 111 field defect): the global button
+     rule's min-height: var(--tap) (52px) silently floored this
+     pill's height, so the "round 38px" x rendered 38x52 — the tall
+     oval in Tanner's My Trap Tag screenshot. It was never round
+     anywhere; the isolated row just made it visible. The design
+     size stands: min-height comes down to meet it. */
+  min-height: 38px; }
+.clear-pill:active { background: var(--line); }
+.clear-pill[hidden] { display: none; }
+.clear-wrap.search-wrap { position: relative; display: block; }
+.clear-wrap.search-wrap > input { width: 100%; padding-right: 42px; }
+/* (2026-11-24, Tanner): the bag form of a sponsored row — the name block
+   becomes a flex line so the product name ellipsizes and the quiet
+   "In your bag" provenance tag always survives at its right. The name
+   block still flexes as one item of .suggest-fill, so the pill and the
+   logo eye keep the catalog row's exact positions. */
+.suggest-name-bag { display: flex; align-items: baseline; gap: 7px; overflow: visible; }
+.suggest-name-bag .sn-text { white-space: nowrap; overflow: hidden;
+  text-overflow: ellipsis; min-width: 0; }
+.bag-tag { flex: 0 0 auto; font-size: 11px; font-weight: 600; letter-spacing: .02em;
+  color: var(--muted); white-space: nowrap; }
+
+/* ============================================================
+   D8 — Docked modal forms: the form-dock card, its scrolling body and its pinned action bar.
+   ============================================================ */
+#modal.form-dock .modal-card { display: flex; flex-direction: column; overflow: hidden; padding: 0; }
+#modal.form-dock .modal-scroll { overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; overscroll-behavior-y: contain; padding: 22px 22px 12px; min-height: 0; flex: 1 1 auto; }
+#modal.form-dock .modal-actions { flex: 0 0 auto; padding: 12px 22px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: var(--sheet); }
+html.kb-open #modal.form-dock { padding-bottom: calc(24px + var(--kb-inset, 0px)); }
+html.kb-open #modal.form-dock .modal-card { max-height: 100%; }
+
+/* ============================================================
+   D9 — Set-form settle generation's note machinery: while the keyboard is open, an armed note row pins above the keyboard and scrollers take the keyboard inset; notes boxes keep scroll clearance.
+   ============================================================ */
+html.kb-open .note-row-armed {
+  position: fixed; left: 0; right: 0; bottom: var(--kb-inset, 0px);
+  z-index: 30; margin: 0; padding: 10px 16px;
+  background: var(--sheet); border-top: 1px solid var(--line); }
+html.kb-open .scroll, html.kb-open .sheet-body {
+  padding-bottom: max(var(--kb-inset, 0px), env(safe-area-inset-bottom));
+  scroll-padding-bottom: max(var(--kb-inset, 0px), env(safe-area-inset-bottom));
+}
+html.kb-open #sf-notes, html.kb-open #log-notes, html.kb-open #mk-note,
+html.kb-open #lo-notes, html.kb-open #lo-boundary-note { scroll-margin-bottom: 140px; }
+
+/* ============================================================
+   D7 — Sign markers: note/memo entry rows in the marker form and detail, the centered badge row, the kind badge, and the detail field dividers (the #sd-fields half of this rule already lives in styles.css).
+   ============================================================ */
+.entry-head { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+/* The entry × takes the History family's own delete geometry (.log-del,
+   32x32) — the base button rule's var(--tap) min-height (52px) would
+   otherwise stretch the collapsed line past one-line height. */
+.entry-head .note-del { min-height: 0; width: 32px; height: 32px; padding: 0; }
+.entry-chev { color: var(--muted); font-size: 18.5px; line-height: 1; flex: 0 0 auto; transition: transform .18s ease; }
+.note-entry.expanded .entry-chev, .memo-card.expanded .entry-chev { transform: rotate(90deg); }
+.entry-glimpse { flex: 1; min-width: 0; font-size: 14px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.entry-body { display: none; margin-top: 8px; }
+.note-entry.expanded .entry-body, .memo-card.expanded .entry-body { display: block; }
+.memo-dur { font-size: 14px; color: var(--muted); white-space: nowrap; flex: 0 0 auto; }
+#mk-badges { text-align: center; }
+.badge.mk-kind-badge { background: #1d3a1d; color: #9ed69a; }
+#mk-fields > dt:not(:first-child),
+#mk-fields > dd:not(:nth-child(2)) { border-top: 1px solid var(--line); padding-top: 9px; }
+
+/* ============================================================
+   D13 — Step-by-step data-transfer guides: the sub-section expanders inside the Data tab's Move card.
+   ============================================================ */
+/* 2026-11-25 (item 9): "Step-by-step" expanders inside the Data tab's
+   Move card — the same collapsible bar, sized for a sub-section. */
+.steps-sec { border-top: 1px solid var(--line); margin: 2px 0 12px; }
+.steps-sec .setsec-head { font-size: 15px; font-weight: 600; padding: 9px 0; }
+.steps-sec .setsec-body { padding-bottom: 8px; }
+.steps-sec .steps-list { margin: 0; padding-left: 20px; }
+.steps-sec li, .steps-sec .setsec-body p { line-height: 1.45; margin: 6px 0; }
+
+/* D4, D6, D10, D14 need no new rules: the per-line Show filter reuses
+   the standing Show sheet styles; the trap-tag cards reuse the
+   licence-card (.lic-grid) styles already in styles.css; the pin-list
+   picker reuses the .show-row checklist dress; the reports ZIP button
+   is a plain .btn-secondary. */
