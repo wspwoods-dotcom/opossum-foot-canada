@@ -1516,7 +1516,16 @@ body.placing #route-back-chip { display: none; }
    and the gold button appears only when the filter is narrowed to one
    status. The old bottom bulk bar (.bulk-bar, Q229) is gone, and with it
    the bulk-on fab lift. */
-.show-pill { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); z-index: 600; display: flex; align-items: center; gap: 10px; width: max-content; max-width: 92vw; background: rgba(18,22,14,.88); border: 3px solid #fff; border-radius: 999px; padding: 4px 8px 4px 16px; }
+/* Pill width cap (2026-12-12, Chris field report): at 92vw the expanded
+   pill's right edge reached 53px past the left edge of the right-side
+   .map-fabs column (right: 12px + 58px wide = the right 70px), covering
+   its top control (#btn-locate) on shorter viewports. The pill is
+   centered, so a max-width of calc(100% - 164px) lands its right edge at
+   100% - 82px — 12px clear of the fab column at any viewport size. The
+   label already wraps between statuses inside the cap (.show-label /
+   .show-part, hl above); short labels are unaffected (width: max-content
+   under the cap, exactly as before). */
+.show-pill { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); z-index: 600; display: flex; align-items: center; gap: 10px; width: max-content; max-width: calc(100% - 164px); background: rgba(18,22,14,.88); border: 3px solid #fff; border-radius: 999px; padding: 4px 8px 4px 16px; }
 .show-btn { flex: 1 1 auto; min-width: 0; min-height: 0; background: none; border: none; padding: 0; font-size: 16px; font-weight: 700; color: #f5efdd; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 /* Q232 fix (2026-11-06): the label rides in a block span so a too-long label
    ellipsizes from the START — a bare <button> centers its text and clips
