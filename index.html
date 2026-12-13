@@ -253,6 +253,19 @@
           <p class="dim" style="margin-top:8px" id="settings-profile-note"></p>
         </div>
       </div>
+      <!-- D6 port (2026-12-12, from the US store): My Trap Tag as saved
+           tag cards — each tag its own card, tap to edit, photos on the
+           card. The single Trap ID field above (My Licence Details)
+           stays as a quick editor of the first entry. -->
+      <div class="card setsec" id="setsec-traptag">
+        <button type="button" class="setsec-head" id="setsec-traptag-head" data-sec="setsec-traptag" aria-expanded="false"><span>My Trap Tag</span><span class="setsec-chev" aria-hidden="true">›</span></button>
+        <div class="setsec-body" id="setsec-traptag-body" hidden>
+          <div id="traptag-list"></div>
+          <button class="btn-secondary" id="btn-traptag-add" type="button">+ Add a tag</button>
+          <input type="file" id="traptag-photo-input" class="hidden-file" accept="image/*">
+          <p class="dim" style="margin-top:8px">What your trap tags say — many provinces and territories require your name and address, or an issued ID number, on every trap. Kept on this phone only; the first tag shows on the Seasons tab with your province or territory's tag rule.</p>
+        </div>
+      </div>
       <!-- hl (2026-11-20, Q243, Tanner): the Photo gallery stands here now,
            beside the License Wallet — the app's two photo collections side
            by side, in the tab whose charter is kept records. Same button,
@@ -321,31 +334,101 @@
            tab's sections, starting collapsed like their siblings. Every
            control inside is unchanged; the setsec wiring picks the new
            heads up with the rest. -->
-      <div class="card setsec" id="setsec-data-safe">
-        <button type="button" class="setsec-head" id="setsec-data-safe-head" data-sec="setsec-data-safe" aria-expanded="false"><span>Keep your data safe</span><span class="setsec-chev" aria-hidden="true">›</span></button>
-        <div class="setsec-body" id="setsec-data-safe-body" hidden>
-        <div class="sheet-actions">
-          <button class="btn-secondary" id="btn-backup" type="button"><img class="bi" src="assets/icons/disk.png" alt="">Back up all data (JSON)</button>
-          <p class="imp-cap">Saves one file with everything — your lines, sets, and logs. Import it back after a reinstall or on a new phone.</p>
-          <button class="btn-secondary" id="btn-export-media" type="button">⬇ Export photos &amp; files (ZIP)</button>
-          <p class="imp-cap">Every photo and voice memo from <strong>every line</strong>, in one file. The backup above holds your data but not your pictures — this file is their backup.</p>
-        </div>
-        </div>
-      </div>
+<!-- D13 port (2026-12-12, from the US store): the Data tab is reorganized —
+           backup + media export move into "Move data in or out" and every
+           transfer carries a Step-by-step walkthrough; the "Keep your data
+           safe" section is retired, as in the US store. -->
       <div class="card setsec" id="setsec-data-move">
         <button type="button" class="setsec-head" id="setsec-data-move-head" data-sec="setsec-data-move" aria-expanded="false"><span>Move data in or out</span><span class="setsec-chev" aria-hidden="true">›</span></button>
         <div class="setsec-body" id="setsec-data-move-body" hidden>
         <div class="sheet-actions">
+          <button class="btn-secondary" id="btn-backup" type="button"><img class="bi" src="assets/icons/disk.png" alt="">Back up all data (JSON)</button>
+          <p class="imp-cap">Saves one file with everything in words — every line, set, and log — but no photos or voice memos. Import it back to fill an empty app, or to move to a new phone.</p>
+          <div class="setsec steps-sec" id="steps-backup">
+            <button type="button" class="setsec-head" id="steps-backup-head" data-sec="steps-backup" aria-expanded="false"><span>Step-by-step</span><span class="setsec-chev" aria-hidden="true">›</span></button>
+            <div class="setsec-body" id="steps-backup-body" hidden>
+              <ol class="steps-list">
+                <li>Tap <strong>Back up all data (JSON)</strong>.</li>
+                <li>Your phone shows its share sheet — a panel of apps like Messages, Mail, and Files. Pick where the file goes. <strong>Save to Files</strong> keeps it on this phone. Sending it to yourself by Mail or Messages keeps a copy off the phone, which is safer.</li>
+                <li>The app tells you when it's done, and how many sets and logs are in the file.</li>
+              </ol>
+              <p>This backup holds your lines, sets, and logs — but not your pictures or voice memos. Those travel in the <strong>Export photos &amp; files (ZIP)</strong> file below. For a backup that covers everything, make both files.</p>
+            </div>
+          </div>
+          <button class="btn-secondary" id="btn-export-media" type="button">⬇ Export photos &amp; files (ZIP)</button>
+          <p class="imp-cap">Every photo and voice memo from <strong>every line</strong>, in one file — pictures only, no sets or logs in it. It does nothing alone: Import data puts them back onto sets that are already in the app.</p>
+          <div class="setsec steps-sec" id="steps-media">
+            <button type="button" class="setsec-head" id="steps-media-head" data-sec="steps-media" aria-expanded="false"><span>Step-by-step</span><span class="setsec-chev" aria-hidden="true">›</span></button>
+            <div class="setsec-body" id="steps-media-body" hidden>
+              <ol class="steps-list">
+                <li>Tap <strong>Export photos &amp; files (ZIP)</strong>.</li>
+                <li>The share sheet opens, same as the backup. Save the file to Files, or send it to yourself by Mail or Messages.</li>
+                <li>That's it — one file now holds every photo and voice memo from every line: set photos, catch photos, license photos, permission slips, all of it.</li>
+              </ol>
+              <p>This file does nothing by itself. It holds no sets or logs — pictures and voice memos only. It works together with the JSON backup above: on a new phone you bring the backup in first, then this file, and the pictures and memos find their way back to the sets and records they came from.</p>
+            </div>
+          </div>
           <button class="btn-secondary" id="btn-share-line" type="button">⬆ Share this line</button>
-          <p class="imp-cap">Send the line you are on — its sets and logs only — to another trapper (AirDrop, Nearby Share, Messages, email…). On their phone it lands as a new line of their own. Photos do not ride along.</p>
+          <p class="imp-cap">Send the line you are on — its sets and logs only, no photos — to another trapper (AirDrop, Nearby Share, Messages, email…). On their phone it lands as a new line of their own, and you keep yours.</p>
+          <div class="setsec steps-sec" id="steps-share">
+            <button type="button" class="setsec-head" id="steps-share-head" data-sec="steps-share" aria-expanded="false"><span>Step-by-step</span><span class="setsec-chev" aria-hidden="true">›</span></button>
+            <div class="setsec-body" id="steps-share-body" hidden>
+              <ol class="steps-list">
+                <li>Make sure you are on the line you want to send — the line named at the top of the screen is the one that goes.</li>
+                <li>Tap <strong>Share this line</strong>. The share sheet opens.</li>
+                <li>Pick how to send it — AirDrop, Messages, Mail, whatever you and the other trapper both use — and send.</li>
+                <li>On their phone, they open the file with Opossum Foot (Data tab → <strong>Import data</strong>). It lands as a brand-new line of their own.</li>
+              </ol>
+              <p>It never overwrites anything — not on their phone, not on yours. Only this line's sets and logs travel. Photos do not ride along, and neither do your other lines.</p>
+            </div>
+          </div>
           <button class="btn-secondary" id="btn-import" type="button"><img class="bi" src="assets/icons/upload.png" alt="">Import data</button>
           <p class="imp-cap">Bring in a backup file to restore your data, a media ZIP to put your photos and voice memos back, or a line another trapper sent you. A shared line lands as a new line of your own.</p>
+          <div class="setsec steps-sec" id="steps-import">
+            <button type="button" class="setsec-head" id="steps-import-head" data-sec="steps-import" aria-expanded="false"><span>Step-by-step</span><span class="setsec-chev" aria-hidden="true">›</span></button>
+            <div class="setsec-body" id="steps-import-body" hidden>
+              <ol class="steps-list">
+                <li>Tap <strong>Import data</strong>.</li>
+                <li>Find the file and tap it. It will usually be in <strong>Downloads</strong> or in your Files app. If someone sent it to you, save it out of Messages or Mail first, then come back here.</li>
+                <li>The app reads the file and tells you what came in.</li>
+              </ol>
+              <p><strong>A backup file (JSON)</strong> puts your own data back: your lines return under their own names, with their sets, logs, trips, landowners, and markers in place. Bringing in the same backup twice won't double anything.</p>
+              <p><strong>A line another trapper sent you</strong> lands as a new line of your own, next to the lines you already have. It never replaces or overwrites your lines.</p>
+              <p><strong>A photos &amp; files ZIP</strong> puts your pictures and voice memos back onto the records they came from. Bring the backup in first — the records have to be here before their pictures can attach.</p>
+            </div>
+          </div>
           <input type="file" id="import-file" class="hidden-file" accept=".json,application/json,.zip">
           <button class="btn-secondary" id="btn-import-pins" type="button"><img class="bi" src="assets/icons/mappin.png" alt="">Import pins from Google Maps</button>
-          <p class="imp-cap">Bring in pins you saved in Google Maps, My Maps, or Google Takeout.</p>
-          <input type="file" id="import-pins-file" class="hidden-file" accept=".kml,.kmz,.geojson,.json,.csv,application/vnd.google-earth.kml+xml,application/vnd.google-earth.kmz,application/geo+json,text/csv">
+          <p class="imp-cap">Bring in pins you saved in Google Maps, My Maps, or Google Takeout. Each pin lands as a set on the line you are on.</p>
+          <div class="setsec steps-sec" id="steps-pins">
+            <button type="button" class="setsec-head" id="steps-pins-head" data-sec="steps-pins" aria-expanded="false"><span>Step-by-step</span><span class="setsec-chev" aria-hidden="true">›</span></button>
+            <div class="setsec-body" id="steps-pins-body" hidden>
+              <p style="margin-top:0"><strong>From Google Takeout</strong> — this brings in the lists you saved in Google Maps: your trap line, deer spots, and the rest:</p>
+              <ol class="steps-list">
+                <li>Go to <strong>takeout.google.com</strong> (on a computer, or in your phone's browser) and sign in with the Google account you use in Maps. Tap <strong>Deselect all</strong>, then scroll down and check only <strong>Saved</strong> — that's the one that holds your lists. Tap <strong>Next step</strong>, then <strong>Create export</strong>. Google packs it into one zip file — the download can take a while.</li>
+                <li>Get that zip file onto this phone: download it here, or save it to Files, or send it to yourself and save it out of Mail or Messages.</li>
+                <li>Come back here, tap <strong>Import pins from Google Maps</strong>, and choose the whole zip file, just as it came. The app opens it, and if it holds more than one list, it asks which ones to bring in. Or, if you've unzipped it yourself, pick one list at a time: inside the <strong>Saved</strong> folder, each list is a file ending in <strong>.csv</strong>, named as you named it in Google Maps.</li>
+              </ol>
+              <p><strong>From Google My Maps</strong> — if your pins live on a My Maps map instead: open the map at <strong>mymaps.google.com</strong>, tap the three dots beside its name, choose <strong>Export to KML/KMZ</strong>, and save the file it gives you. Then tap the button here and choose that file.</p>
+              <p>Each pin becomes a set on the line you are on, named as it was in Google, and the app reads each pin's location right out of its link. A pin that is already on your line is not added twice.</p>
+            </div>
+          </div>
+          <input type="file" id="import-pins-file" class="hidden-file" accept=".kml,.kmz,.geojson,.json,.csv,.zip,application/vnd.google-earth.kml+xml,application/vnd.google-earth.kmz,application/geo+json,text/csv,application/zip,application/x-zip-compressed">
           <button class="btn-secondary" id="btn-paste-pin" type="button"><img class="bi" src="assets/icons/mappin.png" alt="">Paste a Maps link</button>
-          <p class="imp-cap">One pin at a time: in Google Maps tap Share, copy the link, and paste it here.</p>
+          <p class="imp-cap">One pin at a time: in Google Maps tap Share, copy the link, and paste it here. It lands as a set on the line you are on.</p>
+          <div class="setsec steps-sec" id="steps-paste">
+            <button type="button" class="setsec-head" id="steps-paste-head" data-sec="steps-paste" aria-expanded="false"><span>Step-by-step</span><span class="setsec-chev" aria-hidden="true">›</span></button>
+            <div class="setsec-body" id="steps-paste-body" hidden>
+              <ol class="steps-list">
+                <li>Open <strong>Google Maps</strong> and find the place. To mark an exact spot, press and hold on the map until a pin drops.</li>
+                <li>Tap <strong>Share</strong>. (For a dropped pin, tap its name or address at the bottom of the screen first, then Share.)</li>
+                <li>Tap <strong>Copy link</strong>.</li>
+                <li>Come back here and tap <strong>Paste a Maps link</strong>. Press and hold in the box and tap <strong>Paste</strong>.</li>
+                <li>Tap <strong>+ Add pin</strong>. The pin lands on the line you are on, as a new set.</li>
+              </ol>
+              <p>One pin at a time — for a whole list of saved places, use <strong>Import pins from Google Maps</strong> above instead. This one needs a connection: the app looks the link up to find where it points.</p>
+            </div>
+          </div>
         </div>
         </div>
       </div>
@@ -369,6 +452,8 @@
           <p class="imp-cap">Downloads your sets as a spreadsheet file (.csv).</p>
           <button class="btn-secondary" id="btn-export-mileage" type="button">⬇ Export mileage (CSV)</button>
           <p class="imp-cap">Downloads this line's trip log as a spreadsheet file (.csv).</p>
+          <button class="btn-secondary" id="btn-export-all-reports" type="button">⬇ Export all reports (ZIP)</button>
+          <p class="imp-cap">Downloads all three reports in one ZIP file — the catches report honors the filters above; sets and mileage always include everything.</p>
         </div>
         </div>
       </div>
@@ -550,7 +635,7 @@
       <div class="card setsec" id="setsec-about">
         <button type="button" class="setsec-head" id="setsec-about-head" data-sec="setsec-about" aria-expanded="false"><span>About</span><span class="setsec-chev" aria-hidden="true">›</span></button>
         <div class="setsec-body" id="setsec-about-body" hidden>
-        <div class="rowline"><img src="assets/icon-mark.png" class="about-logo" alt="Opossum Foot logo"><div><strong>Opossum Foot</strong><br><span class="dim">Beta · a pocket trapping notebook</span></div></div>
+        <div class="rowline"><img src="assets/icon-mark.png" class="about-logo" alt="Opossum Foot logo"><div><strong>Opossum Foot</strong><br><span class="dim">A pocket trapping notebook</span></div></div>
         <p class="dim">Logo &amp; brand artwork by Lydia Reichenbacher · Tight Chains Co.</p>
         <p class="dim">No accounts. No cloud. No analytics. No popups, no tracking, no nonsense.<br>Season reminders are reminders only — always verify with your provincial or territorial agency and local ordinances.</p>
         <p class="dim">Build <span id="build-stamp">—</span></p>
@@ -641,49 +726,93 @@
 
   <div id="sheet-marker-form" class="sheet">
     <div class="sheet-grab"></div>
-    <div class="sheet-head"><h2>New marker</h2><button class="sheet-x" data-close type="button">×</button></div>
+    <div class="sheet-head"><h2 id="mk-form-title">New marker</h2><button class="sheet-x" data-close type="button">×</button></div>
     <div class="sheet-body">
-      <label class="field">Kind of sign</label>
-      <button type="button" class="mk-kind-choice" id="mk-kind-choice"><span id="mk-kind-name">Choose the kind of sign…</span><span aria-hidden="true">▾</span></button>
-      <label class="field" for="mk-note">Note (optional)</label>
-      <textarea id="mk-note" rows="3" placeholder="What you saw, how fresh, which way it was headed…"></textarea>
-      <label class="field">Photo (optional)</label>
+      <!-- 2026-11-25 (Tanner): the marker form joins the set-form family —
+           Kind of sign is a full-screen picker field like every other
+           list field (the bespoke kinds sheet is retired), and the
+           notes section is the set screens' notes family: composer +
+           Save note, filed entries as collapsible cards, voice memos,
+           photos. The title names the sheet's identity: New marker /
+           Edit marker, parallel to New Set / Edit Set.
+           Later the same day (Tanner, options widget): a marker carries
+           its own Name, REQUIRED like Set Name — the name is the
+           marker's headline everywhere it is identified, the kind
+           beneath it. Legacy markers have no name and still show by
+           kind; opening one to edit asks for a name before it saves. -->
+      <label class="field" for="mk-name">Name <span class="req">*</span></label>
+      <input type="text" id="mk-name" placeholder="e.g. Asparagus patch by the creek" autocomplete="off">
+      <label class="field" for="mk-kind">Kind of sign</label>
+      <input type="text" id="mk-kind" placeholder="Choose the kind of sign…" autocomplete="off">
+      <div class="suggest" id="mk-kind-suggest"></div>
+      <p class="dim mk-disclaimer">Not a foraging guide: these pins mark where things grow and what feeds on them — not what is safe to eat. Never eat a wild plant or mushroom based on this app; confirm any identification with a trusted field guide or an expert first.</p>
+      <label class="field" for="mk-note">Notes</label>
+      <textarea id="mk-note" rows="3" placeholder="Write a note — Save note files it with today's date…"></textarea>
+      <p class="dim" style="margin:8px 0 0">Tap the microphone key on your keyboard to dictate a note.</p>
+      <div class="btn-row" style="margin-top:8px">
+        <button class="btn-small btn-ghost" id="btn-mk-add-note" type="button">Save note</button>
+      </div>
+      <div id="mk-note-entries" style="margin-top:8px"></div>
+      <!-- Voice memos: New and Edit alike (2026-11-25) — a new
+           marker's memos stage under a provisional owner the save
+           adopts, the set form's shape. -->
+      <div id="markerform-memos" hidden>
+      <label class="field" for="btn-mk-memo" id="mk-memos-label">Voice memos</label>
+      <div class="btn-row" style="margin-top:8px">
+        <button class="btn-small btn-ghost" id="btn-mk-memo" type="button">Record memo</button>
+      </div>
+      <div id="mk-memos" style="margin-top:8px"></div>
+      </div>
+      <label class="field">Photos</label>
+      <div class="btn-row" style="margin-top:8px">
+        <button type="button" class="btn-small btn-ghost" id="btn-mk-photo">+ Add a photo</button>
+      </div>
       <div class="mk-form-photos" id="mk-form-photos"></div>
-      <button type="button" class="btn-secondary" id="btn-mk-photo">📷 Add a photo</button>
       <input type="file" id="mk-photo-input" class="hidden-file" accept="image/*" multiple>
+      <div class="form-error" id="mkform-error" role="alert"></div>
       <div class="sheet-actions">
         <button class="btn-primary" id="btn-mk-save" type="button">Save marker</button>
       </div>
     </div>
   </div>
 
-  <div id="sheet-marker-kinds" class="sheet">
+  <!-- (2026-11-25 evening, Tanner): the marker detail wears the SET
+       detail's shape — the marker's name as the title, the kind on
+       the badge pill where a set wears its status, the short facts
+       in the kv card, Notes/Memos/Photos behind the same door, the
+       reference behind its own doors, Edit/Delete in the bottom
+       row. Mirrors #sheet-setdetail element for element. -->
+  <div id="sheet-marker-detail" class="sheet">
     <div class="sheet-grab"></div>
-    <div class="sheet-head"><h2>Choose the kind</h2><button class="sheet-x" data-close type="button">×</button></div>
-    <!-- Q198: the search field is PINNED above the scroller — it used to live
-         inside .sheet-body, so scrolling the list carried it off-screen and
-         every keystroke's re-render fought iOS's focus pan. It never scrolls now. -->
-    <div class="sheet-search">
-      <input type="search" id="mk-kind-search" placeholder="Search kinds… (den, scat, morel, grape)" aria-label="Search marker kinds">
-    </div>
+    <div class="sheet-head"><h2 id="mk-detail-title">Marker</h2><button class="sheet-x" data-close type="button">×</button></div>
     <div class="sheet-body">
-      <div id="mk-kind-list"></div>
+      <div id="mk-badges" style="margin-bottom:6px"></div>
+      <div class="card"><dl class="kv" id="mk-fields"></dl></div>
+      <div class="card setsec" id="markerdetail-notessec">
+        <button type="button" class="setsec-head" id="markerdetail-notessec-head" data-sec="markerdetail-notessec" aria-expanded="false"><span>Notes, Memos &amp; Photos</span><span class="setsec-chev" aria-hidden="true">›</span></button>
+        <div class="setsec-body" id="markerdetail-notessec-body" hidden>
+          <h3 style="margin:6px 0">Marker Notes</h3>
+          <div id="mk-detail-notes" class="notes-view"></div>
+          <label class="field" style="margin-top:18px">Voice memos</label>
+          <div id="mk-detail-memos"></div>
+          <label class="field" style="margin-top:18px">Photos</label>
+          <div class="photo-strip" id="mk-detail-photos"></div>
+          <p class="dim" id="mk-notes-empty" hidden>No notes, memos, or photos yet.</p>
+        </div>
+      </div>
+      <div id="mk-detail-info"></div>
+      <div class="card setsec" id="markerdetail-refsec">
+        <button type="button" class="setsec-head" id="btn-mk-ref"><span>Reference &amp; sources</span><span class="setsec-chev" aria-hidden="true">›</span></button>
+      </div>
+      <div class="sheet-actions">
+        <div class="btn-row">
+          <button class="btn-secondary" id="btn-mk-edit" type="button">Edit this marker</button>
+          <button class="btn-danger" id="btn-mk-delete" type="button">Delete</button>
+        </div>
+      </div>
     </div>
   </div>
 
-  <div id="sheet-marker-detail" class="sheet">
-    <div class="sheet-grab"></div>
-    <div class="sheet-head"><h2>Marker</h2><button class="sheet-x" data-close type="button">×</button></div>
-    <div class="sheet-body">
-      <div id="mk-detail-body"></div>
-      <div class="sheet-actions" id="mk-detail-actions">
-        <button class="btn-secondary" id="btn-mk-edit" type="button">Edit</button>
-        <button class="btn-secondary" id="btn-mk-ref" type="button">Reference &amp; sources</button>
-        <button class="btn-ghost" id="btn-mk-delete" type="button">Delete</button>
-      </div>
-      <div id="mk-detail-info"></div>
-    </div>
-  </div>
 
   <div id="sheet-track-done" class="sheet">
     <div class="sheet-grab"></div>
@@ -999,6 +1128,14 @@
            species results narrowed and the rest of the form jumped up/down
            while typing. Fixed height keeps the form's geometry still. -->
       <div id="log-species-list" style="height:280px; overflow-y:auto; -webkit-overflow-scrolling:touch;"></div>
+      <!-- D1 port (2026-12-12): the Other animal door — a caught animal that
+           is not on the province's list is named here and logs as a real
+           catch under its own name. -->
+      <div id="log-species-custom-row" hidden>
+        <label class="field" for="log-species-custom">What animal was it? <span class="req">*</span></label>
+        <input type="text" id="log-species-custom" placeholder="e.g. Armadillo" autocomplete="off">
+        <div class="suggest" id="log-species-custom-suggest"></div>
+      </div>
     </div>
     <div id="log-species-other" hidden>
       <label class="field" for="log-species-free">Species <span class="dim">(optional)</span></label>
@@ -1096,6 +1233,7 @@
     <input type="file" id="tag-photo-input" class="hidden-file" accept="image/*">
     <div class="sheet-actions">
       <button class="btn-primary" id="btn-save-tag" type="button">Save tag record</button>
+      <button class="btn-danger" id="btn-delete-tag" type="button" hidden>Delete tag record</button>
     </div>
   </div>
 </div>
@@ -1151,6 +1289,17 @@
 </div>
 
 <!-- ============ MODAL ============ -->
+<!-- D16 port (2026-12-12): the generic full-screen searchable picker
+     (US store generation) — combo fields and marker kinds open here. -->
+<div id="picker" class="picker">
+  <div class="picker-head">
+    <h2 id="picker-title">Pick</h2>
+    <button type="button" id="picker-x" aria-label="Close picker">×</button>
+  </div>
+  <div class="picker-searchrow"><input type="text" id="picker-q" autocomplete="off"></div>
+  <div class="picker-list" id="picker-list"></div>
+</div>
+
 <div id="modal"><div class="modal-card" id="modal-card"></div></div>
 <!-- Second layer: photo viewer above the landowner form (Tanner 2026-09-30) -->
 <div id="modal2"><div class="modal-card" id="modal2-card"></div></div>
