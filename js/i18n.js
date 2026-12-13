@@ -3438,3 +3438,51 @@ Object.assign(I18N.es, {
   'settings.newset.toast.carry': 'Las nuevas trampas continuarán con la última trampa.',
   'settings.newset.toast.blank': 'Las nuevas trampas empezarán en blanco.'
 });
+
+/* D-generation port (2026-12-13, carried from the Canada store's
+   2026-12-12 port from the US store): strings for the ported features —
+   D1 other-animal catch door, D6 trap-tag count line, D7 marker
+   form/detail literals that route through tEn (toasts and
+   confirmModal2). FR/ES in the Canada trees' established voice. */
+Object.assign(I18N.en, {
+  'catch.otheranimal': 'Other animal',
+  'catch.otheranimal.sub': 'Not on the list — name it below',
+  'catch.nameanimal': 'Name the animal you caught — type it in the box under Other animal.',
+  'catch.removefromlist': 'Remove from your list',
+  'catch.addname': 'Add “{name}”',
+  'gap.more': '+ {n} more in Paperwork',
+  'mk.namerequired': 'Name is required — give this marker a name.',
+  'mk.deleteq': 'Delete this marker for good?',
+  'mk.cannotundo': 'This cannot be undone.',
+  'mk.choosefirst': 'Choose the kind of sign first.',
+  'mk.noteyet': 'Nothing to add yet — write the note first.',
+  'mk.deleted': 'Marker deleted.'
+});
+Object.assign(I18N.fr, {
+  'catch.otheranimal': 'Autre animal',
+  'catch.otheranimal.sub': 'Pas dans la liste — nommez-le ci-dessous',
+  'catch.nameanimal': 'Nommez l\u2019animal que vous avez pris — écrivez-le dans la case sous Autre animal.',
+  'catch.removefromlist': 'Retirer de votre liste',
+  'catch.addname': 'Ajouter « {name} »',
+  'gap.more': '+ {n} de plus dans Paperasse',
+  'mk.namerequired': 'Un nom est requis — donnez un nom à ce repère.',
+  'mk.deleteq': 'Supprimer ce repère pour de bon ?',
+  'mk.cannotundo': 'Cette action est irréversible.',
+  'mk.choosefirst': 'Choisissez d\u2019abord le type d\u2019indice.',
+  'mk.noteyet': 'Rien à ajouter pour le moment — écrivez d\u2019abord la note.',
+  'mk.deleted': 'Repère supprimé.'
+});
+Object.assign(I18N.es, {
+  'catch.otheranimal': 'Otro animal',
+  'catch.otheranimal.sub': 'No está en la lista — nómbralo abajo',
+  'catch.nameanimal': 'Nombra el animal que capturaste — escríbelo en el cuadro bajo Otro animal.',
+  'catch.removefromlist': 'Quitar de tu lista',
+  'catch.addname': 'Agregar “{name}”',
+  'gap.more': '+ {n} más en Documentos',
+  'mk.namerequired': 'Se requiere un nombre — dale un nombre a este marcador.',
+  'mk.deleteq': '¿Eliminar este marcador para siempre?',
+  'mk.cannotundo': 'Esto no se puede deshacer.',
+  'mk.choosefirst': 'Elige primero el tipo de señal.',
+  'mk.noteyet': 'Nada que agregar aún — escribe primero la nota.',
+  'mk.deleted': 'Marcador eliminado.'
+});
